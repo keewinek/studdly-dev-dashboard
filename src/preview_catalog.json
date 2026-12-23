@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T17:17:21.056063Z",
+  "generatedAt": "2026-12-23T19:43:26.145304Z",
   "source": "studdly/lib/ui_preview/ui_preview_catalog.dart",
   "screens": [
     {
@@ -8,16 +8,6 @@
       "name": "Onboarding — Language",
       "route": "/onboarding",
       "state": "default",
-      "group": "Onboarding",
-      "tags": [
-        "onboarding"
-      ]
-    },
-    {
-      "screenKey": "onboarding_language",
-      "name": "Onboarding — Language — Other Selected",
-      "route": "/onboarding",
-      "state": "other_highlighted",
       "group": "Onboarding",
       "tags": [
         "onboarding"
@@ -79,9 +69,39 @@
       ]
     },
     {
-      "screenKey": "onboarding_dialogue_name",
+      "screenKey": "onboarding_film",
+      "name": "Onboarding — Film",
+      "route": "/onboarding",
+      "state": "12",
+      "group": "Onboarding",
+      "tags": [
+        "onboarding"
+      ]
+    },
+    {
+      "screenKey": "onboarding_film",
+      "name": "Onboarding — Film",
+      "route": "/onboarding",
+      "state": "32",
+      "group": "Onboarding",
+      "tags": [
+        "onboarding"
+      ]
+    },
+    {
+      "screenKey": "onboarding_film",
+      "name": "Onboarding — Film",
+      "route": "/onboarding",
+      "state": "46",
+      "group": "Onboarding",
+      "tags": [
+        "onboarding"
+      ]
+    },
+    {
+      "screenKey": "onboarding_name",
       "name": "Onboarding — Name — CTA Off",
-      "route": "/onboarding-dialogue",
+      "route": "/onboarding",
       "state": "empty",
       "group": "Onboarding",
       "tags": [
@@ -90,9 +110,9 @@
       ]
     },
     {
-      "screenKey": "onboarding_dialogue_name",
+      "screenKey": "onboarding_name",
       "name": "Onboarding — Name — CTA On",
-      "route": "/onboarding-dialogue",
+      "route": "/onboarding",
       "state": "filled",
       "group": "Onboarding",
       "tags": [
@@ -100,9 +120,9 @@
       ]
     },
     {
-      "screenKey": "onboarding_dialogue_easy",
-      "name": "Onboarding — Easy Dialogue",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_quiz",
+      "name": "Onboarding — First Question",
+      "route": "/onboarding",
       "state": "default",
       "group": "Onboarding",
       "tags": [
@@ -110,9 +130,9 @@
       ]
     },
     {
-      "screenKey": "onboarding_dialogue_final",
+      "screenKey": "onboarding_start",
       "name": "Onboarding — Start",
-      "route": "/onboarding-dialogue",
+      "route": "/onboarding",
       "state": "default",
       "group": "Onboarding",
       "tags": [
