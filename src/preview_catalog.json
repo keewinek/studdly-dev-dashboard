@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T19:43:26.145304Z",
+  "generatedAt": "2026-12-23T23:07:32.009426Z",
   "source": "studdly/lib/ui_preview/ui_preview_catalog.dart",
   "screens": [
     {
@@ -72,27 +72,7 @@
       "screenKey": "onboarding_film",
       "name": "Onboarding — Film",
       "route": "/onboarding",
-      "state": "12",
-      "group": "Onboarding",
-      "tags": [
-        "onboarding"
-      ]
-    },
-    {
-      "screenKey": "onboarding_film",
-      "name": "Onboarding — Film",
-      "route": "/onboarding",
-      "state": "32",
-      "group": "Onboarding",
-      "tags": [
-        "onboarding"
-      ]
-    },
-    {
-      "screenKey": "onboarding_film",
-      "name": "Onboarding — Film",
-      "route": "/onboarding",
-      "state": "46",
+      "state": "default",
       "group": "Onboarding",
       "tags": [
         "onboarding"
