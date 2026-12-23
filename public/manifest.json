@@ -1,15 +1,15 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-23T17:42:18.678Z",
-  "gitSha": "464974639f83",
+  "generatedAt": "2026-12-23T19:45:51.769Z",
+  "gitSha": "e465660bf073",
   "appVersion": "preview-capture",
   "flutterPreviewBaseUrl": "/app/",
-  "captureInProgress": false,
+  "captureInProgress": true,
   "captureSummary": {
-    "total": 1296,
+    "total": 1320,
     "failed": 0,
     "keptOld": 0,
-    "missing": 0,
+    "missing": 77,
     "stale": 0
   },
   "device": {
@@ -82,34 +82,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.498Z",
-      "attemptSha": "464974639f83"
-    },
-    {
-      "id": "onboarding_language.other_highlighted.light.en",
-      "name": "Onboarding — Language — Other Selected",
-      "screenKey": "onboarding_language",
-      "route": "/onboarding",
-      "theme": "light",
-      "locale": "en",
-      "state": "other_highlighted",
-      "tags": [
-        "onboarding"
-      ],
-      "group": "Onboarding",
-      "compareKey": "onboarding_language|other_highlighted",
-      "imageUrl": "/screens/thumbs/onboarding_language.other_highlighted.light.en.webp",
-      "fullImageUrl": "/screens/onboarding_language.other_highlighted.light.en.png",
-      "size": {
-        "width": 390,
-        "height": 844
-      },
-      "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.499Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.702Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "language_picker.default.light.en",
@@ -132,9 +107,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.499Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.703Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "language_picker.no_selection.light.en",
@@ -158,9 +133,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.499Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.703Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "language_picker.search.light.en",
@@ -184,9 +159,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.499Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.703Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "language_picker.search_empty.light.en",
@@ -211,9 +186,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.499Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.703Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "language_picker.scrolled_mid.light.en",
@@ -237,15 +212,90 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.499Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.703Z",
+      "attemptSha": "e465660bf073"
     },
     {
-      "id": "onboarding_dialogue_name.empty.light.en",
+      "id": "onboarding_film.12.light.en",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "light",
+      "locale": "en",
+      "state": "12",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|12",
+      "imageUrl": "/screens/thumbs/onboarding_film.12.light.en.webp",
+      "fullImageUrl": "/screens/onboarding_film.12.light.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": false,
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.704Z",
+      "attemptSha": "e465660bf073"
+    },
+    {
+      "id": "onboarding_film.32.light.en",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "light",
+      "locale": "en",
+      "state": "32",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|32",
+      "imageUrl": "/screens/thumbs/onboarding_film.32.light.en.webp",
+      "fullImageUrl": "/screens/onboarding_film.32.light.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": false,
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.704Z",
+      "attemptSha": "e465660bf073"
+    },
+    {
+      "id": "onboarding_film.46.light.en",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "light",
+      "locale": "en",
+      "state": "46",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|46",
+      "imageUrl": "/screens/thumbs/onboarding_film.46.light.en.webp",
+      "fullImageUrl": "/screens/onboarding_film.46.light.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": false,
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.704Z",
+      "attemptSha": "e465660bf073"
+    },
+    {
+      "id": "onboarding_name.empty.light.en",
       "name": "Onboarding — Name — CTA Off",
-      "screenKey": "onboarding_dialogue_name",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_name",
+      "route": "/onboarding",
       "theme": "light",
       "locale": "en",
       "state": "empty",
@@ -254,24 +304,24 @@
         "empty"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_name|empty",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_name.empty.light.en.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_name.empty.light.en.png",
+      "compareKey": "onboarding_name|empty",
+      "imageUrl": "/screens/thumbs/onboarding_name.empty.light.en.webp",
+      "fullImageUrl": "/screens/onboarding_name.empty.light.en.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.499Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.704Z",
+      "attemptSha": "e465660bf073"
     },
     {
-      "id": "onboarding_dialogue_name.filled.light.en",
+      "id": "onboarding_name.filled.light.en",
       "name": "Onboarding — Name — CTA On",
-      "screenKey": "onboarding_dialogue_name",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_name",
+      "route": "/onboarding",
       "theme": "light",
       "locale": "en",
       "state": "filled",
@@ -279,24 +329,24 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_name|filled",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_name.filled.light.en.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_name.filled.light.en.png",
+      "compareKey": "onboarding_name|filled",
+      "imageUrl": "/screens/thumbs/onboarding_name.filled.light.en.webp",
+      "fullImageUrl": "/screens/onboarding_name.filled.light.en.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.499Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.704Z",
+      "attemptSha": "e465660bf073"
     },
     {
-      "id": "onboarding_dialogue_easy.default.light.en",
-      "name": "Onboarding — Easy Dialogue",
-      "screenKey": "onboarding_dialogue_easy",
-      "route": "/onboarding-dialogue",
+      "id": "onboarding_quiz.default.light.en",
+      "name": "Onboarding — First Question",
+      "screenKey": "onboarding_quiz",
+      "route": "/onboarding",
       "theme": "light",
       "locale": "en",
       "state": "default",
@@ -304,24 +354,24 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_easy|default",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_easy.default.light.en.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_easy.default.light.en.png",
+      "compareKey": "onboarding_quiz|default",
+      "imageUrl": "/screens/thumbs/onboarding_quiz.default.light.en.webp",
+      "fullImageUrl": "/screens/onboarding_quiz.default.light.en.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.500Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.704Z",
+      "attemptSha": "e465660bf073"
     },
     {
-      "id": "onboarding_dialogue_final.default.light.en",
+      "id": "onboarding_start.default.light.en",
       "name": "Onboarding — Start",
-      "screenKey": "onboarding_dialogue_final",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_start",
+      "route": "/onboarding",
       "theme": "light",
       "locale": "en",
       "state": "default",
@@ -329,18 +379,18 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_final|default",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_final.default.light.en.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_final.default.light.en.png",
+      "compareKey": "onboarding_start|default",
+      "imageUrl": "/screens/thumbs/onboarding_start.default.light.en.webp",
+      "fullImageUrl": "/screens/onboarding_start.default.light.en.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.500Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.704Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "home.empty.light.en",
@@ -364,9 +414,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.500Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.704Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "home.ready.light.en",
@@ -389,9 +439,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.500Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.704Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "home.streak.light.en",
@@ -414,9 +464,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.500Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.704Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "home.intro.light.en",
@@ -439,9 +489,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.500Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.705Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "home.ready_scrolled_mid.light.en",
@@ -465,9 +515,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.500Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.705Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "home.ready_scrolled_bottom.light.en",
@@ -491,9 +541,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.500Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.705Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "home.empty_ready.light.en",
@@ -517,9 +567,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.500Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.705Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "home.partial_progress.light.en",
@@ -542,9 +592,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.500Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.705Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "home.analyzing.light.en",
@@ -567,9 +617,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.500Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.705Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "home.queued.light.en",
@@ -592,9 +642,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.500Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.705Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "home.mixed_statuses.light.en",
@@ -617,9 +667,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.501Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.705Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "home.mixed_scrolled_mid.light.en",
@@ -643,9 +693,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.501Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.705Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "home.search_no_results.light.en",
@@ -670,9 +720,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.501Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.705Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "home.context_menu.light.en",
@@ -696,9 +746,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.501Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.705Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "home.reorder.light.en",
@@ -722,9 +772,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.501Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.705Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "home.rename.light.en",
@@ -747,9 +797,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.501Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.705Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "home.delete_dialog.light.en",
@@ -773,9 +823,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.501Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.706Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "create_topic.empty.light.en",
@@ -799,9 +849,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.501Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.706Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "create_topic.title_only.light.en",
@@ -824,9 +874,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.501Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.706Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "create_topic.with_pages.light.en",
@@ -849,9 +899,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.501Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.706Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "create_topic.pages_one.light.en",
@@ -874,9 +924,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.501Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.706Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "create_topic.ocr.light.en",
@@ -899,9 +949,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.501Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.706Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "create_topic.ocr_start.light.en",
@@ -924,9 +974,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.501Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.706Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "create_topic.creating.light.en",
@@ -949,9 +999,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.502Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.706Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "create_topic.pages_many_scrolled_mid.light.en",
@@ -975,9 +1025,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.502Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.706Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "create_topic.permission_dialog.light.en",
@@ -1001,9 +1051,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.502Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.706Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "create_topic.suggested_title_dialog.light.en",
@@ -1027,9 +1077,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.502Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.706Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "create_topic.add_page_sheet.light.en",
@@ -1053,9 +1103,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.502Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.706Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "pdf_page_selector.default.light.en",
@@ -1079,9 +1129,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.502Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.706Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "pdf_page_selector.with_selection.light.en",
@@ -1105,9 +1155,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.502Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.707Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "topic_path.empty.light.en",
@@ -1131,9 +1181,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.502Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.707Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "topic_path.partial.light.en",
@@ -1156,9 +1206,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.502Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.707Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "topic_path.ready.light.en",
@@ -1181,9 +1231,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.502Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.707Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "topic_path.expanded.light.en",
@@ -1206,9 +1256,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.502Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.707Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "topic_path.completed_nodes.light.en",
@@ -1231,9 +1281,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.503Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.707Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "topic_path.completed_nodes_expanded.light.en",
@@ -1256,9 +1306,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.503Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.707Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "topic_path.analyzing_with_path.light.en",
@@ -1281,9 +1331,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.503Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.707Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "topic_path.scrolled.light.en",
@@ -1307,9 +1357,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.503Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.707Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "topic_path.ready_scrolled_bottom.light.en",
@@ -1333,9 +1383,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.503Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.707Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "topic_path.mode_quiz.light.en",
@@ -1359,9 +1409,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.503Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.707Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "topic_path.mode_flashcards.light.en",
@@ -1385,9 +1435,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.503Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.707Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "topic_path.mode_read.light.en",
@@ -1411,9 +1461,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.503Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.708Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "topic_path.empty_content_dialog.light.en",
@@ -1437,9 +1487,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.503Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.708Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "topic_path.share_loading.light.en",
@@ -1463,9 +1513,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.503Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.708Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "topic_path.share_shared.light.en",
@@ -1489,9 +1539,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.503Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.708Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "topic_path.import_confirm.light.en",
@@ -1516,9 +1566,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.503Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.708Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "read_text.quiz_disabled.light.en",
@@ -1541,9 +1591,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.503Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.708Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "read_text.quiz_enabled.light.en",
@@ -1566,9 +1616,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.504Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.708Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "read_text.empty_content.light.en",
@@ -1592,9 +1642,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.504Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.708Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "read_text.reading_aloud.light.en",
@@ -1617,9 +1667,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.504Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.708Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "read_text.scrolled.light.en",
@@ -1643,9 +1693,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.504Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.708Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "read_text.scrolled_bottom.light.en",
@@ -1669,9 +1719,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.504Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.708Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "quiz.unanswered.light.en",
@@ -1694,9 +1744,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.504Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.708Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "quiz.correct.light.en",
@@ -1719,9 +1769,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.504Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.708Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "quiz.wrong.light.en",
@@ -1744,9 +1794,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.504Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.709Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "quiz.lesson_done.light.en",
@@ -1769,9 +1819,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.504Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.709Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "quiz.completed.light.en",
@@ -1794,9 +1844,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.504Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.709Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "quiz.mid_progress.light.en",
@@ -1819,9 +1869,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.504Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.709Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "quiz.mid_progress_wrong.light.en",
@@ -1844,9 +1894,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.504Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.709Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "quiz.revision.light.en",
@@ -1869,9 +1919,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.504Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.709Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "quiz.revision_wrong.light.en",
@@ -1894,9 +1944,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.505Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.709Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "quiz.no_questions.light.en",
@@ -1920,9 +1970,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.505Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.709Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "quiz.long_options.light.en",
@@ -1945,9 +1995,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.505Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.709Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "quiz.long_options_scrolled_mid.light.en",
@@ -1971,9 +2021,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.505Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.709Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_path.new.light.en",
@@ -1997,9 +2047,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.505Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.709Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_path.halfway.light.en",
@@ -2023,9 +2073,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.505Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.709Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_path.done.light.en",
@@ -2049,9 +2099,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.505Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.710Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_step.text.light.en",
@@ -2074,9 +2124,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.505Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.710Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_step.image.light.en",
@@ -2099,9 +2149,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.505Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.710Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_step.cards.light.en",
@@ -2124,9 +2174,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.505Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.710Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_step.callout.light.en",
@@ -2149,9 +2199,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.505Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.710Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_step.simulation.light.en",
@@ -2174,9 +2224,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.505Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.710Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_step.choice.light.en",
@@ -2199,9 +2249,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.505Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.710Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_step.chat.light.en",
@@ -2224,9 +2274,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.506Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.710Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_step.true_false.light.en",
@@ -2249,9 +2299,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.506Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.710Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_step.deck.light.en",
@@ -2274,9 +2324,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.506Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.710Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_step.match.light.en",
@@ -2299,9 +2349,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.506Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.710Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_step.pick.light.en",
@@ -2324,9 +2374,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.506Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.710Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_step.gaps.light.en",
@@ -2349,9 +2399,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.506Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.711Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_step.order.light.en",
@@ -2374,9 +2424,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.506Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.711Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_step.sort.light.en",
@@ -2399,9 +2449,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.506Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.711Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_step.hotspot.light.en",
@@ -2424,9 +2474,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.506Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.711Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_step.type_answer.light.en",
@@ -2449,9 +2499,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.506Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.711Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_step.estimate.light.en",
@@ -2474,9 +2524,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.506Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.711Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_step.open.light.en",
@@ -2499,9 +2549,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.506Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.711Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_step.picture.light.en",
@@ -2524,9 +2574,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.507Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.711Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_step.boss.light.en",
@@ -2549,9 +2599,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.507Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.711Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_speed.default.light.en",
@@ -2574,9 +2624,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.507Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.711Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_summary.lesson.light.en",
@@ -2599,9 +2649,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.507Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.711Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_summary.boss_won.light.en",
@@ -2624,9 +2674,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.507Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.711Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "course_summary.boss_lost.light.en",
@@ -2649,9 +2699,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.507Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.712Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "settings.default.light.en",
@@ -2674,9 +2724,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.507Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.712Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "settings.sound_muted.light.en",
@@ -2699,9 +2749,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.507Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.712Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "settings.scrolled_mid.light.en",
@@ -2725,9 +2775,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.507Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.712Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "settings.scrolled_bottom.light.en",
@@ -2751,9 +2801,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.507Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.712Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "logs.empty.light.en",
@@ -2778,9 +2828,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.507Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.712Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "logs.with_entries.light.en",
@@ -2804,9 +2854,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:20:01.507Z",
-      "attemptSha": "464974639f83"
+      "lastSuccessSha": "e465660bf073",
+      "lastSuccessAt": "2026-12-23T19:45:51.712Z",
+      "attemptSha": "e465660bf073"
     },
     {
       "id": "onboarding_language.default.dark.en",
@@ -2831,31 +2881,6 @@
       "missing": false,
       "lastSuccessSha": "464974639f83",
       "lastSuccessAt": "2026-12-23T17:22:03.937Z",
-      "attemptSha": "464974639f83"
-    },
-    {
-      "id": "onboarding_language.other_highlighted.dark.en",
-      "name": "Onboarding — Language — Other Selected",
-      "screenKey": "onboarding_language",
-      "route": "/onboarding",
-      "theme": "dark",
-      "locale": "en",
-      "state": "other_highlighted",
-      "tags": [
-        "onboarding"
-      ],
-      "group": "Onboarding",
-      "compareKey": "onboarding_language|other_highlighted",
-      "imageUrl": "/screens/thumbs/onboarding_language.other_highlighted.dark.en.webp",
-      "fullImageUrl": "/screens/onboarding_language.other_highlighted.dark.en.png",
-      "size": {
-        "width": 390,
-        "height": 844
-      },
-      "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:22:03.938Z",
       "attemptSha": "464974639f83"
     },
     {
@@ -2989,10 +3014,79 @@
       "attemptSha": "464974639f83"
     },
     {
-      "id": "onboarding_dialogue_name.empty.dark.en",
+      "id": "onboarding_film.12.dark.en",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "dark",
+      "locale": "en",
+      "state": "12",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|12",
+      "imageUrl": "/screens/onboarding_film.12.dark.en.png",
+      "fullImageUrl": "/screens/onboarding_film.12.dark.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_film.32.dark.en",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "dark",
+      "locale": "en",
+      "state": "32",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|32",
+      "imageUrl": "/screens/onboarding_film.32.dark.en.png",
+      "fullImageUrl": "/screens/onboarding_film.32.dark.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_film.46.dark.en",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "dark",
+      "locale": "en",
+      "state": "46",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|46",
+      "imageUrl": "/screens/onboarding_film.46.dark.en.png",
+      "fullImageUrl": "/screens/onboarding_film.46.dark.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_name.empty.dark.en",
       "name": "Onboarding — Name — CTA Off",
-      "screenKey": "onboarding_dialogue_name",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_name",
+      "route": "/onboarding",
       "theme": "dark",
       "locale": "en",
       "state": "empty",
@@ -3001,24 +3095,22 @@
         "empty"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_name|empty",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_name.empty.dark.en.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_name.empty.dark.en.png",
+      "compareKey": "onboarding_name|empty",
+      "imageUrl": "/screens/onboarding_name.empty.dark.en.png",
+      "fullImageUrl": "/screens/onboarding_name.empty.dark.en.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:22:03.939Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_name.filled.dark.en",
+      "id": "onboarding_name.filled.dark.en",
       "name": "Onboarding — Name — CTA On",
-      "screenKey": "onboarding_dialogue_name",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_name",
+      "route": "/onboarding",
       "theme": "dark",
       "locale": "en",
       "state": "filled",
@@ -3026,24 +3118,22 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_name|filled",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_name.filled.dark.en.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_name.filled.dark.en.png",
+      "compareKey": "onboarding_name|filled",
+      "imageUrl": "/screens/onboarding_name.filled.dark.en.png",
+      "fullImageUrl": "/screens/onboarding_name.filled.dark.en.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:22:03.939Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_easy.default.dark.en",
-      "name": "Onboarding — Easy Dialogue",
-      "screenKey": "onboarding_dialogue_easy",
-      "route": "/onboarding-dialogue",
+      "id": "onboarding_quiz.default.dark.en",
+      "name": "Onboarding — First Question",
+      "screenKey": "onboarding_quiz",
+      "route": "/onboarding",
       "theme": "dark",
       "locale": "en",
       "state": "default",
@@ -3051,24 +3141,22 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_easy|default",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_easy.default.dark.en.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_easy.default.dark.en.png",
+      "compareKey": "onboarding_quiz|default",
+      "imageUrl": "/screens/onboarding_quiz.default.dark.en.png",
+      "fullImageUrl": "/screens/onboarding_quiz.default.dark.en.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:22:03.939Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_final.default.dark.en",
+      "id": "onboarding_start.default.dark.en",
       "name": "Onboarding — Start",
-      "screenKey": "onboarding_dialogue_final",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_start",
+      "route": "/onboarding",
       "theme": "dark",
       "locale": "en",
       "state": "default",
@@ -3076,18 +3164,16 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_final|default",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_final.default.dark.en.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_final.default.dark.en.png",
+      "compareKey": "onboarding_start|default",
+      "imageUrl": "/screens/onboarding_start.default.dark.en.png",
+      "fullImageUrl": "/screens/onboarding_start.default.dark.en.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:22:03.939Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
       "id": "home.empty.dark.en",
@@ -5581,31 +5667,6 @@
       "attemptSha": "464974639f83"
     },
     {
-      "id": "onboarding_language.other_highlighted.light.pl",
-      "name": "Onboarding — Language — Other Selected",
-      "screenKey": "onboarding_language",
-      "route": "/onboarding",
-      "theme": "light",
-      "locale": "pl",
-      "state": "other_highlighted",
-      "tags": [
-        "onboarding"
-      ],
-      "group": "Onboarding",
-      "compareKey": "onboarding_language|other_highlighted",
-      "imageUrl": "/screens/thumbs/onboarding_language.other_highlighted.light.pl.webp",
-      "fullImageUrl": "/screens/onboarding_language.other_highlighted.light.pl.png",
-      "size": {
-        "width": 390,
-        "height": 844
-      },
-      "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:24:04.841Z",
-      "attemptSha": "464974639f83"
-    },
-    {
       "id": "language_picker.default.light.pl",
       "name": "Language Picker",
       "screenKey": "language_picker",
@@ -5736,10 +5797,79 @@
       "attemptSha": "464974639f83"
     },
     {
-      "id": "onboarding_dialogue_name.empty.light.pl",
+      "id": "onboarding_film.12.light.pl",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "light",
+      "locale": "pl",
+      "state": "12",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|12",
+      "imageUrl": "/screens/onboarding_film.12.light.pl.png",
+      "fullImageUrl": "/screens/onboarding_film.12.light.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_film.32.light.pl",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "light",
+      "locale": "pl",
+      "state": "32",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|32",
+      "imageUrl": "/screens/onboarding_film.32.light.pl.png",
+      "fullImageUrl": "/screens/onboarding_film.32.light.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_film.46.light.pl",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "light",
+      "locale": "pl",
+      "state": "46",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|46",
+      "imageUrl": "/screens/onboarding_film.46.light.pl.png",
+      "fullImageUrl": "/screens/onboarding_film.46.light.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_name.empty.light.pl",
       "name": "Onboarding — Name — CTA Off",
-      "screenKey": "onboarding_dialogue_name",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_name",
+      "route": "/onboarding",
       "theme": "light",
       "locale": "pl",
       "state": "empty",
@@ -5748,24 +5878,22 @@
         "empty"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_name|empty",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_name.empty.light.pl.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_name.empty.light.pl.png",
+      "compareKey": "onboarding_name|empty",
+      "imageUrl": "/screens/onboarding_name.empty.light.pl.png",
+      "fullImageUrl": "/screens/onboarding_name.empty.light.pl.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:24:04.842Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_name.filled.light.pl",
+      "id": "onboarding_name.filled.light.pl",
       "name": "Onboarding — Name — CTA On",
-      "screenKey": "onboarding_dialogue_name",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_name",
+      "route": "/onboarding",
       "theme": "light",
       "locale": "pl",
       "state": "filled",
@@ -5773,24 +5901,22 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_name|filled",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_name.filled.light.pl.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_name.filled.light.pl.png",
+      "compareKey": "onboarding_name|filled",
+      "imageUrl": "/screens/onboarding_name.filled.light.pl.png",
+      "fullImageUrl": "/screens/onboarding_name.filled.light.pl.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:24:04.842Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_easy.default.light.pl",
-      "name": "Onboarding — Easy Dialogue",
-      "screenKey": "onboarding_dialogue_easy",
-      "route": "/onboarding-dialogue",
+      "id": "onboarding_quiz.default.light.pl",
+      "name": "Onboarding — First Question",
+      "screenKey": "onboarding_quiz",
+      "route": "/onboarding",
       "theme": "light",
       "locale": "pl",
       "state": "default",
@@ -5798,24 +5924,22 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_easy|default",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_easy.default.light.pl.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_easy.default.light.pl.png",
+      "compareKey": "onboarding_quiz|default",
+      "imageUrl": "/screens/onboarding_quiz.default.light.pl.png",
+      "fullImageUrl": "/screens/onboarding_quiz.default.light.pl.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:24:04.842Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_final.default.light.pl",
+      "id": "onboarding_start.default.light.pl",
       "name": "Onboarding — Start",
-      "screenKey": "onboarding_dialogue_final",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_start",
+      "route": "/onboarding",
       "theme": "light",
       "locale": "pl",
       "state": "default",
@@ -5823,18 +5947,16 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_final|default",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_final.default.light.pl.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_final.default.light.pl.png",
+      "compareKey": "onboarding_start|default",
+      "imageUrl": "/screens/onboarding_start.default.light.pl.png",
+      "fullImageUrl": "/screens/onboarding_start.default.light.pl.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:24:04.842Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
       "id": "home.empty.light.pl",
@@ -8328,31 +8450,6 @@
       "attemptSha": "464974639f83"
     },
     {
-      "id": "onboarding_language.other_highlighted.dark.pl",
-      "name": "Onboarding — Language — Other Selected",
-      "screenKey": "onboarding_language",
-      "route": "/onboarding",
-      "theme": "dark",
-      "locale": "pl",
-      "state": "other_highlighted",
-      "tags": [
-        "onboarding"
-      ],
-      "group": "Onboarding",
-      "compareKey": "onboarding_language|other_highlighted",
-      "imageUrl": "/screens/thumbs/onboarding_language.other_highlighted.dark.pl.webp",
-      "fullImageUrl": "/screens/onboarding_language.other_highlighted.dark.pl.png",
-      "size": {
-        "width": 390,
-        "height": 844
-      },
-      "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:26:04.259Z",
-      "attemptSha": "464974639f83"
-    },
-    {
       "id": "language_picker.default.dark.pl",
       "name": "Language Picker",
       "screenKey": "language_picker",
@@ -8483,10 +8580,79 @@
       "attemptSha": "464974639f83"
     },
     {
-      "id": "onboarding_dialogue_name.empty.dark.pl",
+      "id": "onboarding_film.12.dark.pl",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "dark",
+      "locale": "pl",
+      "state": "12",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|12",
+      "imageUrl": "/screens/onboarding_film.12.dark.pl.png",
+      "fullImageUrl": "/screens/onboarding_film.12.dark.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_film.32.dark.pl",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "dark",
+      "locale": "pl",
+      "state": "32",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|32",
+      "imageUrl": "/screens/onboarding_film.32.dark.pl.png",
+      "fullImageUrl": "/screens/onboarding_film.32.dark.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_film.46.dark.pl",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "dark",
+      "locale": "pl",
+      "state": "46",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|46",
+      "imageUrl": "/screens/onboarding_film.46.dark.pl.png",
+      "fullImageUrl": "/screens/onboarding_film.46.dark.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_name.empty.dark.pl",
       "name": "Onboarding — Name — CTA Off",
-      "screenKey": "onboarding_dialogue_name",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_name",
+      "route": "/onboarding",
       "theme": "dark",
       "locale": "pl",
       "state": "empty",
@@ -8495,24 +8661,22 @@
         "empty"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_name|empty",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_name.empty.dark.pl.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_name.empty.dark.pl.png",
+      "compareKey": "onboarding_name|empty",
+      "imageUrl": "/screens/onboarding_name.empty.dark.pl.png",
+      "fullImageUrl": "/screens/onboarding_name.empty.dark.pl.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:26:04.260Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_name.filled.dark.pl",
+      "id": "onboarding_name.filled.dark.pl",
       "name": "Onboarding — Name — CTA On",
-      "screenKey": "onboarding_dialogue_name",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_name",
+      "route": "/onboarding",
       "theme": "dark",
       "locale": "pl",
       "state": "filled",
@@ -8520,24 +8684,22 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_name|filled",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_name.filled.dark.pl.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_name.filled.dark.pl.png",
+      "compareKey": "onboarding_name|filled",
+      "imageUrl": "/screens/onboarding_name.filled.dark.pl.png",
+      "fullImageUrl": "/screens/onboarding_name.filled.dark.pl.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:26:04.260Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_easy.default.dark.pl",
-      "name": "Onboarding — Easy Dialogue",
-      "screenKey": "onboarding_dialogue_easy",
-      "route": "/onboarding-dialogue",
+      "id": "onboarding_quiz.default.dark.pl",
+      "name": "Onboarding — First Question",
+      "screenKey": "onboarding_quiz",
+      "route": "/onboarding",
       "theme": "dark",
       "locale": "pl",
       "state": "default",
@@ -8545,24 +8707,22 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_easy|default",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_easy.default.dark.pl.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_easy.default.dark.pl.png",
+      "compareKey": "onboarding_quiz|default",
+      "imageUrl": "/screens/onboarding_quiz.default.dark.pl.png",
+      "fullImageUrl": "/screens/onboarding_quiz.default.dark.pl.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:26:04.260Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_final.default.dark.pl",
+      "id": "onboarding_start.default.dark.pl",
       "name": "Onboarding — Start",
-      "screenKey": "onboarding_dialogue_final",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_start",
+      "route": "/onboarding",
       "theme": "dark",
       "locale": "pl",
       "state": "default",
@@ -8570,18 +8730,16 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_final|default",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_final.default.dark.pl.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_final.default.dark.pl.png",
+      "compareKey": "onboarding_start|default",
+      "imageUrl": "/screens/onboarding_start.default.dark.pl.png",
+      "fullImageUrl": "/screens/onboarding_start.default.dark.pl.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:26:04.260Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
       "id": "home.empty.dark.pl",
@@ -11075,31 +11233,6 @@
       "attemptSha": "464974639f83"
     },
     {
-      "id": "onboarding_language.other_highlighted.light.es",
-      "name": "Onboarding — Language — Other Selected",
-      "screenKey": "onboarding_language",
-      "route": "/onboarding",
-      "theme": "light",
-      "locale": "es",
-      "state": "other_highlighted",
-      "tags": [
-        "onboarding"
-      ],
-      "group": "Onboarding",
-      "compareKey": "onboarding_language|other_highlighted",
-      "imageUrl": "/screens/thumbs/onboarding_language.other_highlighted.light.es.webp",
-      "fullImageUrl": "/screens/onboarding_language.other_highlighted.light.es.png",
-      "size": {
-        "width": 390,
-        "height": 844
-      },
-      "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:28:05.004Z",
-      "attemptSha": "464974639f83"
-    },
-    {
       "id": "language_picker.default.light.es",
       "name": "Language Picker",
       "screenKey": "language_picker",
@@ -11230,10 +11363,79 @@
       "attemptSha": "464974639f83"
     },
     {
-      "id": "onboarding_dialogue_name.empty.light.es",
+      "id": "onboarding_film.12.light.es",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "light",
+      "locale": "es",
+      "state": "12",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|12",
+      "imageUrl": "/screens/onboarding_film.12.light.es.png",
+      "fullImageUrl": "/screens/onboarding_film.12.light.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_film.32.light.es",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "light",
+      "locale": "es",
+      "state": "32",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|32",
+      "imageUrl": "/screens/onboarding_film.32.light.es.png",
+      "fullImageUrl": "/screens/onboarding_film.32.light.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_film.46.light.es",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "light",
+      "locale": "es",
+      "state": "46",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|46",
+      "imageUrl": "/screens/onboarding_film.46.light.es.png",
+      "fullImageUrl": "/screens/onboarding_film.46.light.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_name.empty.light.es",
       "name": "Onboarding — Name — CTA Off",
-      "screenKey": "onboarding_dialogue_name",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_name",
+      "route": "/onboarding",
       "theme": "light",
       "locale": "es",
       "state": "empty",
@@ -11242,24 +11444,22 @@
         "empty"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_name|empty",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_name.empty.light.es.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_name.empty.light.es.png",
+      "compareKey": "onboarding_name|empty",
+      "imageUrl": "/screens/onboarding_name.empty.light.es.png",
+      "fullImageUrl": "/screens/onboarding_name.empty.light.es.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:28:05.004Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_name.filled.light.es",
+      "id": "onboarding_name.filled.light.es",
       "name": "Onboarding — Name — CTA On",
-      "screenKey": "onboarding_dialogue_name",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_name",
+      "route": "/onboarding",
       "theme": "light",
       "locale": "es",
       "state": "filled",
@@ -11267,24 +11467,22 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_name|filled",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_name.filled.light.es.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_name.filled.light.es.png",
+      "compareKey": "onboarding_name|filled",
+      "imageUrl": "/screens/onboarding_name.filled.light.es.png",
+      "fullImageUrl": "/screens/onboarding_name.filled.light.es.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:28:05.004Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_easy.default.light.es",
-      "name": "Onboarding — Easy Dialogue",
-      "screenKey": "onboarding_dialogue_easy",
-      "route": "/onboarding-dialogue",
+      "id": "onboarding_quiz.default.light.es",
+      "name": "Onboarding — First Question",
+      "screenKey": "onboarding_quiz",
+      "route": "/onboarding",
       "theme": "light",
       "locale": "es",
       "state": "default",
@@ -11292,24 +11490,22 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_easy|default",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_easy.default.light.es.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_easy.default.light.es.png",
+      "compareKey": "onboarding_quiz|default",
+      "imageUrl": "/screens/onboarding_quiz.default.light.es.png",
+      "fullImageUrl": "/screens/onboarding_quiz.default.light.es.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:28:05.004Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_final.default.light.es",
+      "id": "onboarding_start.default.light.es",
       "name": "Onboarding — Start",
-      "screenKey": "onboarding_dialogue_final",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_start",
+      "route": "/onboarding",
       "theme": "light",
       "locale": "es",
       "state": "default",
@@ -11317,18 +11513,16 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_final|default",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_final.default.light.es.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_final.default.light.es.png",
+      "compareKey": "onboarding_start|default",
+      "imageUrl": "/screens/onboarding_start.default.light.es.png",
+      "fullImageUrl": "/screens/onboarding_start.default.light.es.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:28:05.005Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
       "id": "home.empty.light.es",
@@ -13822,31 +14016,6 @@
       "attemptSha": "464974639f83"
     },
     {
-      "id": "onboarding_language.other_highlighted.dark.es",
-      "name": "Onboarding — Language — Other Selected",
-      "screenKey": "onboarding_language",
-      "route": "/onboarding",
-      "theme": "dark",
-      "locale": "es",
-      "state": "other_highlighted",
-      "tags": [
-        "onboarding"
-      ],
-      "group": "Onboarding",
-      "compareKey": "onboarding_language|other_highlighted",
-      "imageUrl": "/screens/thumbs/onboarding_language.other_highlighted.dark.es.webp",
-      "fullImageUrl": "/screens/onboarding_language.other_highlighted.dark.es.png",
-      "size": {
-        "width": 390,
-        "height": 844
-      },
-      "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:30:04.533Z",
-      "attemptSha": "464974639f83"
-    },
-    {
       "id": "language_picker.default.dark.es",
       "name": "Language Picker",
       "screenKey": "language_picker",
@@ -13977,10 +14146,79 @@
       "attemptSha": "464974639f83"
     },
     {
-      "id": "onboarding_dialogue_name.empty.dark.es",
+      "id": "onboarding_film.12.dark.es",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "dark",
+      "locale": "es",
+      "state": "12",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|12",
+      "imageUrl": "/screens/onboarding_film.12.dark.es.png",
+      "fullImageUrl": "/screens/onboarding_film.12.dark.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_film.32.dark.es",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "dark",
+      "locale": "es",
+      "state": "32",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|32",
+      "imageUrl": "/screens/onboarding_film.32.dark.es.png",
+      "fullImageUrl": "/screens/onboarding_film.32.dark.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_film.46.dark.es",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "dark",
+      "locale": "es",
+      "state": "46",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|46",
+      "imageUrl": "/screens/onboarding_film.46.dark.es.png",
+      "fullImageUrl": "/screens/onboarding_film.46.dark.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_name.empty.dark.es",
       "name": "Onboarding — Name — CTA Off",
-      "screenKey": "onboarding_dialogue_name",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_name",
+      "route": "/onboarding",
       "theme": "dark",
       "locale": "es",
       "state": "empty",
@@ -13989,24 +14227,22 @@
         "empty"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_name|empty",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_name.empty.dark.es.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_name.empty.dark.es.png",
+      "compareKey": "onboarding_name|empty",
+      "imageUrl": "/screens/onboarding_name.empty.dark.es.png",
+      "fullImageUrl": "/screens/onboarding_name.empty.dark.es.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:30:04.534Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_name.filled.dark.es",
+      "id": "onboarding_name.filled.dark.es",
       "name": "Onboarding — Name — CTA On",
-      "screenKey": "onboarding_dialogue_name",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_name",
+      "route": "/onboarding",
       "theme": "dark",
       "locale": "es",
       "state": "filled",
@@ -14014,24 +14250,22 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_name|filled",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_name.filled.dark.es.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_name.filled.dark.es.png",
+      "compareKey": "onboarding_name|filled",
+      "imageUrl": "/screens/onboarding_name.filled.dark.es.png",
+      "fullImageUrl": "/screens/onboarding_name.filled.dark.es.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:30:04.534Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_easy.default.dark.es",
-      "name": "Onboarding — Easy Dialogue",
-      "screenKey": "onboarding_dialogue_easy",
-      "route": "/onboarding-dialogue",
+      "id": "onboarding_quiz.default.dark.es",
+      "name": "Onboarding — First Question",
+      "screenKey": "onboarding_quiz",
+      "route": "/onboarding",
       "theme": "dark",
       "locale": "es",
       "state": "default",
@@ -14039,24 +14273,22 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_easy|default",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_easy.default.dark.es.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_easy.default.dark.es.png",
+      "compareKey": "onboarding_quiz|default",
+      "imageUrl": "/screens/onboarding_quiz.default.dark.es.png",
+      "fullImageUrl": "/screens/onboarding_quiz.default.dark.es.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:30:04.534Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_final.default.dark.es",
+      "id": "onboarding_start.default.dark.es",
       "name": "Onboarding — Start",
-      "screenKey": "onboarding_dialogue_final",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_start",
+      "route": "/onboarding",
       "theme": "dark",
       "locale": "es",
       "state": "default",
@@ -14064,18 +14296,16 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_final|default",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_final.default.dark.es.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_final.default.dark.es.png",
+      "compareKey": "onboarding_start|default",
+      "imageUrl": "/screens/onboarding_start.default.dark.es.png",
+      "fullImageUrl": "/screens/onboarding_start.default.dark.es.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:30:04.534Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
       "id": "home.empty.dark.es",
@@ -16569,31 +16799,6 @@
       "attemptSha": "464974639f83"
     },
     {
-      "id": "onboarding_language.other_highlighted.light.de",
-      "name": "Onboarding — Language — Other Selected",
-      "screenKey": "onboarding_language",
-      "route": "/onboarding",
-      "theme": "light",
-      "locale": "de",
-      "state": "other_highlighted",
-      "tags": [
-        "onboarding"
-      ],
-      "group": "Onboarding",
-      "compareKey": "onboarding_language|other_highlighted",
-      "imageUrl": "/screens/thumbs/onboarding_language.other_highlighted.light.de.webp",
-      "fullImageUrl": "/screens/onboarding_language.other_highlighted.light.de.png",
-      "size": {
-        "width": 390,
-        "height": 844
-      },
-      "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:32:04.681Z",
-      "attemptSha": "464974639f83"
-    },
-    {
       "id": "language_picker.default.light.de",
       "name": "Language Picker",
       "screenKey": "language_picker",
@@ -16724,10 +16929,79 @@
       "attemptSha": "464974639f83"
     },
     {
-      "id": "onboarding_dialogue_name.empty.light.de",
+      "id": "onboarding_film.12.light.de",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "light",
+      "locale": "de",
+      "state": "12",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|12",
+      "imageUrl": "/screens/onboarding_film.12.light.de.png",
+      "fullImageUrl": "/screens/onboarding_film.12.light.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_film.32.light.de",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "light",
+      "locale": "de",
+      "state": "32",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|32",
+      "imageUrl": "/screens/onboarding_film.32.light.de.png",
+      "fullImageUrl": "/screens/onboarding_film.32.light.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_film.46.light.de",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "light",
+      "locale": "de",
+      "state": "46",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|46",
+      "imageUrl": "/screens/onboarding_film.46.light.de.png",
+      "fullImageUrl": "/screens/onboarding_film.46.light.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_name.empty.light.de",
       "name": "Onboarding — Name — CTA Off",
-      "screenKey": "onboarding_dialogue_name",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_name",
+      "route": "/onboarding",
       "theme": "light",
       "locale": "de",
       "state": "empty",
@@ -16736,24 +17010,22 @@
         "empty"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_name|empty",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_name.empty.light.de.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_name.empty.light.de.png",
+      "compareKey": "onboarding_name|empty",
+      "imageUrl": "/screens/onboarding_name.empty.light.de.png",
+      "fullImageUrl": "/screens/onboarding_name.empty.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:32:04.682Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_name.filled.light.de",
+      "id": "onboarding_name.filled.light.de",
       "name": "Onboarding — Name — CTA On",
-      "screenKey": "onboarding_dialogue_name",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_name",
+      "route": "/onboarding",
       "theme": "light",
       "locale": "de",
       "state": "filled",
@@ -16761,24 +17033,22 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_name|filled",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_name.filled.light.de.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_name.filled.light.de.png",
+      "compareKey": "onboarding_name|filled",
+      "imageUrl": "/screens/onboarding_name.filled.light.de.png",
+      "fullImageUrl": "/screens/onboarding_name.filled.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:32:04.682Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_easy.default.light.de",
-      "name": "Onboarding — Easy Dialogue",
-      "screenKey": "onboarding_dialogue_easy",
-      "route": "/onboarding-dialogue",
+      "id": "onboarding_quiz.default.light.de",
+      "name": "Onboarding — First Question",
+      "screenKey": "onboarding_quiz",
+      "route": "/onboarding",
       "theme": "light",
       "locale": "de",
       "state": "default",
@@ -16786,24 +17056,22 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_easy|default",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_easy.default.light.de.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_easy.default.light.de.png",
+      "compareKey": "onboarding_quiz|default",
+      "imageUrl": "/screens/onboarding_quiz.default.light.de.png",
+      "fullImageUrl": "/screens/onboarding_quiz.default.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:32:04.682Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_final.default.light.de",
+      "id": "onboarding_start.default.light.de",
       "name": "Onboarding — Start",
-      "screenKey": "onboarding_dialogue_final",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_start",
+      "route": "/onboarding",
       "theme": "light",
       "locale": "de",
       "state": "default",
@@ -16811,18 +17079,16 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_final|default",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_final.default.light.de.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_final.default.light.de.png",
+      "compareKey": "onboarding_start|default",
+      "imageUrl": "/screens/onboarding_start.default.light.de.png",
+      "fullImageUrl": "/screens/onboarding_start.default.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:32:04.682Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
       "id": "home.empty.light.de",
@@ -19316,31 +19582,6 @@
       "attemptSha": "464974639f83"
     },
     {
-      "id": "onboarding_language.other_highlighted.dark.de",
-      "name": "Onboarding — Language — Other Selected",
-      "screenKey": "onboarding_language",
-      "route": "/onboarding",
-      "theme": "dark",
-      "locale": "de",
-      "state": "other_highlighted",
-      "tags": [
-        "onboarding"
-      ],
-      "group": "Onboarding",
-      "compareKey": "onboarding_language|other_highlighted",
-      "imageUrl": "/screens/thumbs/onboarding_language.other_highlighted.dark.de.webp",
-      "fullImageUrl": "/screens/onboarding_language.other_highlighted.dark.de.png",
-      "size": {
-        "width": 390,
-        "height": 844
-      },
-      "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:34:07.567Z",
-      "attemptSha": "464974639f83"
-    },
-    {
       "id": "language_picker.default.dark.de",
       "name": "Language Picker",
       "screenKey": "language_picker",
@@ -19471,10 +19712,79 @@
       "attemptSha": "464974639f83"
     },
     {
-      "id": "onboarding_dialogue_name.empty.dark.de",
+      "id": "onboarding_film.12.dark.de",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "dark",
+      "locale": "de",
+      "state": "12",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|12",
+      "imageUrl": "/screens/onboarding_film.12.dark.de.png",
+      "fullImageUrl": "/screens/onboarding_film.12.dark.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_film.32.dark.de",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "dark",
+      "locale": "de",
+      "state": "32",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|32",
+      "imageUrl": "/screens/onboarding_film.32.dark.de.png",
+      "fullImageUrl": "/screens/onboarding_film.32.dark.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_film.46.dark.de",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "dark",
+      "locale": "de",
+      "state": "46",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|46",
+      "imageUrl": "/screens/onboarding_film.46.dark.de.png",
+      "fullImageUrl": "/screens/onboarding_film.46.dark.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_name.empty.dark.de",
       "name": "Onboarding — Name — CTA Off",
-      "screenKey": "onboarding_dialogue_name",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_name",
+      "route": "/onboarding",
       "theme": "dark",
       "locale": "de",
       "state": "empty",
@@ -19483,24 +19793,22 @@
         "empty"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_name|empty",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_name.empty.dark.de.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_name.empty.dark.de.png",
+      "compareKey": "onboarding_name|empty",
+      "imageUrl": "/screens/onboarding_name.empty.dark.de.png",
+      "fullImageUrl": "/screens/onboarding_name.empty.dark.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:34:07.569Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_name.filled.dark.de",
+      "id": "onboarding_name.filled.dark.de",
       "name": "Onboarding — Name — CTA On",
-      "screenKey": "onboarding_dialogue_name",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_name",
+      "route": "/onboarding",
       "theme": "dark",
       "locale": "de",
       "state": "filled",
@@ -19508,24 +19816,22 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_name|filled",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_name.filled.dark.de.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_name.filled.dark.de.png",
+      "compareKey": "onboarding_name|filled",
+      "imageUrl": "/screens/onboarding_name.filled.dark.de.png",
+      "fullImageUrl": "/screens/onboarding_name.filled.dark.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:34:07.569Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_easy.default.dark.de",
-      "name": "Onboarding — Easy Dialogue",
-      "screenKey": "onboarding_dialogue_easy",
-      "route": "/onboarding-dialogue",
+      "id": "onboarding_quiz.default.dark.de",
+      "name": "Onboarding — First Question",
+      "screenKey": "onboarding_quiz",
+      "route": "/onboarding",
       "theme": "dark",
       "locale": "de",
       "state": "default",
@@ -19533,24 +19839,22 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_easy|default",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_easy.default.dark.de.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_easy.default.dark.de.png",
+      "compareKey": "onboarding_quiz|default",
+      "imageUrl": "/screens/onboarding_quiz.default.dark.de.png",
+      "fullImageUrl": "/screens/onboarding_quiz.default.dark.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:34:07.569Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_final.default.dark.de",
+      "id": "onboarding_start.default.dark.de",
       "name": "Onboarding — Start",
-      "screenKey": "onboarding_dialogue_final",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_start",
+      "route": "/onboarding",
       "theme": "dark",
       "locale": "de",
       "state": "default",
@@ -19558,18 +19862,16 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_final|default",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_final.default.dark.de.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_final.default.dark.de.png",
+      "compareKey": "onboarding_start|default",
+      "imageUrl": "/screens/onboarding_start.default.dark.de.png",
+      "fullImageUrl": "/screens/onboarding_start.default.dark.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:34:07.569Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
       "id": "home.empty.dark.de",
@@ -22063,31 +22365,6 @@
       "attemptSha": "464974639f83"
     },
     {
-      "id": "onboarding_language.other_highlighted.light.fr",
-      "name": "Onboarding — Language — Other Selected",
-      "screenKey": "onboarding_language",
-      "route": "/onboarding",
-      "theme": "light",
-      "locale": "fr",
-      "state": "other_highlighted",
-      "tags": [
-        "onboarding"
-      ],
-      "group": "Onboarding",
-      "compareKey": "onboarding_language|other_highlighted",
-      "imageUrl": "/screens/thumbs/onboarding_language.other_highlighted.light.fr.webp",
-      "fullImageUrl": "/screens/onboarding_language.other_highlighted.light.fr.png",
-      "size": {
-        "width": 390,
-        "height": 844
-      },
-      "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:36:08.506Z",
-      "attemptSha": "464974639f83"
-    },
-    {
       "id": "language_picker.default.light.fr",
       "name": "Language Picker",
       "screenKey": "language_picker",
@@ -22218,10 +22495,79 @@
       "attemptSha": "464974639f83"
     },
     {
-      "id": "onboarding_dialogue_name.empty.light.fr",
+      "id": "onboarding_film.12.light.fr",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "light",
+      "locale": "fr",
+      "state": "12",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|12",
+      "imageUrl": "/screens/onboarding_film.12.light.fr.png",
+      "fullImageUrl": "/screens/onboarding_film.12.light.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_film.32.light.fr",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "light",
+      "locale": "fr",
+      "state": "32",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|32",
+      "imageUrl": "/screens/onboarding_film.32.light.fr.png",
+      "fullImageUrl": "/screens/onboarding_film.32.light.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_film.46.light.fr",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "light",
+      "locale": "fr",
+      "state": "46",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|46",
+      "imageUrl": "/screens/onboarding_film.46.light.fr.png",
+      "fullImageUrl": "/screens/onboarding_film.46.light.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_name.empty.light.fr",
       "name": "Onboarding — Name — CTA Off",
-      "screenKey": "onboarding_dialogue_name",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_name",
+      "route": "/onboarding",
       "theme": "light",
       "locale": "fr",
       "state": "empty",
@@ -22230,24 +22576,22 @@
         "empty"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_name|empty",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_name.empty.light.fr.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_name.empty.light.fr.png",
+      "compareKey": "onboarding_name|empty",
+      "imageUrl": "/screens/onboarding_name.empty.light.fr.png",
+      "fullImageUrl": "/screens/onboarding_name.empty.light.fr.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:36:08.508Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_name.filled.light.fr",
+      "id": "onboarding_name.filled.light.fr",
       "name": "Onboarding — Name — CTA On",
-      "screenKey": "onboarding_dialogue_name",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_name",
+      "route": "/onboarding",
       "theme": "light",
       "locale": "fr",
       "state": "filled",
@@ -22255,24 +22599,22 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_name|filled",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_name.filled.light.fr.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_name.filled.light.fr.png",
+      "compareKey": "onboarding_name|filled",
+      "imageUrl": "/screens/onboarding_name.filled.light.fr.png",
+      "fullImageUrl": "/screens/onboarding_name.filled.light.fr.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:36:08.508Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_easy.default.light.fr",
-      "name": "Onboarding — Easy Dialogue",
-      "screenKey": "onboarding_dialogue_easy",
-      "route": "/onboarding-dialogue",
+      "id": "onboarding_quiz.default.light.fr",
+      "name": "Onboarding — First Question",
+      "screenKey": "onboarding_quiz",
+      "route": "/onboarding",
       "theme": "light",
       "locale": "fr",
       "state": "default",
@@ -22280,24 +22622,22 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_easy|default",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_easy.default.light.fr.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_easy.default.light.fr.png",
+      "compareKey": "onboarding_quiz|default",
+      "imageUrl": "/screens/onboarding_quiz.default.light.fr.png",
+      "fullImageUrl": "/screens/onboarding_quiz.default.light.fr.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:36:08.508Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_final.default.light.fr",
+      "id": "onboarding_start.default.light.fr",
       "name": "Onboarding — Start",
-      "screenKey": "onboarding_dialogue_final",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_start",
+      "route": "/onboarding",
       "theme": "light",
       "locale": "fr",
       "state": "default",
@@ -22305,18 +22645,16 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_final|default",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_final.default.light.fr.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_final.default.light.fr.png",
+      "compareKey": "onboarding_start|default",
+      "imageUrl": "/screens/onboarding_start.default.light.fr.png",
+      "fullImageUrl": "/screens/onboarding_start.default.light.fr.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:36:08.508Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
       "id": "home.empty.light.fr",
@@ -24810,31 +25148,6 @@
       "attemptSha": "464974639f83"
     },
     {
-      "id": "onboarding_language.other_highlighted.dark.fr",
-      "name": "Onboarding — Language — Other Selected",
-      "screenKey": "onboarding_language",
-      "route": "/onboarding",
-      "theme": "dark",
-      "locale": "fr",
-      "state": "other_highlighted",
-      "tags": [
-        "onboarding"
-      ],
-      "group": "Onboarding",
-      "compareKey": "onboarding_language|other_highlighted",
-      "imageUrl": "/screens/thumbs/onboarding_language.other_highlighted.dark.fr.webp",
-      "fullImageUrl": "/screens/onboarding_language.other_highlighted.dark.fr.png",
-      "size": {
-        "width": 390,
-        "height": 844
-      },
-      "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:38:10.913Z",
-      "attemptSha": "464974639f83"
-    },
-    {
       "id": "language_picker.default.dark.fr",
       "name": "Language Picker",
       "screenKey": "language_picker",
@@ -24965,10 +25278,79 @@
       "attemptSha": "464974639f83"
     },
     {
-      "id": "onboarding_dialogue_name.empty.dark.fr",
+      "id": "onboarding_film.12.dark.fr",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "dark",
+      "locale": "fr",
+      "state": "12",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|12",
+      "imageUrl": "/screens/onboarding_film.12.dark.fr.png",
+      "fullImageUrl": "/screens/onboarding_film.12.dark.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_film.32.dark.fr",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "dark",
+      "locale": "fr",
+      "state": "32",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|32",
+      "imageUrl": "/screens/onboarding_film.32.dark.fr.png",
+      "fullImageUrl": "/screens/onboarding_film.32.dark.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_film.46.dark.fr",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "dark",
+      "locale": "fr",
+      "state": "46",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|46",
+      "imageUrl": "/screens/onboarding_film.46.dark.fr.png",
+      "fullImageUrl": "/screens/onboarding_film.46.dark.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_name.empty.dark.fr",
       "name": "Onboarding — Name — CTA Off",
-      "screenKey": "onboarding_dialogue_name",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_name",
+      "route": "/onboarding",
       "theme": "dark",
       "locale": "fr",
       "state": "empty",
@@ -24977,24 +25359,22 @@
         "empty"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_name|empty",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_name.empty.dark.fr.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_name.empty.dark.fr.png",
+      "compareKey": "onboarding_name|empty",
+      "imageUrl": "/screens/onboarding_name.empty.dark.fr.png",
+      "fullImageUrl": "/screens/onboarding_name.empty.dark.fr.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:38:10.914Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_name.filled.dark.fr",
+      "id": "onboarding_name.filled.dark.fr",
       "name": "Onboarding — Name — CTA On",
-      "screenKey": "onboarding_dialogue_name",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_name",
+      "route": "/onboarding",
       "theme": "dark",
       "locale": "fr",
       "state": "filled",
@@ -25002,24 +25382,22 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_name|filled",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_name.filled.dark.fr.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_name.filled.dark.fr.png",
+      "compareKey": "onboarding_name|filled",
+      "imageUrl": "/screens/onboarding_name.filled.dark.fr.png",
+      "fullImageUrl": "/screens/onboarding_name.filled.dark.fr.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:38:10.914Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_easy.default.dark.fr",
-      "name": "Onboarding — Easy Dialogue",
-      "screenKey": "onboarding_dialogue_easy",
-      "route": "/onboarding-dialogue",
+      "id": "onboarding_quiz.default.dark.fr",
+      "name": "Onboarding — First Question",
+      "screenKey": "onboarding_quiz",
+      "route": "/onboarding",
       "theme": "dark",
       "locale": "fr",
       "state": "default",
@@ -25027,24 +25405,22 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_easy|default",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_easy.default.dark.fr.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_easy.default.dark.fr.png",
+      "compareKey": "onboarding_quiz|default",
+      "imageUrl": "/screens/onboarding_quiz.default.dark.fr.png",
+      "fullImageUrl": "/screens/onboarding_quiz.default.dark.fr.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:38:10.914Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_final.default.dark.fr",
+      "id": "onboarding_start.default.dark.fr",
       "name": "Onboarding — Start",
-      "screenKey": "onboarding_dialogue_final",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_start",
+      "route": "/onboarding",
       "theme": "dark",
       "locale": "fr",
       "state": "default",
@@ -25052,18 +25428,16 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_final|default",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_final.default.dark.fr.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_final.default.dark.fr.png",
+      "compareKey": "onboarding_start|default",
+      "imageUrl": "/screens/onboarding_start.default.dark.fr.png",
+      "fullImageUrl": "/screens/onboarding_start.default.dark.fr.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:38:10.914Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
       "id": "home.empty.dark.fr",
@@ -27557,31 +27931,6 @@
       "attemptSha": "464974639f83"
     },
     {
-      "id": "onboarding_language.other_highlighted.light.uk",
-      "name": "Onboarding — Language — Other Selected",
-      "screenKey": "onboarding_language",
-      "route": "/onboarding",
-      "theme": "light",
-      "locale": "uk",
-      "state": "other_highlighted",
-      "tags": [
-        "onboarding"
-      ],
-      "group": "Onboarding",
-      "compareKey": "onboarding_language|other_highlighted",
-      "imageUrl": "/screens/thumbs/onboarding_language.other_highlighted.light.uk.webp",
-      "fullImageUrl": "/screens/onboarding_language.other_highlighted.light.uk.png",
-      "size": {
-        "width": 390,
-        "height": 844
-      },
-      "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:40:15.721Z",
-      "attemptSha": "464974639f83"
-    },
-    {
       "id": "language_picker.default.light.uk",
       "name": "Language Picker",
       "screenKey": "language_picker",
@@ -27712,10 +28061,79 @@
       "attemptSha": "464974639f83"
     },
     {
-      "id": "onboarding_dialogue_name.empty.light.uk",
+      "id": "onboarding_film.12.light.uk",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "light",
+      "locale": "uk",
+      "state": "12",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|12",
+      "imageUrl": "/screens/onboarding_film.12.light.uk.png",
+      "fullImageUrl": "/screens/onboarding_film.12.light.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_film.32.light.uk",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "light",
+      "locale": "uk",
+      "state": "32",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|32",
+      "imageUrl": "/screens/onboarding_film.32.light.uk.png",
+      "fullImageUrl": "/screens/onboarding_film.32.light.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_film.46.light.uk",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "light",
+      "locale": "uk",
+      "state": "46",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|46",
+      "imageUrl": "/screens/onboarding_film.46.light.uk.png",
+      "fullImageUrl": "/screens/onboarding_film.46.light.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_name.empty.light.uk",
       "name": "Onboarding — Name — CTA Off",
-      "screenKey": "onboarding_dialogue_name",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_name",
+      "route": "/onboarding",
       "theme": "light",
       "locale": "uk",
       "state": "empty",
@@ -27724,24 +28142,22 @@
         "empty"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_name|empty",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_name.empty.light.uk.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_name.empty.light.uk.png",
+      "compareKey": "onboarding_name|empty",
+      "imageUrl": "/screens/onboarding_name.empty.light.uk.png",
+      "fullImageUrl": "/screens/onboarding_name.empty.light.uk.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:40:15.724Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_name.filled.light.uk",
+      "id": "onboarding_name.filled.light.uk",
       "name": "Onboarding — Name — CTA On",
-      "screenKey": "onboarding_dialogue_name",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_name",
+      "route": "/onboarding",
       "theme": "light",
       "locale": "uk",
       "state": "filled",
@@ -27749,24 +28165,22 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_name|filled",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_name.filled.light.uk.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_name.filled.light.uk.png",
+      "compareKey": "onboarding_name|filled",
+      "imageUrl": "/screens/onboarding_name.filled.light.uk.png",
+      "fullImageUrl": "/screens/onboarding_name.filled.light.uk.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:40:15.724Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_easy.default.light.uk",
-      "name": "Onboarding — Easy Dialogue",
-      "screenKey": "onboarding_dialogue_easy",
-      "route": "/onboarding-dialogue",
+      "id": "onboarding_quiz.default.light.uk",
+      "name": "Onboarding — First Question",
+      "screenKey": "onboarding_quiz",
+      "route": "/onboarding",
       "theme": "light",
       "locale": "uk",
       "state": "default",
@@ -27774,24 +28188,22 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_easy|default",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_easy.default.light.uk.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_easy.default.light.uk.png",
+      "compareKey": "onboarding_quiz|default",
+      "imageUrl": "/screens/onboarding_quiz.default.light.uk.png",
+      "fullImageUrl": "/screens/onboarding_quiz.default.light.uk.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:40:15.724Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_final.default.light.uk",
+      "id": "onboarding_start.default.light.uk",
       "name": "Onboarding — Start",
-      "screenKey": "onboarding_dialogue_final",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_start",
+      "route": "/onboarding",
       "theme": "light",
       "locale": "uk",
       "state": "default",
@@ -27799,18 +28211,16 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_final|default",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_final.default.light.uk.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_final.default.light.uk.png",
+      "compareKey": "onboarding_start|default",
+      "imageUrl": "/screens/onboarding_start.default.light.uk.png",
+      "fullImageUrl": "/screens/onboarding_start.default.light.uk.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:40:15.724Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
       "id": "home.empty.light.uk",
@@ -30304,31 +30714,6 @@
       "attemptSha": "464974639f83"
     },
     {
-      "id": "onboarding_language.other_highlighted.dark.uk",
-      "name": "Onboarding — Language — Other Selected",
-      "screenKey": "onboarding_language",
-      "route": "/onboarding",
-      "theme": "dark",
-      "locale": "uk",
-      "state": "other_highlighted",
-      "tags": [
-        "onboarding"
-      ],
-      "group": "Onboarding",
-      "compareKey": "onboarding_language|other_highlighted",
-      "imageUrl": "/screens/thumbs/onboarding_language.other_highlighted.dark.uk.webp",
-      "fullImageUrl": "/screens/onboarding_language.other_highlighted.dark.uk.png",
-      "size": {
-        "width": 390,
-        "height": 844
-      },
-      "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:42:18.625Z",
-      "attemptSha": "464974639f83"
-    },
-    {
       "id": "language_picker.default.dark.uk",
       "name": "Language Picker",
       "screenKey": "language_picker",
@@ -30459,10 +30844,79 @@
       "attemptSha": "464974639f83"
     },
     {
-      "id": "onboarding_dialogue_name.empty.dark.uk",
+      "id": "onboarding_film.12.dark.uk",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "dark",
+      "locale": "uk",
+      "state": "12",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|12",
+      "imageUrl": "/screens/onboarding_film.12.dark.uk.png",
+      "fullImageUrl": "/screens/onboarding_film.12.dark.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_film.32.dark.uk",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "dark",
+      "locale": "uk",
+      "state": "32",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|32",
+      "imageUrl": "/screens/onboarding_film.32.dark.uk.png",
+      "fullImageUrl": "/screens/onboarding_film.32.dark.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_film.46.dark.uk",
+      "name": "Onboarding — Film",
+      "screenKey": "onboarding_film",
+      "route": "/onboarding",
+      "theme": "dark",
+      "locale": "uk",
+      "state": "46",
+      "tags": [
+        "onboarding"
+      ],
+      "group": "Onboarding",
+      "compareKey": "onboarding_film|46",
+      "imageUrl": "/screens/onboarding_film.46.dark.uk.png",
+      "fullImageUrl": "/screens/onboarding_film.46.dark.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "onboarding_name.empty.dark.uk",
       "name": "Onboarding — Name — CTA Off",
-      "screenKey": "onboarding_dialogue_name",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_name",
+      "route": "/onboarding",
       "theme": "dark",
       "locale": "uk",
       "state": "empty",
@@ -30471,24 +30925,22 @@
         "empty"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_name|empty",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_name.empty.dark.uk.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_name.empty.dark.uk.png",
+      "compareKey": "onboarding_name|empty",
+      "imageUrl": "/screens/onboarding_name.empty.dark.uk.png",
+      "fullImageUrl": "/screens/onboarding_name.empty.dark.uk.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:42:18.626Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_name.filled.dark.uk",
+      "id": "onboarding_name.filled.dark.uk",
       "name": "Onboarding — Name — CTA On",
-      "screenKey": "onboarding_dialogue_name",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_name",
+      "route": "/onboarding",
       "theme": "dark",
       "locale": "uk",
       "state": "filled",
@@ -30496,24 +30948,22 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_name|filled",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_name.filled.dark.uk.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_name.filled.dark.uk.png",
+      "compareKey": "onboarding_name|filled",
+      "imageUrl": "/screens/onboarding_name.filled.dark.uk.png",
+      "fullImageUrl": "/screens/onboarding_name.filled.dark.uk.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:42:18.626Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_easy.default.dark.uk",
-      "name": "Onboarding — Easy Dialogue",
-      "screenKey": "onboarding_dialogue_easy",
-      "route": "/onboarding-dialogue",
+      "id": "onboarding_quiz.default.dark.uk",
+      "name": "Onboarding — First Question",
+      "screenKey": "onboarding_quiz",
+      "route": "/onboarding",
       "theme": "dark",
       "locale": "uk",
       "state": "default",
@@ -30521,24 +30971,22 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_easy|default",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_easy.default.dark.uk.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_easy.default.dark.uk.png",
+      "compareKey": "onboarding_quiz|default",
+      "imageUrl": "/screens/onboarding_quiz.default.dark.uk.png",
+      "fullImageUrl": "/screens/onboarding_quiz.default.dark.uk.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:42:18.626Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
-      "id": "onboarding_dialogue_final.default.dark.uk",
+      "id": "onboarding_start.default.dark.uk",
       "name": "Onboarding — Start",
-      "screenKey": "onboarding_dialogue_final",
-      "route": "/onboarding-dialogue",
+      "screenKey": "onboarding_start",
+      "route": "/onboarding",
       "theme": "dark",
       "locale": "uk",
       "state": "default",
@@ -30546,18 +30994,16 @@
         "onboarding"
       ],
       "group": "Onboarding",
-      "compareKey": "onboarding_dialogue_final|default",
-      "imageUrl": "/screens/thumbs/onboarding_dialogue_final.default.dark.uk.webp",
-      "fullImageUrl": "/screens/onboarding_dialogue_final.default.dark.uk.png",
+      "compareKey": "onboarding_start|default",
+      "imageUrl": "/screens/onboarding_start.default.dark.uk.png",
+      "fullImageUrl": "/screens/onboarding_start.default.dark.uk.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": false,
-      "lastSuccessSha": "464974639f83",
-      "lastSuccessAt": "2026-12-23T17:42:18.626Z",
-      "attemptSha": "464974639f83"
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
       "id": "home.empty.dark.uk",
