@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-23T13:59:06.416Z",
+  "generatedAt": "2026-12-23T14:01:46.442Z",
   "gitSha": "095320ef4211",
   "appVersion": "preview-capture",
   "flutterPreviewBaseUrl": "/app/",
@@ -9,7 +9,7 @@
     "total": 1788,
     "failed": 0,
     "keptOld": 0,
-    "missing": 162,
+    "missing": 135,
     "stale": 0
   },
   "device": {
@@ -23146,9 +23146,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.594Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.357Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_language.other_highlighted.light.de",
@@ -23171,9 +23171,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.595Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.358Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "language_picker.default.light.de",
@@ -23196,9 +23196,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.595Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.358Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "language_picker.no_selection.light.de",
@@ -23222,9 +23222,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.595Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.358Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "language_picker.search.light.de",
@@ -23248,9 +23248,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.595Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.358Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "language_picker.search_empty.light.de",
@@ -23275,9 +23275,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.595Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.358Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "language_picker.scrolled_mid.light.de",
@@ -23301,9 +23301,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.596Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.358Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_q1.default.light.de",
@@ -23326,9 +23326,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.596Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.358Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_q1.option_selected.light.de",
@@ -23351,9 +23351,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.596Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.358Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_q2.default.light.de",
@@ -23376,9 +23376,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.596Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.358Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_q2.option_selected.light.de",
@@ -23401,9 +23401,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.596Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.358Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_q3.default.light.de",
@@ -23426,9 +23426,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.596Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.359Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_q3.option_selected.light.de",
@@ -23451,9 +23451,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.596Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.359Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_name.empty.light.de",
@@ -23477,9 +23477,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.596Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.359Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_name.filled.light.de",
@@ -23502,9 +23502,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.596Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.359Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_video.video_google_ai_studio.light.de",
@@ -23530,9 +23530,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.596Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.359Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_video.video_groq.light.de",
@@ -23558,9 +23558,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.596Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.359Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_video.video_cerebras.light.de",
@@ -23586,9 +23586,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.597Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.359Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_video.video_open_router.light.de",
@@ -23614,9 +23614,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.597Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.359Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_video.video_openai.light.de",
@@ -23642,9 +23642,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.597Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.359Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_video.video_sambanova.light.de",
@@ -23670,9 +23670,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.597Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.359Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_video.video_mistral.light.de",
@@ -23698,9 +23698,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.597Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.359Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_video.video_zai.light.de",
@@ -23726,9 +23726,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.597Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.359Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_api_key.api_key_google_ai_studio.light.de",
@@ -23754,9 +23754,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.597Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.359Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_api_key.api_key_groq.light.de",
@@ -23782,9 +23782,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.597Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.359Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_api_key.api_key_cerebras.light.de",
@@ -23810,9 +23810,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.597Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.359Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_api_key.api_key_open_router.light.de",
@@ -23838,9 +23838,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.597Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.360Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_api_key.api_key_openai.light.de",
@@ -23866,9 +23866,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.597Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.360Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_api_key.api_key_sambanova.light.de",
@@ -23894,9 +23894,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.597Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.360Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_api_key.api_key_mistral.light.de",
@@ -23922,9 +23922,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.597Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.360Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_api_key.api_key_zai.light.de",
@@ -23950,9 +23950,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.597Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.360Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_api_key.testing.light.de",
@@ -23977,9 +23977,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.597Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.360Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_api_key.error.light.de",
@@ -24005,9 +24005,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.598Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.360Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_api_key.visible.light.de",
@@ -24032,9 +24032,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.598Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.360Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_api_key.provider_dialog.light.de",
@@ -24060,9 +24060,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.598Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.360Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_easy.default.light.de",
@@ -24085,9 +24085,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.598Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.360Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_dialogue_final.default.light.de",
@@ -24110,9 +24110,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.598Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.360Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "home.empty.light.de",
@@ -24136,9 +24136,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.598Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.360Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "home.ready.light.de",
@@ -24161,9 +24161,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.598Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.360Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "home.streak.light.de",
@@ -24186,9 +24186,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.598Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.360Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "home.intro.light.de",
@@ -24211,9 +24211,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.598Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.361Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "home.ready_scrolled_mid.light.de",
@@ -24237,9 +24237,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.598Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.361Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "home.ready_scrolled_bottom.light.de",
@@ -24263,9 +24263,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.598Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.361Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "home.empty_ready.light.de",
@@ -24289,9 +24289,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.598Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.361Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "home.partial_progress.light.de",
@@ -24314,9 +24314,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.598Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.361Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "home.analyzing.light.de",
@@ -24339,9 +24339,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.598Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.361Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "home.queued.light.de",
@@ -24364,9 +24364,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.599Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.361Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "home.mixed_statuses.light.de",
@@ -24389,9 +24389,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.599Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.361Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "home.mixed_scrolled_mid.light.de",
@@ -24415,9 +24415,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.599Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.361Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "home.search_no_results.light.de",
@@ -24442,9 +24442,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.599Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.361Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "home.context_menu.light.de",
@@ -24468,9 +24468,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.599Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.361Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "home.reorder.light.de",
@@ -24494,9 +24494,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.599Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.361Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "home.rename.light.de",
@@ -24519,9 +24519,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.599Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.361Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "home.delete_dialog.light.de",
@@ -24545,9 +24545,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.599Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.361Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "create_topic.empty.light.de",
@@ -24571,9 +24571,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.599Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.361Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "create_topic.title_only.light.de",
@@ -24596,9 +24596,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.599Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.361Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "create_topic.with_pages.light.de",
@@ -24621,9 +24621,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.599Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.362Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "create_topic.pages_one.light.de",
@@ -24646,9 +24646,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.599Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.362Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "create_topic.ocr.light.de",
@@ -24671,9 +24671,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.599Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.362Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "create_topic.ocr_start.light.de",
@@ -24696,9 +24696,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.599Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.362Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "create_topic.creating.light.de",
@@ -24721,9 +24721,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.599Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.362Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "create_topic.pages_many_scrolled_mid.light.de",
@@ -24747,9 +24747,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.600Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.362Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "create_topic.advancement_open.light.de",
@@ -24772,9 +24772,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.600Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.362Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "create_topic.permission_dialog.light.de",
@@ -24798,9 +24798,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.600Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.362Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "create_topic.suggested_title_dialog.light.de",
@@ -24824,9 +24824,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.600Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.362Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "create_topic.add_page_sheet.light.de",
@@ -24850,9 +24850,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.600Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.362Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "pdf_page_selector.default.light.de",
@@ -24876,9 +24876,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.600Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.362Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "pdf_page_selector.with_selection.light.de",
@@ -24902,9 +24902,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.600Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.362Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "topic_path.empty.light.de",
@@ -24928,9 +24928,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.600Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.362Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "topic_path.partial.light.de",
@@ -24953,9 +24953,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.600Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.362Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "topic_path.ready.light.de",
@@ -24978,9 +24978,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.600Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.362Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "topic_path.expanded.light.de",
@@ -25003,9 +25003,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.600Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.363Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "topic_path.completed_nodes.light.de",
@@ -25028,9 +25028,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.600Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.363Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "topic_path.completed_nodes_expanded.light.de",
@@ -25053,9 +25053,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.600Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.363Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "topic_path.analyzing_with_path.light.de",
@@ -25078,9 +25078,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.600Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.363Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "topic_path.scrolled.light.de",
@@ -25104,9 +25104,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.601Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.363Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "topic_path.ready_scrolled_bottom.light.de",
@@ -25130,9 +25130,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.601Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.363Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "topic_path.mode_quiz.light.de",
@@ -25156,9 +25156,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.601Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.363Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "topic_path.mode_flashcards.light.de",
@@ -25182,9 +25182,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.601Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.363Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "topic_path.mode_read.light.de",
@@ -25208,9 +25208,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.601Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.363Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "topic_path.empty_content_dialog.light.de",
@@ -25234,9 +25234,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.601Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.363Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "topic_path.share_loading.light.de",
@@ -25260,9 +25260,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.601Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.363Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "topic_path.share_shared.light.de",
@@ -25286,9 +25286,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.601Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.363Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "topic_path.import_confirm.light.de",
@@ -25313,9 +25313,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.601Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.363Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "read_text.quiz_disabled.light.de",
@@ -25338,9 +25338,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.601Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.363Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "read_text.quiz_enabled.light.de",
@@ -25363,9 +25363,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.601Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.363Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "read_text.empty_content.light.de",
@@ -25389,9 +25389,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.601Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.363Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "read_text.reading_aloud.light.de",
@@ -25414,9 +25414,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.601Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.364Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "read_text.scrolled.light.de",
@@ -25440,9 +25440,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.601Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.364Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "read_text.scrolled_bottom.light.de",
@@ -25466,9 +25466,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.601Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.364Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "quiz.unanswered.light.de",
@@ -25491,9 +25491,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.602Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.364Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "quiz.correct.light.de",
@@ -25516,9 +25516,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.602Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.364Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "quiz.wrong.light.de",
@@ -25541,9 +25541,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.602Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.364Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "quiz.completed.light.de",
@@ -25566,9 +25566,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.602Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.364Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "quiz.mid_progress.light.de",
@@ -25591,9 +25591,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.602Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.364Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "quiz.mid_progress_wrong.light.de",
@@ -25616,9 +25616,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.602Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.364Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "quiz.revision.light.de",
@@ -25641,9 +25641,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.602Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.364Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "quiz.revision_wrong.light.de",
@@ -25666,9 +25666,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.602Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.364Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "quiz.no_questions.light.de",
@@ -25692,9 +25692,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.602Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.364Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "quiz.long_options.light.de",
@@ -25717,9 +25717,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.602Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.364Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "quiz.long_options_scrolled_mid.light.de",
@@ -25743,9 +25743,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.602Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.364Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_path.new.light.de",
@@ -25761,15 +25761,17 @@
       ],
       "group": "Course",
       "compareKey": "course_path|new",
-      "imageUrl": "/screens/course_path.new.light.de.png",
+      "imageUrl": "/screens/thumbs/course_path.new.light.de.webp",
       "fullImageUrl": "/screens/course_path.new.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.364Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_path.halfway.light.de",
@@ -25785,15 +25787,17 @@
       ],
       "group": "Course",
       "compareKey": "course_path|halfway",
-      "imageUrl": "/screens/course_path.halfway.light.de.png",
+      "imageUrl": "/screens/thumbs/course_path.halfway.light.de.webp",
       "fullImageUrl": "/screens/course_path.halfway.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.365Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_path.done.light.de",
@@ -25809,15 +25813,17 @@
       ],
       "group": "Course",
       "compareKey": "course_path|done",
-      "imageUrl": "/screens/course_path.done.light.de.png",
+      "imageUrl": "/screens/thumbs/course_path.done.light.de.webp",
       "fullImageUrl": "/screens/course_path.done.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.365Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_step.text.light.de",
@@ -25832,15 +25838,17 @@
       ],
       "group": "Course",
       "compareKey": "course_step|text",
-      "imageUrl": "/screens/course_step.text.light.de.png",
+      "imageUrl": "/screens/thumbs/course_step.text.light.de.webp",
       "fullImageUrl": "/screens/course_step.text.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.365Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_step.image.light.de",
@@ -25855,15 +25863,17 @@
       ],
       "group": "Course",
       "compareKey": "course_step|image",
-      "imageUrl": "/screens/course_step.image.light.de.png",
+      "imageUrl": "/screens/thumbs/course_step.image.light.de.webp",
       "fullImageUrl": "/screens/course_step.image.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.365Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_step.cards.light.de",
@@ -25878,15 +25888,17 @@
       ],
       "group": "Course",
       "compareKey": "course_step|cards",
-      "imageUrl": "/screens/course_step.cards.light.de.png",
+      "imageUrl": "/screens/thumbs/course_step.cards.light.de.webp",
       "fullImageUrl": "/screens/course_step.cards.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.365Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_step.callout.light.de",
@@ -25901,15 +25913,17 @@
       ],
       "group": "Course",
       "compareKey": "course_step|callout",
-      "imageUrl": "/screens/course_step.callout.light.de.png",
+      "imageUrl": "/screens/thumbs/course_step.callout.light.de.webp",
       "fullImageUrl": "/screens/course_step.callout.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.365Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_step.simulation.light.de",
@@ -25924,15 +25938,17 @@
       ],
       "group": "Course",
       "compareKey": "course_step|simulation",
-      "imageUrl": "/screens/course_step.simulation.light.de.png",
+      "imageUrl": "/screens/thumbs/course_step.simulation.light.de.webp",
       "fullImageUrl": "/screens/course_step.simulation.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.365Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_step.choice.light.de",
@@ -25947,15 +25963,17 @@
       ],
       "group": "Course",
       "compareKey": "course_step|choice",
-      "imageUrl": "/screens/course_step.choice.light.de.png",
+      "imageUrl": "/screens/thumbs/course_step.choice.light.de.webp",
       "fullImageUrl": "/screens/course_step.choice.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.365Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_step.chat.light.de",
@@ -25970,15 +25988,17 @@
       ],
       "group": "Course",
       "compareKey": "course_step|chat",
-      "imageUrl": "/screens/course_step.chat.light.de.png",
+      "imageUrl": "/screens/thumbs/course_step.chat.light.de.webp",
       "fullImageUrl": "/screens/course_step.chat.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.365Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_step.true_false.light.de",
@@ -25993,15 +26013,17 @@
       ],
       "group": "Course",
       "compareKey": "course_step|true_false",
-      "imageUrl": "/screens/course_step.true_false.light.de.png",
+      "imageUrl": "/screens/thumbs/course_step.true_false.light.de.webp",
       "fullImageUrl": "/screens/course_step.true_false.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.365Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_step.deck.light.de",
@@ -26016,15 +26038,17 @@
       ],
       "group": "Course",
       "compareKey": "course_step|deck",
-      "imageUrl": "/screens/course_step.deck.light.de.png",
+      "imageUrl": "/screens/thumbs/course_step.deck.light.de.webp",
       "fullImageUrl": "/screens/course_step.deck.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.365Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_step.match.light.de",
@@ -26039,15 +26063,17 @@
       ],
       "group": "Course",
       "compareKey": "course_step|match",
-      "imageUrl": "/screens/course_step.match.light.de.png",
+      "imageUrl": "/screens/thumbs/course_step.match.light.de.webp",
       "fullImageUrl": "/screens/course_step.match.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.365Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_step.pick.light.de",
@@ -26062,15 +26088,17 @@
       ],
       "group": "Course",
       "compareKey": "course_step|pick",
-      "imageUrl": "/screens/course_step.pick.light.de.png",
+      "imageUrl": "/screens/thumbs/course_step.pick.light.de.webp",
       "fullImageUrl": "/screens/course_step.pick.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.365Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_step.gaps.light.de",
@@ -26085,15 +26113,17 @@
       ],
       "group": "Course",
       "compareKey": "course_step|gaps",
-      "imageUrl": "/screens/course_step.gaps.light.de.png",
+      "imageUrl": "/screens/thumbs/course_step.gaps.light.de.webp",
       "fullImageUrl": "/screens/course_step.gaps.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.366Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_step.order.light.de",
@@ -26108,15 +26138,17 @@
       ],
       "group": "Course",
       "compareKey": "course_step|order",
-      "imageUrl": "/screens/course_step.order.light.de.png",
+      "imageUrl": "/screens/thumbs/course_step.order.light.de.webp",
       "fullImageUrl": "/screens/course_step.order.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.366Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_step.sort.light.de",
@@ -26131,15 +26163,17 @@
       ],
       "group": "Course",
       "compareKey": "course_step|sort",
-      "imageUrl": "/screens/course_step.sort.light.de.png",
+      "imageUrl": "/screens/thumbs/course_step.sort.light.de.webp",
       "fullImageUrl": "/screens/course_step.sort.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.366Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_step.hotspot.light.de",
@@ -26154,15 +26188,17 @@
       ],
       "group": "Course",
       "compareKey": "course_step|hotspot",
-      "imageUrl": "/screens/course_step.hotspot.light.de.png",
+      "imageUrl": "/screens/thumbs/course_step.hotspot.light.de.webp",
       "fullImageUrl": "/screens/course_step.hotspot.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.368Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_step.type_answer.light.de",
@@ -26177,15 +26213,17 @@
       ],
       "group": "Course",
       "compareKey": "course_step|type_answer",
-      "imageUrl": "/screens/course_step.type_answer.light.de.png",
+      "imageUrl": "/screens/thumbs/course_step.type_answer.light.de.webp",
       "fullImageUrl": "/screens/course_step.type_answer.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.368Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_step.estimate.light.de",
@@ -26200,15 +26238,17 @@
       ],
       "group": "Course",
       "compareKey": "course_step|estimate",
-      "imageUrl": "/screens/course_step.estimate.light.de.png",
+      "imageUrl": "/screens/thumbs/course_step.estimate.light.de.webp",
       "fullImageUrl": "/screens/course_step.estimate.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.368Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_step.open.light.de",
@@ -26223,15 +26263,17 @@
       ],
       "group": "Course",
       "compareKey": "course_step|open",
-      "imageUrl": "/screens/course_step.open.light.de.png",
+      "imageUrl": "/screens/thumbs/course_step.open.light.de.webp",
       "fullImageUrl": "/screens/course_step.open.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.368Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_step.picture.light.de",
@@ -26246,15 +26288,17 @@
       ],
       "group": "Course",
       "compareKey": "course_step|picture",
-      "imageUrl": "/screens/course_step.picture.light.de.png",
+      "imageUrl": "/screens/thumbs/course_step.picture.light.de.webp",
       "fullImageUrl": "/screens/course_step.picture.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.368Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_step.boss.light.de",
@@ -26269,15 +26313,17 @@
       ],
       "group": "Course",
       "compareKey": "course_step|boss",
-      "imageUrl": "/screens/course_step.boss.light.de.png",
+      "imageUrl": "/screens/thumbs/course_step.boss.light.de.webp",
       "fullImageUrl": "/screens/course_step.boss.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.368Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_speed.default.light.de",
@@ -26292,15 +26338,17 @@
       ],
       "group": "Course",
       "compareKey": "course_speed|default",
-      "imageUrl": "/screens/course_speed.default.light.de.png",
+      "imageUrl": "/screens/thumbs/course_speed.default.light.de.webp",
       "fullImageUrl": "/screens/course_speed.default.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.368Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_summary.lesson.light.de",
@@ -26315,15 +26363,17 @@
       ],
       "group": "Course",
       "compareKey": "course_summary|lesson",
-      "imageUrl": "/screens/course_summary.lesson.light.de.png",
+      "imageUrl": "/screens/thumbs/course_summary.lesson.light.de.webp",
       "fullImageUrl": "/screens/course_summary.lesson.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.368Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_summary.boss_won.light.de",
@@ -26338,15 +26388,17 @@
       ],
       "group": "Course",
       "compareKey": "course_summary|boss_won",
-      "imageUrl": "/screens/course_summary.boss_won.light.de.png",
+      "imageUrl": "/screens/thumbs/course_summary.boss_won.light.de.webp",
       "fullImageUrl": "/screens/course_summary.boss_won.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.369Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "course_summary.boss_lost.light.de",
@@ -26361,15 +26413,17 @@
       ],
       "group": "Course",
       "compareKey": "course_summary|boss_lost",
-      "imageUrl": "/screens/course_summary.boss_lost.light.de.png",
+      "imageUrl": "/screens/thumbs/course_summary.boss_lost.light.de.webp",
       "fullImageUrl": "/screens/course_summary.boss_lost.light.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.369Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "ai_analysis.analyzing_start.light.de",
@@ -26392,9 +26446,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.602Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.369Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "ai_analysis.analyzing_mid.light.de",
@@ -26417,9 +26471,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.602Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.369Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "download_prompt.default.light.de",
@@ -26442,9 +26496,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.602Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.369Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "settings.default.light.de",
@@ -26467,9 +26521,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.602Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.369Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "settings.no_api_key.light.de",
@@ -26494,9 +26548,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.603Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.369Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "settings.key_visible.light.de",
@@ -26520,9 +26574,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.603Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.369Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "settings.sound_muted.light.de",
@@ -26545,9 +26599,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.603Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.369Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "settings.scrolled_mid.light.de",
@@ -26571,9 +26625,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.603Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.369Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "settings.scrolled_bottom.light.de",
@@ -26597,9 +26651,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.603Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.369Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "settings.provider_google_ai_studio.light.de",
@@ -26623,9 +26677,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.603Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.369Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "settings.provider_groq.light.de",
@@ -26649,9 +26703,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.603Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.369Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "settings.provider_cerebras.light.de",
@@ -26675,9 +26729,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.603Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.369Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "settings.provider_open_router.light.de",
@@ -26701,9 +26755,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.603Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.370Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "settings.provider_openai.light.de",
@@ -26727,9 +26781,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.603Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.370Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "settings.provider_sambanova.light.de",
@@ -26753,9 +26807,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.603Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.370Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "settings.provider_mistral.light.de",
@@ -26779,9 +26833,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.603Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.370Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "settings.provider_zai.light.de",
@@ -26805,9 +26859,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.603Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.370Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "ai_provider_picker.default.light.de",
@@ -26831,9 +26885,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.603Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.370Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "ai_provider_picker.scrolled_mid.light.de",
@@ -26858,9 +26912,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.604Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.370Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "logs.empty.light.de",
@@ -26885,9 +26939,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.604Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.370Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "logs.with_entries.light.de",
@@ -26911,9 +26965,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "4f6069c35496",
-      "lastSuccessAt": "2026-12-22T19:32:31.604Z",
-      "attemptSha": "4f6069c35496"
+      "lastSuccessSha": "095320ef4211",
+      "lastSuccessAt": "2026-12-23T14:01:46.370Z",
+      "attemptSha": "095320ef4211"
     },
     {
       "id": "onboarding_language.default.dark.de",
