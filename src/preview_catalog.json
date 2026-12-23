@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T13:42:42.626689Z",
+  "generatedAt": "2026-12-23T15:23:16.572630Z",
   "source": "studdly/lib/ui_preview/ui_preview_catalog.dart",
   "screens": [
     {
@@ -1030,6 +1030,16 @@
     },
     {
       "screenKey": "quiz",
+      "name": "Quiz — Lesson Done",
+      "route": "/quiz",
+      "state": "lesson_done",
+      "group": "Quiz",
+      "tags": [
+        "quiz"
+      ]
+    },
+    {
+      "screenKey": "quiz",
       "name": "Quiz — Path Completed",
       "route": "/quiz",
       "state": "completed",
@@ -1381,36 +1391,6 @@
       "group": "Course",
       "tags": [
         "course"
-      ]
-    },
-    {
-      "screenKey": "ai_analysis",
-      "name": "AI Analysis — Start",
-      "route": "/ai-analysis",
-      "state": "analyzing_start",
-      "group": "Learning",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "screenKey": "ai_analysis",
-      "name": "AI Analysis — Mid Progress",
-      "route": "/ai-analysis",
-      "state": "analyzing_mid",
-      "group": "Learning",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "screenKey": "download_prompt",
-      "name": "Download Prompt",
-      "route": "/download",
-      "state": "default",
-      "group": "System",
-      "tags": [
-        "system"
       ]
     },
     {
