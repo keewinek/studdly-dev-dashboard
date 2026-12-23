@@ -1,0 +1,416 @@
+[
+ {
+  "id": "solar-system",
+  "schema": 1,
+  "title": "The Solar System",
+  "subject": "geography",
+  "stage": "primary",
+  "grades": [6],
+  "language": "en",
+  "advancement_level": "normal",
+  "sub_topics": [
+   {
+    "title": "The Sun and planets",
+    "content": "The Sun is the star at the centre of the Solar System. Eight planets orbit it. From the Sun outwards: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.",
+    "questions": [
+     {
+      "question": "What is the Sun?",
+      "right_answer": "A star",
+      "wrong_answers": [
+       "A planet",
+       "A moon",
+       "A comet"
+      ]
+     },
+     {
+      "question": "How many planets are in the Solar System?",
+      "right_answer": "8",
+      "wrong_answers": [
+       "7",
+       "9",
+       "10"
+      ]
+     },
+     {
+      "question": "Which planet is closest to the Sun?",
+      "right_answer": "Mercury",
+      "wrong_answers": [
+       "Venus",
+       "Mars",
+       "Earth"
+      ]
+     },
+     {
+      "question": "Which planet is third from the Sun?",
+      "right_answer": "Earth",
+      "wrong_answers": [
+       "Mars",
+       "Venus",
+       "Jupiter"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Rocky planets and giants",
+    "content": "Mercury, Venus, Earth and Mars are rocky planets with a solid surface. Jupiter and Saturn are gas giants, Uranus and Neptune are ice giants. Jupiter is the largest. Saturn is famous for its big rings.",
+    "questions": [
+     {
+      "question": "Which planet is the largest?",
+      "right_answer": "Jupiter",
+      "wrong_answers": [
+       "Saturn",
+       "Earth",
+       "Neptune"
+      ]
+     },
+     {
+      "question": "Which of these planets is rocky?",
+      "right_answer": "Mars",
+      "wrong_answers": [
+       "Jupiter",
+       "Saturn",
+       "Uranus"
+      ]
+     },
+     {
+      "question": "Which planet is famous for its big rings?",
+      "right_answer": "Saturn",
+      "wrong_answers": [
+       "Mercury",
+       "Venus",
+       "Mars"
+      ]
+     },
+     {
+      "question": "What are Uranus and Neptune called?",
+      "right_answer": "Ice giants",
+      "wrong_answers": [
+       "Rocky planets",
+       "Stars",
+       "Moons"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Earth's motion and the Moon",
+    "content": "Earth spins on its axis in about 24 hours, which gives us day and night. It orbits the Sun in about 365 days. The Moon orbits Earth and shines with light reflected from the Sun.",
+    "questions": [
+     {
+      "question": "How long does one spin of Earth take?",
+      "right_answer": "About 24 hours",
+      "wrong_answers": [
+       "About 12 hours",
+       "About 30 days",
+       "About 365 days"
+      ]
+     },
+     {
+      "question": "How long does Earth take to orbit the Sun?",
+      "right_answer": "About 365 days",
+      "wrong_answers": [
+       "About 24 hours",
+       "About 30 days",
+       "About 100 days"
+      ]
+     },
+     {
+      "question": "Why does the Moon shine?",
+      "right_answer": "It reflects sunlight",
+      "wrong_answers": [
+       "It makes its own light",
+       "It is on fire",
+       "It reflects light from constellations"
+      ]
+     },
+     {
+      "question": "What causes day and night?",
+      "right_answer": "Earth spinning on its axis",
+      "wrong_answers": [
+       "The Moon moving",
+       "The Sun switching off",
+       "The seasons"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "photosynthesis",
+  "schema": 1,
+  "title": "Photosynthesis",
+  "subject": "biology",
+  "stage": "primary",
+  "grades": [5],
+  "language": "en",
+  "advancement_level": "normal",
+  "sub_topics": [
+   {
+    "title": "What it is",
+    "content": "Photosynthesis is how plants make their own food. They use light energy, water and carbon dioxide. The result is glucose (sugar) and oxygen.",
+    "questions": [
+     {
+      "question": "What do plants make in photosynthesis?",
+      "right_answer": "Glucose and oxygen",
+      "wrong_answers": [
+       "Carbon dioxide and water",
+       "Nitrogen and salt",
+       "Protein and nitrogen"
+      ]
+     },
+     {
+      "question": "Where does a plant get energy for photosynthesis?",
+      "right_answer": "From light",
+      "wrong_answers": [
+       "From soil",
+       "From wind",
+       "From oxygen"
+      ]
+     },
+     {
+      "question": "Which gas does a plant take from the air?",
+      "right_answer": "Carbon dioxide",
+      "wrong_answers": [
+       "Oxygen",
+       "Hydrogen",
+       "Helium"
+      ]
+     },
+     {
+      "question": "Which gas is released during photosynthesis?",
+      "right_answer": "Oxygen",
+      "wrong_answers": [
+       "Carbon dioxide",
+       "Nitrogen",
+       "Methane"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Where it happens",
+    "content": "Photosynthesis happens in chloroplasts, mostly in leaves. They contain a green pigment, chlorophyll, which absorbs light. Roots take in water, and leaves exchange gases through tiny openings called stomata.",
+    "questions": [
+     {
+      "question": "In which cell parts does photosynthesis happen?",
+      "right_answer": "Chloroplasts",
+      "wrong_answers": [
+       "The nucleus",
+       "Mitochondria",
+       "The cell wall"
+      ]
+     },
+     {
+      "question": "What is the green plant pigment called?",
+      "right_answer": "Chlorophyll",
+      "wrong_answers": [
+       "Haemoglobin",
+       "Melanin",
+       "Cellulose"
+      ]
+     },
+     {
+      "question": "How does a plant take in water?",
+      "right_answer": "Through its roots",
+      "wrong_answers": [
+       "Through its flowers",
+       "Through its fruit",
+       "Through its seeds"
+      ]
+     },
+     {
+      "question": "How does a leaf exchange gases?",
+      "right_answer": "Through stomata",
+      "wrong_answers": [
+       "Through roots",
+       "Through tree rings",
+       "Through petals"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Why it matters",
+    "content": "Photosynthesis puts the oxygen we breathe into the air. Plants also start most food chains. More light usually speeds photosynthesis up, but only to a certain level.",
+    "questions": [
+     {
+      "question": "Why is photosynthesis important to people?",
+      "right_answer": "It gives oxygen and food",
+      "wrong_answers": [
+       "It gives electricity",
+       "It removes water from the air",
+       "It heats the Sun"
+      ]
+     },
+     {
+      "question": "What usually starts a food chain?",
+      "right_answer": "Plants",
+      "wrong_answers": [
+       "Predators",
+       "Humans",
+       "Fungi"
+      ]
+     },
+     {
+      "question": "What happens to photosynthesis in total darkness?",
+      "right_answer": "It stops",
+      "wrong_answers": [
+       "It speeds up",
+       "Nothing changes",
+       "It moves to the roots"
+      ]
+     },
+     {
+      "question": "Does more light always speed up photosynthesis?",
+      "right_answer": "No, only up to a level",
+      "wrong_answers": [
+       "Yes, without limit",
+       "No, light has no effect",
+       "Yes, but only at night"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fractions",
+  "schema": 1,
+  "title": "Fractions",
+  "subject": "mathematics",
+  "stage": "primary",
+  "grades": [4, 5],
+  "language": "en",
+  "advancement_level": "normal",
+  "sub_topics": [
+   {
+    "title": "Numerator and denominator",
+    "content": "A fraction is a part of a whole. The bottom number, the denominator, says how many equal parts the whole is cut into. The top number, the numerator, says how many parts we take. In 3/4 the numerator is 3 and the denominator is 4.",
+    "questions": [
+     {
+      "question": "What is the denominator in 3/4?",
+      "right_answer": "4",
+      "wrong_answers": [
+       "3",
+       "7",
+       "1"
+      ]
+     },
+     {
+      "question": "What does the numerator tell you?",
+      "right_answer": "How many parts we take",
+      "wrong_answers": [
+       "How many parts the whole is cut into",
+       "How many wholes there are",
+       "The result of dividing by 10"
+      ]
+     },
+     {
+      "question": "A pizza has 8 equal slices. You eat 3. What part did you eat?",
+      "right_answer": "3/8",
+      "wrong_answers": [
+       "8/3",
+       "3/5",
+       "5/8"
+      ]
+     },
+     {
+      "question": "Which fraction equals one whole?",
+      "right_answer": "5/5",
+      "wrong_answers": [
+       "1/5",
+       "5/1",
+       "0/5"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Simplifying",
+    "content": "Multiplying the top and bottom by the same number (not zero) keeps the value the same. So does dividing both by the same number, which is called simplifying. For example 4/8 = 1/2.",
+    "questions": [
+     {
+      "question": "Simplify 4/8.",
+      "right_answer": "1/2",
+      "wrong_answers": [
+       "1/4",
+       "2/8",
+       "4/4"
+      ]
+     },
+     {
+      "question": "Which fraction equals 2/3?",
+      "right_answer": "4/6",
+      "wrong_answers": [
+       "3/2",
+       "2/6",
+       "4/5"
+      ]
+     },
+     {
+      "question": "Simplify 6/9.",
+      "right_answer": "2/3",
+      "wrong_answers": [
+       "3/4",
+       "1/3",
+       "6/3"
+      ]
+     },
+     {
+      "question": "Multiply the top and bottom of 1/5 by 3.",
+      "right_answer": "3/15",
+      "wrong_answers": [
+       "3/5",
+       "1/15",
+       "4/8"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Adding and comparing",
+    "content": "To add fractions with the same denominator, add the numerators and keep the denominator. With the same denominator, the bigger numerator wins. With the same numerator, the smaller denominator gives the bigger fraction.",
+    "questions": [
+     {
+      "question": "What is 2/7 + 3/7?",
+      "right_answer": "5/7",
+      "wrong_answers": [
+       "5/14",
+       "6/7",
+       "1/7"
+      ]
+     },
+     {
+      "question": "Which fraction is bigger than 4/9?",
+      "right_answer": "5/9",
+      "wrong_answers": [
+       "3/9",
+       "2/9",
+       "1/9"
+      ]
+     },
+     {
+      "question": "Which fraction is the largest?",
+      "right_answer": "1/2",
+      "wrong_answers": [
+       "1/3",
+       "1/5",
+       "1/8"
+      ]
+     },
+     {
+      "question": "What is 5/6 - 1/6?",
+      "right_answer": "4/6",
+      "wrong_answers": [
+       "4/0",
+       "6/6",
+       "5/36"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

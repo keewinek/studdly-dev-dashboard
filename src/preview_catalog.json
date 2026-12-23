@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T19:15:58.955072Z",
+  "generatedAt": "2026-12-23T13:42:42.626689Z",
   "source": "studdly/lib/ui_preview/ui_preview_catalog.dart",
   "screens": [
     {
@@ -1108,6 +1108,279 @@
       "tags": [
         "quiz",
         "scrolled"
+      ]
+    },
+    {
+      "screenKey": "course_path",
+      "name": "Course Path — New",
+      "route": "/topic",
+      "state": "new",
+      "group": "Course",
+      "tags": [
+        "course",
+        "path"
+      ]
+    },
+    {
+      "screenKey": "course_path",
+      "name": "Course Path — Halfway + Due Mistakes",
+      "route": "/topic",
+      "state": "halfway",
+      "group": "Course",
+      "tags": [
+        "course",
+        "path"
+      ]
+    },
+    {
+      "screenKey": "course_path",
+      "name": "Course Path — Done",
+      "route": "/topic",
+      "state": "done",
+      "group": "Course",
+      "tags": [
+        "course",
+        "path"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Text",
+      "route": "/course-lesson",
+      "state": "text",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Picture",
+      "route": "/course-lesson",
+      "state": "image",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Cards",
+      "route": "/course-lesson",
+      "state": "cards",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Callout",
+      "route": "/course-lesson",
+      "state": "callout",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Simulation",
+      "route": "/course-lesson",
+      "state": "simulation",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Choice",
+      "route": "/course-lesson",
+      "state": "choice",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Chat",
+      "route": "/course-lesson",
+      "state": "chat",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — True or False",
+      "route": "/course-lesson",
+      "state": "true_false",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Is This the Answer",
+      "route": "/course-lesson",
+      "state": "deck",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Match",
+      "route": "/course-lesson",
+      "state": "match",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Pick the Word",
+      "route": "/course-lesson",
+      "state": "pick",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Gaps",
+      "route": "/course-lesson",
+      "state": "gaps",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Order",
+      "route": "/course-lesson",
+      "state": "order",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Sort",
+      "route": "/course-lesson",
+      "state": "sort",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Point at the Picture",
+      "route": "/course-lesson",
+      "state": "hotspot",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Type the Answer",
+      "route": "/course-lesson",
+      "state": "type_answer",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Estimate",
+      "route": "/course-lesson",
+      "state": "estimate",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Own Words",
+      "route": "/course-lesson",
+      "state": "open",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Questions About a Picture",
+      "route": "/course-lesson",
+      "state": "picture",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Boss Fight",
+      "route": "/course-lesson",
+      "state": "boss",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_speed",
+      "name": "Course Speed Round",
+      "route": "/course-speed",
+      "state": "default",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_summary",
+      "name": "Course Summary — Lesson",
+      "route": "/course-lesson",
+      "state": "lesson",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_summary",
+      "name": "Course Summary — Boss Won",
+      "route": "/course-lesson",
+      "state": "boss_won",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_summary",
+      "name": "Course Summary — Boss Lost",
+      "route": "/course-lesson",
+      "state": "boss_lost",
+      "group": "Course",
+      "tags": [
+        "course"
       ]
     },
     {

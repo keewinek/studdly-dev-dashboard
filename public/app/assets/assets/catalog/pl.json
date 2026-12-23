@@ -1,0 +1,3895 @@
+[
+ {
+  "id": "solar-system",
+  "schema": 1,
+  "title": "Układ Słoneczny",
+  "subject": "geography",
+  "stage": "primary",
+  "grades": [
+   6
+  ],
+  "language": "pl",
+  "advancement_level": "normal",
+  "sub_topics": [
+   {
+    "title": "Słońce i planety",
+    "content": "Słońce to gwiazda w środku Układu Słonecznego. Krąży wokół niego 8 planet. Licząc od Słońca: Merkury, Wenus, Ziemia, Mars, Jowisz, Saturn, Uran i Neptun.",
+    "questions": [
+     {
+      "question": "Czym jest Słońce?",
+      "right_answer": "Gwiazdą",
+      "wrong_answers": [
+       "Planetą",
+       "Księżycem",
+       "Kometą"
+      ]
+     },
+     {
+      "question": "Ile planet ma Układ Słoneczny?",
+      "right_answer": "8",
+      "wrong_answers": [
+       "7",
+       "9",
+       "10"
+      ]
+     },
+     {
+      "question": "Która planeta jest najbliżej Słońca?",
+      "right_answer": "Merkury",
+      "wrong_answers": [
+       "Wenus",
+       "Mars",
+       "Ziemia"
+      ]
+     },
+     {
+      "question": "Która planeta jest trzecia od Słońca?",
+      "right_answer": "Ziemia",
+      "wrong_answers": [
+       "Mars",
+       "Wenus",
+       "Jowisz"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Planety skaliste i olbrzymy",
+    "content": "Merkury, Wenus, Ziemia i Mars to planety skaliste z twardą powierzchnią. Jowisz i Saturn to gazowe olbrzymy, a Uran i Neptun to lodowe olbrzymy. Największy jest Jowisz. Saturn słynie z dużych pierścieni.",
+    "questions": [
+     {
+      "question": "Która planeta jest największa?",
+      "right_answer": "Jowisz",
+      "wrong_answers": [
+       "Saturn",
+       "Ziemia",
+       "Neptun"
+      ]
+     },
+     {
+      "question": "Która z planet jest skalista?",
+      "right_answer": "Mars",
+      "wrong_answers": [
+       "Jowisz",
+       "Saturn",
+       "Uran"
+      ]
+     },
+     {
+      "question": "Która planeta słynie z dużych pierścieni?",
+      "right_answer": "Saturn",
+      "wrong_answers": [
+       "Merkury",
+       "Wenus",
+       "Mars"
+      ]
+     },
+     {
+      "question": "Jak nazywa się Urana i Neptuna?",
+      "right_answer": "Lodowe olbrzymy",
+      "wrong_answers": [
+       "Planety skaliste",
+       "Gwiazdy",
+       "Księżyce"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ruch Ziemi i Księżyc",
+    "content": "Ziemia obraca się wokół własnej osi w około 24 godziny, dlatego mamy dzień i noc. Okrąża Słońce w około 365 dni. Księżyc krąży wokół Ziemi i świeci światłem odbitym od Słońca.",
+    "questions": [
+     {
+      "question": "Ile trwa jeden obrót Ziemi wokół osi?",
+      "right_answer": "Około 24 godzin",
+      "wrong_answers": [
+       "Około 12 godzin",
+       "Około 30 dni",
+       "Około 365 dni"
+      ]
+     },
+     {
+      "question": "Ile trwa okrążenie Słońca przez Ziemię?",
+      "right_answer": "Około 365 dni",
+      "wrong_answers": [
+       "Około 24 godzin",
+       "Około 30 dni",
+       "Około 100 dni"
+      ]
+     },
+     {
+      "question": "Dlaczego Księżyc świeci?",
+      "right_answer": "Odbija światło Słońca",
+      "wrong_answers": [
+       "Sam wytwarza światło",
+       "Płonie na nim ogień",
+       "Odbija światło gwiazdozbiorów"
+      ]
+     },
+     {
+      "question": "Co powoduje dzień i noc?",
+      "right_answer": "Obrót Ziemi wokół osi",
+      "wrong_answers": [
+       "Ruch Księżyca",
+       "Gaśnięcie Słońca",
+       "Pory roku"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "photosynthesis",
+  "schema": 1,
+  "title": "Fotosynteza",
+  "subject": "biology",
+  "stage": "primary",
+  "grades": [
+   5
+  ],
+  "language": "pl",
+  "advancement_level": "normal",
+  "sub_topics": [
+   {
+    "title": "Czym jest fotosynteza",
+    "content": "Fotosynteza to sposób, w jaki rośliny same wytwarzają pokarm. Używają energii światła, wody i dwutlenku węgla. Powstaje glukoza (cukier) i tlen.",
+    "questions": [
+     {
+      "question": "Co rośliny wytwarzają w fotosyntezie?",
+      "right_answer": "Glukozę i tlen",
+      "wrong_answers": [
+       "Dwutlenek węgla i wodę",
+       "Azot i sól",
+       "Białko i azot"
+      ]
+     },
+     {
+      "question": "Skąd roślina bierze energię do fotosyntezy?",
+      "right_answer": "Ze światła",
+      "wrong_answers": [
+       "Z gleby",
+       "Z wiatru",
+       "Z tlenu"
+      ]
+     },
+     {
+      "question": "Jaki gaz roślina pobiera z powietrza?",
+      "right_answer": "Dwutlenek węgla",
+      "wrong_answers": [
+       "Tlen",
+       "Wodór",
+       "Hel"
+      ]
+     },
+     {
+      "question": "Jaki gaz wydziela się podczas fotosyntezy?",
+      "right_answer": "Tlen",
+      "wrong_answers": [
+       "Dwutlenek węgla",
+       "Azot",
+       "Metan"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Gdzie zachodzi",
+    "content": "Fotosynteza zachodzi w chloroplastach, głównie w liściach. Zawierają zielony barwnik, chlorofil, który pochłania światło. Wodę roślina pobiera korzeniami, a gazy wymienia przez aparaty szparkowe w liściach.",
+    "questions": [
+     {
+      "question": "W jakich częściach komórki zachodzi fotosynteza?",
+      "right_answer": "W chloroplastach",
+      "wrong_answers": [
+       "W jądrze komórkowym",
+       "W mitochondriach",
+       "W ścianie komórkowej"
+      ]
+     },
+     {
+      "question": "Jak nazywa się zielony barwnik roślin?",
+      "right_answer": "Chlorofil",
+      "wrong_answers": [
+       "Hemoglobina",
+       "Melanina",
+       "Celuloza"
+      ]
+     },
+     {
+      "question": "Którędy roślina pobiera wodę?",
+      "right_answer": "Przez korzenie",
+      "wrong_answers": [
+       "Przez kwiaty",
+       "Przez owoce",
+       "Przez nasiona"
+      ]
+     },
+     {
+      "question": "Przez co liść wymienia gazy?",
+      "right_answer": "Przez aparaty szparkowe",
+      "wrong_answers": [
+       "Przez korzenie",
+       "Przez słoje",
+       "Przez płatki"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Dlaczego to ważne",
+    "content": "Dzięki fotosyntezie w powietrzu jest tlen potrzebny do oddychania. Rośliny są też początkiem łańcuchów pokarmowych. Więcej światła zwykle przyspiesza fotosyntezę, ale tylko do pewnego poziomu.",
+    "questions": [
+     {
+      "question": "Dlaczego fotosynteza jest ważna dla ludzi?",
+      "right_answer": "Daje tlen i pokarm",
+      "wrong_answers": [
+       "Daje prąd",
+       "Usuwa wodę z powietrza",
+       "Ogrzewa Słońce"
+      ]
+     },
+     {
+      "question": "Kto jest zwykle na początku łańcucha pokarmowego?",
+      "right_answer": "Rośliny",
+      "wrong_answers": [
+       "Drapieżniki",
+       "Ludzie",
+       "Grzyby"
+      ]
+     },
+     {
+      "question": "Co dzieje się z fotosyntezą w całkowitej ciemności?",
+      "right_answer": "Ustaje",
+      "wrong_answers": [
+       "Przyspiesza",
+       "Nic się nie zmienia",
+       "Zachodzi tylko w korzeniach"
+      ]
+     },
+     {
+      "question": "Czy więcej światła zawsze przyspiesza fotosyntezę?",
+      "right_answer": "Nie, tylko do pewnego poziomu",
+      "wrong_answers": [
+       "Tak, bez końca",
+       "Nie, światło nie ma wpływu",
+       "Tak, ale tylko nocą"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fractions",
+  "schema": 1,
+  "title": "Ułamki zwykłe",
+  "subject": "mathematics",
+  "stage": "primary",
+  "grades": [
+   4,
+   5
+  ],
+  "language": "pl",
+  "advancement_level": "normal",
+  "sub_topics": [
+   {
+    "title": "Licznik i mianownik",
+    "content": "Ułamek to część całości. Na dole jest mianownik: mówi, na ile równych części podzielono całość. Na górze jest licznik: mówi, ile części bierzemy. W ułamku 3/4 licznik to 3, a mianownik to 4.",
+    "questions": [
+     {
+      "question": "Co jest mianownikiem w ułamku 3/4?",
+      "right_answer": "4",
+      "wrong_answers": [
+       "3",
+       "7",
+       "1"
+      ]
+     },
+     {
+      "question": "Co mówi licznik?",
+      "right_answer": "Ile części bierzemy",
+      "wrong_answers": [
+       "Na ile części dzielimy",
+       "Ile jest całości",
+       "Jaki jest wynik dzielenia przez 10"
+      ]
+     },
+     {
+      "question": "Pizza ma 8 równych kawałków. Jesz 3. Jaką część zjadasz?",
+      "right_answer": "3/8",
+      "wrong_answers": [
+       "8/3",
+       "3/5",
+       "5/8"
+      ]
+     },
+     {
+      "question": "Który ułamek jest równy całości?",
+      "right_answer": "5/5",
+      "wrong_answers": [
+       "1/5",
+       "5/1",
+       "0/5"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Skracanie i rozszerzanie",
+    "content": "Gdy licznik i mianownik pomnożymy przez tę samą liczbę (różną od zera), wartość się nie zmienia: to rozszerzanie. Gdy je podzielimy przez tę samą liczbę, to skracanie. Na przykład 4/8 = 1/2.",
+    "questions": [
+     {
+      "question": "Skróć ułamek 4/8.",
+      "right_answer": "1/2",
+      "wrong_answers": [
+       "1/4",
+       "2/8",
+       "4/4"
+      ]
+     },
+     {
+      "question": "Który ułamek jest równy 2/3?",
+      "right_answer": "4/6",
+      "wrong_answers": [
+       "3/2",
+       "2/6",
+       "4/5"
+      ]
+     },
+     {
+      "question": "Skróć ułamek 6/9.",
+      "right_answer": "2/3",
+      "wrong_answers": [
+       "3/4",
+       "1/3",
+       "6/3"
+      ]
+     },
+     {
+      "question": "Rozszerz 1/5 przez 3.",
+      "right_answer": "3/15",
+      "wrong_answers": [
+       "3/5",
+       "1/15",
+       "4/8"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Dodawanie i porównywanie",
+    "content": "Ułamki o tym samym mianowniku dodajemy, dodając liczniki. Mianownik zostaje. Przy tym samym mianowniku większy jest ten z większym licznikiem. Przy tym samym liczniku większy jest ten z mniejszym mianownikiem.",
+    "questions": [
+     {
+      "question": "Ile to 2/7 + 3/7?",
+      "right_answer": "5/7",
+      "wrong_answers": [
+       "5/14",
+       "6/7",
+       "1/7"
+      ]
+     },
+     {
+      "question": "Który ułamek jest większy od 4/9?",
+      "right_answer": "5/9",
+      "wrong_answers": [
+       "3/9",
+       "2/9",
+       "1/9"
+      ]
+     },
+     {
+      "question": "Który ułamek jest największy?",
+      "right_answer": "1/2",
+      "wrong_answers": [
+       "1/3",
+       "1/5",
+       "1/8"
+      ]
+     },
+     {
+      "question": "Ile to 5/6 - 1/6?",
+      "right_answer": "4/6",
+      "wrong_answers": [
+       "4/0",
+       "6/6",
+       "5/36"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biologia.sp.odpornosc.alergie",
+  "schema": 1,
+  "title": "Alergie",
+  "subject": "biology",
+  "stage": "primary",
+  "grades": [
+   7
+  ],
+  "language": "pl",
+  "advancement_level": "normal",
+  "sub_topics": [
+   {
+    "title": "Czym jest alergia?",
+    "content": "Wyobraź sobie alarm w domu, który wyje, bo przeleciał motyl. Tak działa alergia. Układ odpornościowy bierze coś niegroźnego, na przykład pyłek brzozy, za wielkie zagrożenie i rusza do walki. Problem w tym, że to ta walka daje objawy, a nie pyłek. Fachowo: alergia to nadwrażliwość układu odpornościowego.\n\nTo, na co organizm tak reaguje, nazywa się alergen. U większości ludzi nie robi on nic.\n\nPodstęp polega na tym, że za pierwszym razem zwykle nic nie czuć. Organizm dopiero się uczula, czyli po cichu robi przeciwciała przeciw alergenowi. Przy kolejnym spotkaniu komórki uwalniają między innymi histaminę. I zaczyna się: swędzi, cieknie z nosa, puchnie.",
+    "questions": [
+     {
+      "question": "Alarm wyje, bo przeleciał motyl. Czym jest alergia?",
+      "right_answer": "Nadwrażliwością układu odpornościowego",
+      "wrong_answers": [
+       "Zakażeniem wywołanym przez bakterie",
+       "Niedoborem czerwonych krwinek",
+       "Osłabieniem układu odpornościowego"
+      ]
+     },
+     {
+      "question": "Jak nazywa się substancja wywołująca alergię?",
+      "right_answer": "Alergen",
+      "wrong_answers": [
+       "Antybiotyk",
+       "Hormon",
+       "Enzym"
+      ]
+     },
+     {
+      "question": "Czy alergią można się zarazić od kolegi?",
+      "right_answer": "Nie, alergia nie jest zakaźna",
+      "wrong_answers": [
+       "Tak, przez kaszel i kichanie",
+       "Tak, przez siedzenie w jednej ławce",
+       "Tak, przez podanie ręki"
+      ]
+     },
+     {
+      "question": "Która substancja powoduje swędzenie i obrzęk w alergii?",
+      "right_answer": "Histamina",
+      "wrong_answers": [
+       "Hemoglobina",
+       "Insulina",
+       "Glukoza"
+      ]
+     },
+     {
+      "question": "Dlaczego przy pierwszym kontakcie z alergenem zwykle nie ma objawów?",
+      "right_answer": "Organizm dopiero się uczula",
+      "wrong_answers": [
+       "Alergen jest wtedy niewidzialny",
+       "Układ odpornościowy śpi do 18 lat",
+       "Histamina działa tylko latem"
+      ]
+     },
+     {
+      "question": "Co odróżnia alergen od groźnego zarazka?",
+      "right_answer": "Większości ludzi nie szkodzi",
+      "wrong_answers": [
+       "Zawsze jest żywym drobnoustrojem",
+       "Zawsze wywołuje wysoką gorączkę",
+       "Namnaża się w komórkach człowieka"
+      ]
+     },
+     {
+      "question": "Dlaczego leki przeciwhistaminowe łagodzą objawy alergii?",
+      "right_answer": "Hamują działanie histaminy",
+      "wrong_answers": [
+       "Zabijają bakterie w nosie",
+       "Zawierają gotowe alergeny",
+       "Zamieniają pyłki w wodę"
+      ]
+     },
+     {
+      "question": "Które porównanie najlepiej pasuje do alergii?",
+      "right_answer": "Alarm, który włącza motyl",
+      "wrong_answers": [
+       "Alarm, który nigdy nie działa",
+       "Dom bez żadnych drzwi",
+       "Włamywacz, którego nikt nie widzi"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Co uczula i jak to rozpoznać",
+    "content": "Alergen może dostać się do ciebie różnymi drogami. Wziewne wdychasz: pyłki, roztocza z kurzu, zarodniki pleśni, alergeny zwierząt. Pokarmowe zjadasz: orzechy, mleko, jaja, ryby. Do tego dochodzą jad pszczół i os, leki oraz metale, na przykład nikiel w tanich kolczykach.\n\nObjawy? Kichanie, katar jak z kranu, łzawiące i swędzące oczy, wysypka, czasem duszność. U każdego trochę inny zestaw.\n\nAlergia czy przeziębienie? Pobaw się w detektywa. Zwykle nie ma gorączki, oczy swędzą, a wszystko wraca co roku o tej samej porze i trwa tygodniami? To pachnie alergią. Pewność dadzą dopiero lekarz i testy alergiczne.",
+    "questions": [
+     {
+      "question": "Który alergen jest wziewny?",
+      "right_answer": "Pyłek brzozy",
+      "wrong_answers": [
+       "Orzech ziemny",
+       "Mleko krowie",
+       "Jajko kurze"
+      ]
+     },
+     {
+      "question": "Który zestaw zawiera alergeny pokarmowe?",
+      "right_answer": "Orzechy, mleko, jaja",
+      "wrong_answers": [
+       "Pyłki, kurz, pleśń",
+       "Nikiel, jad osy, pyłki",
+       "Roztocza, sierść, trawa"
+      ]
+     },
+     {
+      "question": "Który objaw jest typowy dla alergii na pyłki?",
+      "right_answer": "Swędzenie i łzawienie oczu",
+      "wrong_answers": [
+       "Złamanie kości",
+       "Próchnica zębów",
+       "Wysoka gorączka przez tydzień"
+      ]
+     },
+     {
+      "question": "Co bardziej wskazuje na katar alergiczny niż na przeziębienie?",
+      "right_answer": "Brak gorączki i objawy co roku wiosną",
+      "wrong_answers": [
+       "Wysoka gorączka i ból mięśni",
+       "Zakażenie całej klasy tego samego dnia",
+       "Objawy znikające po antybiotyku"
+      ]
+     },
+     {
+      "question": "Które badanie pomaga ustalić, co uczula?",
+      "right_answer": "Testy alergiczne",
+      "wrong_answers": [
+       "Badanie wzroku",
+       "Pomiar wzrostu",
+       "Prześwietlenie zęba"
+      ]
+     },
+     {
+      "question": "Gdzie żyją roztocza, które często uczulają?",
+      "right_answer": "W kurzu domowym",
+      "wrong_answers": [
+       "W wodzie z kranu",
+       "W ludzkiej krwi",
+       "W metalowych guzikach"
+      ]
+     },
+     {
+      "question": "Po założeniu kolczyków z niklem skóra uszu swędzi i czerwienieje. Co jest prawdopodobne?",
+      "right_answer": "Alergia na metal",
+      "wrong_answers": [
+       "Alergia na pyłki",
+       "Zakażenie wirusem grypy",
+       "Brak witaminy D"
+      ]
+     },
+     {
+      "question": "Kuba kicha tylko u babci, która ma kota. Jaki wniosek jest najrozsądniejszy?",
+      "right_answer": "Może uczulać go kot, warto to sprawdzić",
+      "wrong_answers": [
+       "Na pewno ma grypę",
+       "Kot zaraził go alergią",
+       "Babcia ma alergię, a on nie może jej mieć"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Jak żyć z alergią i kiedy wezwać pomoc",
+    "content": "Zasada numer jeden: nie wchodź alergenowi w drogę. Uczulają cię orzechy? Czytasz skład batonika. Pyłki? Sprawdzasz kalendarz pylenia. Lekarz może przepisać leki na objawy albo odczulanie. To podawanie małych, rosnących dawek alergenu, aż organizm uzna: „dobra, niech będzie, znam go”.\n\nA teraz bez żartów. Najgroźniejsza reakcja alergiczna to anafilaksja. Rozwija się szybko i może objąć cały organizm. Sygnały alarmowe: trudności z oddychaniem, obrzęk twarzy lub gardła, nagłe osłabienie, utrata przytomności.\n\nTo zagrożenie życia. Natychmiast dzwoń pod 112 i wołaj dorosłego. Osoby zagrożone często noszą przy sobie ampułkostrzykawkę lub wstrzykiwacz z adrenaliną. Trzeba ją podać jak najszybciej. Tu nie ma „poczekajmy, może przejdzie”.",
+    "questions": [
+     {
+      "question": "Pod jaki numer zadzwonić, gdy ktoś po użądleniu nie może oddychać?",
+      "right_answer": "112",
+      "wrong_answers": [
+       "801",
+       "123",
+       "981"
+      ]
+     },
+     {
+      "question": "Czym jest anafilaksja?",
+      "right_answer": "Gwałtowną, groźną reakcją alergiczną",
+      "wrong_answers": [
+       "Łagodnym katarem trwającym tydzień",
+       "Leczeniem małymi dawkami alergenu",
+       "Badaniem, które wykrywa alergeny"
+      ]
+     },
+     {
+      "question": "Jaki lek podaje się jak najszybciej przy anafilaksji?",
+      "right_answer": "Adrenalinę",
+      "wrong_answers": [
+       "Antybiotyk",
+       "Witaminę C",
+       "Syrop na kaszel"
+      ]
+     },
+     {
+      "question": "Co powinna robić osoba uczulona na orzechy przed zjedzeniem batonika?",
+      "right_answer": "Sprawdzić skład na opakowaniu",
+      "wrong_answers": [
+       "Zjeść i poczekać na objawy",
+       "Zjeść dla bezpieczeństwa tylko połowę",
+       "Popić go dużą ilością wody"
+      ]
+     },
+     {
+      "question": "Na czym polega odczulanie?",
+      "right_answer": "Na podawaniu rosnących dawek alergenu",
+      "wrong_answers": [
+       "Na usuwaniu układu odpornościowego",
+       "Na braniu antybiotyku przez cały rok",
+       "Na jednorazowym przeszczepie skóry"
+      ]
+     },
+     {
+      "question": "Który zestaw objawów wymaga natychmiastowego wezwania pomocy?",
+      "right_answer": "Obrzęk gardła i duszność",
+      "wrong_answers": [
+       "Kichanie i lekki katar",
+       "Swędzenie po ukąszeniu komara",
+       "Łzawienie na łące"
+      ]
+     },
+     {
+      "question": "Koleżanka ma objawy anafilaksji i wstrzykiwacz z adrenaliną. Co jest najważniejsze?",
+      "right_answer": "Szybko podać adrenalinę i wezwać 112",
+      "wrong_answers": [
+       "Poczekać godzinę, czy samo przejdzie",
+       "Położyć ją spać i wyjść",
+       "Podać jej jeszcze raz alergen"
+      ]
+     },
+     {
+      "question": "Dlaczego odczulanie prowadzi lekarz, a nie robi się go samemu?",
+      "right_answer": "Alergen może wywołać groźną reakcję",
+      "wrong_answers": [
+       "W domu nie ma histaminy",
+       "Alergeny istnieją tylko w szpitalu",
+       "Lekarz musi oddać przeciwciała"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biologia.sp.odpornosc.hiv-i-aids",
+  "schema": 1,
+  "title": "HIV i AIDS",
+  "subject": "biology",
+  "stage": "primary",
+  "grades": [
+   7
+  ],
+  "language": "pl",
+  "advancement_level": "normal",
+  "sub_topics": [
+   {
+    "title": "HIV i AIDS to nie to samo",
+    "content": "Najczęstsza wpadka na sprawdzianie: wrzucenie HIV i AIDS do jednego worka. Tymczasem HIV to wirus. Atakuje komórki układu odpornościowego, przede wszystkim pewien rodzaj limfocytów, czyli samą ochronę. AIDS to późny etap nieleczonego zakażenia HIV, gdy odporność jest już bardzo osłabiona.\n\nOsoba z HIV może przez lata nie mieć żadnych objawów. Nie rozpoznasz zakażenia po wyglądzie, choćby ktoś w internecie twierdził inaczej. Pewność daje tylko test.\n\nCo się dzieje, gdy limfocytów jest za mało? Zarazki, które zwykle nam nie szkodzą, nagle robią się groźne. Pojawiają się ciężkie zakażenia i niektóre nowotwory. Dlatego mówimy, że AIDS to zaburzenie mechanizmów odporności.",
+    "questions": [
+     {
+      "question": "Czym jest HIV?",
+      "right_answer": "Wirusem",
+      "wrong_answers": [
+       "Bakterią",
+       "Lekiem",
+       "Alergenem"
+      ]
+     },
+     {
+      "question": "Czym jest AIDS?",
+      "right_answer": "Późnym etapem nieleczonego zakażenia HIV",
+      "wrong_answers": [
+       "Wirusem, który wywołuje zakażenie HIV",
+       "Lekiem, który hamuje namnażanie HIV",
+       "Reakcją alergiczną na leki przeciw HIV"
+      ]
+     },
+     {
+      "question": "Które komórki przede wszystkim atakuje HIV?",
+      "right_answer": "Limfocyty",
+      "wrong_answers": [
+       "Czerwone krwinki",
+       "Komórki kości",
+       "Komórki włosów"
+      ]
+     },
+     {
+      "question": "Jak sprawdzić, czy ktoś ma HIV?",
+      "right_answer": "Wykonać test",
+      "wrong_answers": [
+       "Spojrzeć na skórę",
+       "Zmierzyć wzrost",
+       "Zapytać o ulubione jedzenie"
+      ]
+     },
+     {
+      "question": "Dlaczego przy AIDS groźne są zarazki, które zwykle nie szkodzą?",
+      "right_answer": "Odporność jest bardzo osłabiona",
+      "wrong_answers": [
+       "Zarazki stają się wtedy większe",
+       "Krew zupełnie przestaje krążyć",
+       "Skóra przestaje chronić ciało"
+      ]
+     },
+     {
+      "question": "Które zdanie jest prawdziwe?",
+      "right_answer": "Można mieć HIV i nie mieć AIDS",
+      "wrong_answers": [
+       "Każdy z HIV ma od razu AIDS",
+       "AIDS to wirus, a HIV to objaw",
+       "HIV zawsze widać po wyglądzie"
+      ]
+     },
+     {
+      "question": "Czym AIDS różni się od alergii?",
+      "right_answer": "W AIDS odporność jest za słaba, w alergii nadmierna",
+      "wrong_answers": [
+       "W AIDS odporność jest nadmierna, w alergii za słaba",
+       "Obie wywołują pyłki roślin",
+       "Obie są chorobami bakteryjnymi"
+      ]
+     },
+     {
+      "question": "Dlaczego ktoś może nie wiedzieć, że ma HIV?",
+      "right_answer": "Zakażenie może latami nie dawać objawów",
+      "wrong_answers": [
+       "Nie istnieje badanie wykrywające HIV",
+       "Wirus znika z organizmu po tygodniu",
+       "HIV atakuje tylko osoby po przeszczepie"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Jak przenosi się HIV, a jak nie",
+    "content": "Są dokładnie trzy drogi i warto je znać na pamięć: kontakt z zakażoną krwią, kontakty seksualne bez zabezpieczenia oraz droga z matki na dziecko, czyli w ciąży, przy porodzie lub karmieniu piersią.\n\nA teraz długa lista rzeczy, które HIV nie przenoszą: podanie ręki, przytulanie, kaszel, wspólne naczynia, toaleta, basen, komary. Z osobą zakażoną możesz siedzieć w ławce, jeść obiad i kłócić się o spalonego na boisku. Nic ci od tego nie będzie.\n\nJak się chronić? Nie dotykaj cudzej krwi gołą ręką i nigdy nie używaj wspólnych igieł. Tatuaż i kolczyk tylko tam, gdzie sprzęt jest sterylny, a nie u kolegi kolegi. W kontaktach seksualnych ryzyko znacznie zmniejsza prezerwatywa.",
+    "questions": [
+     {
+      "question": "Jak można zakazić się HIV?",
+      "right_answer": "Przez kontakt z zakażoną krwią",
+      "wrong_answers": [
+       "Przez mocny uścisk dłoni",
+       "Przez pływanie w jednym basenie",
+       "Przez ukąszenie komara"
+      ]
+     },
+     {
+      "question": "Która sytuacja jest bezpieczna przy osobie z HIV?",
+      "right_answer": "Siedzenie w jednej ławce",
+      "wrong_answers": [
+       "Używanie tej samej igły",
+       "Dotykanie jej krwi raną na dłoni",
+       "Wspólne używanie strzykawki"
+      ]
+     },
+     {
+      "question": "Dlaczego nie wolno używać wspólnych igieł?",
+      "right_answer": "Może na nich być zakażona krew",
+      "wrong_answers": [
+       "Igły są zbyt lekkie i się gubią",
+       "Igły wywołują katar sienny",
+       "Igły zawierają pyłki roślin"
+      ]
+     },
+     {
+      "question": "Kiedy HIV może przejść z matki na dziecko?",
+      "right_answer": "W ciąży, przy porodzie lub karmieniu piersią",
+      "wrong_answers": [
+       "Tylko przez przytulanie i całowanie w czoło",
+       "Przez mieszkanie w jednym pokoju",
+       "Przez używanie tych samych talerzy"
+      ]
+     },
+     {
+      "question": "Kolega skaleczył się i mocno krwawi. Jak pomóc mu bezpiecznie?",
+      "right_answer": "Założyć rękawiczki jednorazowe",
+      "wrong_answers": [
+       "Dotknąć krwi gołą ręką",
+       "Uciec, bo krew zaraża powietrze",
+       "Zatkać ranę gołą dłonią"
+      ]
+     },
+     {
+      "question": "Na co zwrócić uwagę przy robieniu kolczyka?",
+      "right_answer": "Na sterylny sprzęt",
+      "wrong_answers": [
+       "Na kolor ścian",
+       "Na głośność muzyki",
+       "Na porę roku"
+      ]
+     },
+     {
+      "question": "Klasa nie chce grać w piłkę z uczniem, który ma HIV. Co powiesz?",
+      "right_answer": "Wspólna gra nie przenosi HIV",
+      "wrong_answers": [
+       "Trzeba grać w maskach",
+       "Wirus przenosi się przez piłkę",
+       "Można grać tylko zimą"
+      ]
+     },
+     {
+      "question": "Który zestaw zawiera wszystkie trzy drogi zakażenia HIV?",
+      "right_answer": "Krew, seks, z matki na dziecko",
+      "wrong_answers": [
+       "Kaszel, krew i wspólne naczynia",
+       "Basen, toaleta i podawanie sobie ręki",
+       "Komary, powietrze, kontakty seksualne"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Test, leczenie i szacunek",
+    "content": "HIV wykrywa się badaniem krwi. W Polsce działają punkty konsultacyjno-diagnostyczne, w których test można zrobić bezpłatnie i anonimowo. Jest jeden haczyk: zbyt wczesny test może niczego nie wykryć. Termin najlepiej ustalić ze specjalistą.\n\nSzczepionki przeciw HIV jeszcze nie ma, a leki nie usuwają wirusa całkowicie. Potrafią za to wcisnąć mu pauzę, czyli zatrzymać namnażanie. Osoba, która wie o zakażeniu i regularnie bierze leki, może żyć podobnie długo jak inni i nie zachorować na AIDS.\n\nSkuteczne leczenie zmniejsza też ryzyko przekazania wirusa dalej. Wczesny test chroni więc i tę osobę, i innych.\n\nOsoby z HIV bywają odtrącane, bo ktoś kiedyś uwierzył w plotkę. Znasz już fakty, więc możesz to zmienić: codzienny kontakt jest bezpieczny, a szacunek należy się każdemu.",
+    "questions": [
+     {
+      "question": "Co robią leki stosowane przy zakażeniu HIV?",
+      "right_answer": "Hamują namnażanie wirusa",
+      "wrong_answers": [
+       "Zamieniają wirusa w bakterię",
+       "Usuwają wirusa po jednej dawce",
+       "Wywołują AIDS"
+      ]
+     },
+     {
+      "question": "Czy istnieje szczepionka przeciw HIV?",
+      "right_answer": "Nie, jeszcze jej nie ma",
+      "wrong_answers": [
+       "Tak, jest obowiązkowa",
+       "Tak, podaje się ją noworodkom",
+       "Tak, działa jak na grypę"
+      ]
+     },
+     {
+      "question": "Jakie badanie wykrywa HIV?",
+      "right_answer": "Badanie krwi",
+      "wrong_answers": [
+       "Badanie wzroku",
+       "Prześwietlenie ręki",
+       "Pomiar temperatury"
+      ]
+     },
+     {
+      "question": "Dlaczego wczesne wykrycie HIV jest ważne?",
+      "right_answer": "Leczenie może zapobiec AIDS",
+      "wrong_answers": [
+       "Wirus znika bez leków",
+       "Test działa jak szczepionka",
+       "Można wtedy odstawić wszystkie leki"
+      ]
+     },
+     {
+      "question": "Test zrobiono dzień po ryzykownej sytuacji i nic nie wykazał. Co to znaczy?",
+      "right_answer": "Mogło być za wcześnie na wynik",
+      "wrong_answers": [
+       "Zakażenia na pewno nie ma",
+       "Test wyleczył to zakażenie",
+       "Osoba jest odporna na HIV"
+      ]
+     },
+     {
+      "question": "Które zdanie o leczeniu HIV jest prawdziwe?",
+      "right_answer": "Trzeba je przyjmować regularnie",
+      "wrong_answers": [
+       "Wystarczy jedna tabletka w życiu",
+       "Zastępuje je antybiotyk",
+       "Leczy się tylko osoby z AIDS"
+      ]
+     },
+     {
+      "question": "Jak leczenie jednej osoby chroni też innych?",
+      "right_answer": "Zmniejsza ryzyko przekazania wirusa",
+      "wrong_answers": [
+       "Tworzy odporność w całej klasie",
+       "Zabija wirusy unoszące się w powietrzu",
+       "Zmienia grupę krwi innych osób"
+      ]
+     },
+     {
+      "question": "Która postawa opiera się na faktach?",
+      "right_answer": "Podawać rękę osobie z HIV na powitanie",
+      "wrong_answers": [
+       "Unikać siadania z nią w jednej ławce",
+       "Używać osobnej szatni i toalety",
+       "Kazać jej jeść z osobnych talerzy"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biologia.sp.odpornosc.jak-broni-sie-organizm",
+  "schema": 1,
+  "title": "Jak broni się twój organizm",
+  "subject": "biology",
+  "stage": "primary",
+  "grades": [
+   7
+  ],
+  "language": "pl",
+  "advancement_level": "normal",
+  "sub_topics": [
+   {
+    "title": "Pierwsza linia obrony, czyli bramka na wejściu",
+    "content": "Klamka, telefon, poręcz w autobusie. Zanim dojdziesz do szkoły, dotkniesz tylu bakterii, wirusów i grzybów, że lepiej tego nie liczyć. A jednak zwykle nic ci nie jest. Dlaczego? Bo twoje ciało ma ochronę na wejściu i nie wpuszcza byle kogo.\n\nSzefem ochrony jest skóra: szczelna i zawsze na służbie. W nosie, gardle i jelitach pilnują błony śluzowe. Wytwarzają śluz, do którego zarazki przyklejają się jak mucha do lepu. Tak, gile mają sens. W łzach i ślinie czeka lizozym, czyli substancja niszcząca niektóre bakterie. A kto przemknie z jedzeniem, ląduje w żołądku, prosto w kwasie solnym.\n\nProblem zaczyna się, gdy zdzierasz kolano. Dziura w skórze to dla zarazków otwarte drzwi, dlatego ranę trzeba umyć i zakleić. Skaleczone miejsce robi się czerwone, ciepłe i spuchnięte? To stan zapalny. Wygląda słabo, ale to znak, że ekipa ratunkowa już pracuje.",
+    "questions": [
+     {
+      "question": "Kto stoi na bramce i jako pierwszy zatrzymuje zarazki z otoczenia?",
+      "right_answer": "Skóra",
+      "wrong_answers": [
+       "Mózg",
+       "Wątroba",
+       "Serce"
+      ]
+     },
+     {
+      "question": "Po co ci gile, czyli co robi śluz w nosie?",
+      "right_answer": "Zatrzymuje drobnoustroje",
+      "wrong_answers": [
+       "Transportuje tlen do krwi",
+       "Trawi białka z pokarmu",
+       "Wytwarza czerwone krwinki"
+      ]
+     },
+     {
+      "question": "Płaczesz na smutnym filmie i przy okazji walczysz z bakteriami. Czym jest lizozym w łzach?",
+      "right_answer": "Substancją niszczącą niektóre bakterie",
+      "wrong_answers": [
+       "Komórką roznoszącą tlen we krwi",
+       "Witaminą, którą zjadasz z owocami",
+       "Wirusem, który wywołuje katar"
+      ]
+     },
+     {
+      "question": "Zarazek przejechał się na kanapce aż do żołądka. Co go tam czeka?",
+      "right_answer": "Kwas solny",
+      "wrong_answers": [
+       "Żółć",
+       "Insulina",
+       "Hemoglobina"
+      ]
+     },
+     {
+      "question": "Miejsce wokół skaleczenia jest czerwone, ciepłe i spuchnięte. Co to oznacza?",
+      "right_answer": "Rozwinął się stan zapalny",
+      "wrong_answers": [
+       "Skóra przestała działać na zawsze",
+       "W ranie zabrakło krwi",
+       "Pojawiła się alergia pokarmowa"
+      ]
+     },
+     {
+      "question": "Dlaczego ranę trzeba umyć i zabezpieczyć?",
+      "right_answer": "Zarazki łatwo wchodzą przez ranę",
+      "wrong_answers": [
+       "Rana sama wytwarza groźne wirusy",
+       "Czysta skóra szybciej oddycha płucami",
+       "Krew niszczy zdrową skórę wokół"
+      ]
+     },
+     {
+      "question": "Czym jest patogen?",
+      "right_answer": "Czynnikiem wywołującym chorobę",
+      "wrong_answers": [
+       "Komórką, która broni organizmu",
+       "Lekiem na silne przeziębienie",
+       "Narządem układu krążenia"
+      ]
+     },
+     {
+      "question": "Która para to dwie bariery działające, zanim zarazek dostanie się do krwi?",
+      "right_answer": "Skóra i błony śluzowe",
+      "wrong_answers": [
+       "Przeciwciała i czerwone krwinki",
+       "Serce i żyły",
+       "Mózg i rdzeń kręgowy"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Węzły chłonne, czyli kontrola bagażu",
+    "content": "Między komórkami twojego ciała krąży płyn. Część trafia do osobnych rurek, czyli naczyń limfatycznych, i od tej chwili nazywa się limfa albo chłonka. Limfa wraca potem do krwi, ale najpierw musi przejść kontrolę.\n\nTą kontrolą są węzły chłonne. Działają jak bramki na lotnisku: limfa przepływa, a wszystko, co podejrzane, zostaje zatrzymane. W środku siedzą limfocyty, czyli białe krwinki, które rozpoznają zarazki i się z nimi rozprawiają.\n\nWęzły wyczujesz na szyi, pod żuchwą, pod pachami i w pachwinach. Boli cię gardło, a na szyi masz bolesne kulki? To węzły robią nadgodziny. Zwykle po chorobie maleją. Jeśli długo nie chcą zniknąć, idź z tym do lekarza.",
+    "questions": [
+     {
+      "question": "Jaką robotę mają węzły chłonne?",
+      "right_answer": "Filtrowanie limfy",
+      "wrong_answers": [
+       "Pompowanie krwi",
+       "Trawienie tłuszczów",
+       "Wytwarzanie moczu"
+      ]
+     },
+     {
+      "question": "Gdzie znajdują się skupiska węzłów chłonnych wyczuwalne przez skórę?",
+      "right_answer": "Na szyi, pod pachami i w pachwinach",
+      "wrong_answers": [
+       "Na dłoniach, stopach i czubku nosa",
+       "Tylko wewnątrz czaszki, obok mózgu",
+       "Tylko na plecach, wzdłuż kręgosłupa"
+      ]
+     },
+     {
+      "question": "Które komórki w węzłach chłonnych zwalczają zarazki?",
+      "right_answer": "Limfocyty",
+      "wrong_answers": [
+       "Neurony",
+       "Czerwone krwinki",
+       "Komórki tłuszczowe"
+      ]
+     },
+     {
+      "question": "Dlaczego przy bólu gardła węzły na szyi mogą się powiększyć?",
+      "right_answer": "Intensywnie walczą z infekcją",
+      "wrong_answers": [
+       "Wypełniają się powietrzem",
+       "Gromadzą połknięte jedzenie",
+       "Zamieniają się w mięśnie"
+      ]
+     },
+     {
+      "question": "Czym jest limfa?",
+      "right_answer": "Płynem w naczyniach limfatycznych",
+      "wrong_answers": [
+       "Sokiem trawiennym w żołądku",
+       "Powietrzem zamkniętym w płucach",
+       "Płynem, który wypełnia oko"
+      ]
+     },
+     {
+      "question": "Dokąd ostatecznie wraca limfa?",
+      "right_answer": "Do krwi",
+      "wrong_answers": [
+       "Do żołądka",
+       "Do pęcherza moczowego",
+       "Do płuc jako powietrze"
+      ]
+     },
+     {
+      "question": "Węzeł chłonny na szyi jest powiększony od wielu tygodni i nie maleje. Co zrobić?",
+      "right_answer": "Pójść do lekarza",
+      "wrong_answers": [
+       "Mocno go masować",
+       "Przyjąć antybiotyk z domowej apteczki",
+       "Zignorować to, bo tak ma być"
+      ]
+     },
+     {
+      "question": "Stopa skaleczona, rana zakażona. Które węzły najpewniej się powiększą?",
+      "right_answer": "W pachwinie",
+      "wrong_answers": [
+       "Na karku",
+       "Pod pachami",
+       "Pod żuchwą"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Wrodzona czy nabyta? Dwa tryby obrony",
+    "content": "Odporność wrodzona to ustawienia fabryczne. Masz ją od urodzenia, działa szybko i na wszystkie zarazki podobnie. Należą do niej skóra, błony śluzowe i komórki żerne, które po prostu zjadają intruzów. Serio.\n\nOdporność nabyta to doświadczenie zdobyte w grze. Na początku jest wolniejsza, bo musi poznać przeciwnika. Za to uczy się konkretnego zarazka i go zapamiętuje. Drugi raz nie da się tak łatwo zaskoczyć.\n\nNabytą zdobywasz na dwa sposoby. Czynna: twój organizm sam robi przeciwciała, na przykład po chorobie albo po szczepieniu. Bierna: dostajesz gotowe, na przykład od mamy przez łożysko i z mlekiem albo w surowicy. Bierna to jak spisane zadanie domowe: masz od razu, ale na długo ci nie zostaje.",
+    "questions": [
+     {
+      "question": "Która odporność to twoje „ustawienia fabryczne”, czyli masz ją od urodzenia?",
+      "right_answer": "Wrodzoną",
+      "wrong_answers": [
+       "Nabytą po chorobie",
+       "Nabytą po szczepieniu",
+       "Nabytą po surowicy"
+      ]
+     },
+     {
+      "question": "Która odporność zapamiętuje konkretny zarazek?",
+      "right_answer": "Nabyta",
+      "wrong_answers": [
+       "Wrodzona",
+       "Żadna",
+       "Tylko ta w skórze"
+      ]
+     },
+     {
+      "question": "Co jest przykładem odporności wrodzonej?",
+      "right_answer": "Zjadanie bakterii przez komórki żerne",
+      "wrong_answers": [
+       "Wytwarzanie przeciwciał po szczepieniu",
+       "Powstanie komórek pamięci po ospie",
+       "Działanie przeciwciał podanych w surowicy"
+      ]
+     },
+     {
+      "question": "Jaką odporność daje szczepienie?",
+      "right_answer": "Nabytą czynną",
+      "wrong_answers": [
+       "Nabytą bierną",
+       "Wrodzoną",
+       "Dziedziczną"
+      ]
+     },
+     {
+      "question": "Noworodek dostał przeciwciała od mamy przez łożysko. Jaka to odporność?",
+      "right_answer": "Nabyta bierna",
+      "wrong_answers": [
+       "Nabyta czynna",
+       "Wrodzona",
+       "Poszczepienna"
+      ]
+     },
+     {
+      "question": "Czym odporność bierna różni się od czynnej?",
+      "right_answer": "Działa od razu, ale krótko",
+      "wrong_answers": [
+       "Działa wolniej, ale przez całe życie",
+       "Powstaje tylko w skórze",
+       "Wymaga przejścia choroby"
+      ]
+     },
+     {
+      "question": "Która cecha pasuje do odporności wrodzonej?",
+      "right_answer": "Działa podobnie na różne zarazki",
+      "wrong_answers": [
+       "Powstaje dopiero po przejściu choroby",
+       "Pamięta jeden konkretny wirus",
+       "Pochodzi ze szczepionki"
+      ]
+     },
+     {
+      "question": "Ola przeszła ospę wietrzną i jej organizm wytworzył przeciwciała. Jaką odporność zdobyła?",
+      "right_answer": "Nabytą czynną",
+      "wrong_answers": [
+       "Nabytą bierną",
+       "Wrodzoną",
+       "Żadną"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Przeciwciała, czyli list gończy",
+    "content": "Każdy zarazek ma na powierzchni charakterystyczne cząsteczki, czyli antygeny. Nie może ich zostawić w domu. Dla twojej odporności są jak twarz na liście gończym.\n\nGdy limfocyty rozpoznają obcy antygen, część z nich zaczyna produkować przeciwciała. To białka, które pasują do tego jednego antygenu jak klucz do zamka. Przyczepiają się do zarazka i ułatwiają jego zniszczenie. Inne limfocyty niszczą komórki, które zdążyły się już zakazić.\n\nPo wygranej walce zostają komórki pamięci. Gdy ten sam zarazek wróci, usłyszy: „a, to znowu ty”, i dostanie szybciej i mocniej. Często zanim cokolwiek poczujesz. To czemu grypę można mieć wiele razy? Bo jej wirus ciągle zmienia przebranie.",
+    "questions": [
+     {
+      "question": "Czym są przeciwciała?",
+      "right_answer": "Białkami łączącymi się z antygenem",
+      "wrong_answers": [
+       "Wirusami, które krążą we krwi",
+       "Cukrami pobranymi z pożywienia",
+       "Komórkami budującymi skórę"
+      ]
+     },
+     {
+      "question": "Antygen to „twarz z listu gończego”. Co to znaczy po biologicznemu?",
+      "right_answer": "Cząsteczka rozpoznawana jako obca",
+      "wrong_answers": [
+       "Lek podawany przy silnej infekcji",
+       "Narząd, który filtruje limfę",
+       "Komórka, która roznosi tlen"
+      ]
+     },
+     {
+      "question": "Które komórki przyspieszają reakcję przy drugim kontakcie z zarazkiem?",
+      "right_answer": "Komórki pamięci",
+      "wrong_answers": [
+       "Czerwone krwinki",
+       "Komórki nerwowe",
+       "Komórki mięśniowe"
+      ]
+     },
+     {
+      "question": "Dlaczego przeciwciało przeciw odrze nie chroni przed ospą?",
+      "right_answer": "Pasuje tylko do określonego antygenu",
+      "wrong_answers": [
+       "Jest zbyt duże, by krążyć we krwi",
+       "Działa tylko w żołądku",
+       "Znika po kilku sekundach"
+      ]
+     },
+     {
+      "question": "Dlaczego grypę możesz złapać wiele razy, choć masz komórki pamięci?",
+      "right_answer": "Jej wirus szybko się zmienia",
+      "wrong_answers": [
+       "Wywołuje ją brak witamin",
+       "Organizm nie ma limfocytów",
+       "Wirus grypy nie ma antygenów"
+      ]
+     },
+     {
+      "question": "Które komórki wytwarzają przeciwciała?",
+      "right_answer": "Komórki powstałe z limfocytów",
+      "wrong_answers": [
+       "Czerwone krwinki z tlenem",
+       "Płytki krwi tworzące skrzep",
+       "Komórki nerwowe z mózgu"
+      ]
+     },
+     {
+      "question": "Jak wygląda reakcja organizmu przy drugim kontakcie z tym samym zarazkiem?",
+      "right_answer": "Jest szybsza i silniejsza",
+      "wrong_answers": [
+       "Jest wolniejsza i słabsza",
+       "Nie ma jej wcale",
+       "Jest dokładnie taka sama"
+      ]
+     },
+     {
+      "question": "Ustal właściwą kolejność zdarzeń podczas infekcji.",
+      "right_answer": "Rozpoznanie antygenu, przeciwciała, komórki pamięci",
+      "wrong_answers": [
+       "Komórki pamięci, przeciwciała, rozpoznanie antygenu",
+       "Przeciwciała, rozpoznanie antygenu, wniknięcie zarazka",
+       "Komórki pamięci, wniknięcie zarazka, przeciwciała"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biologia.sp.odpornosc.przeszczepy",
+  "schema": 1,
+  "title": "Przeszczepy",
+  "subject": "biology",
+  "stage": "primary",
+  "grades": [
+   7
+  ],
+  "language": "pl",
+  "advancement_level": "normal",
+  "sub_topics": [
+   {
+    "title": "Czym jest przeszczep?",
+    "content": "W telefonie można wymienić baterię. W człowieku jest trochę trudniej, ale czasem też się da. Gdy narząd jest tak uszkodzony, że nie da się go wyleczyć, ratunkiem może być przeszczep, inaczej transplantacja. To przeniesienie narządu, tkanki lub komórek od dawcy do biorcy. Dawca daje, biorca bierze. I już masz to zapamiętane.\n\nPrzeszczepia się między innymi nerki, wątrobę, serce, płuca, rogówkę oka i szpik. Część można oddać za życia: jedną nerkę, fragment wątroby albo szpik. Serce pobiera się tylko od osób zmarłych.\n\nDa się też być dawcą dla samego siebie. Osobie po oparzeniu lekarze mogą przenieść zdrową skórę z innego miejsca jej ciała. Udany przeszczep ratuje życie albo bardzo poprawia zdrowie.",
+    "questions": [
+     {
+      "question": "Kim jest biorca?",
+      "right_answer": "Osobą, która otrzymuje przeszczep",
+      "wrong_answers": [
+       "Osobą, która oddaje swój narząd",
+       "Lekarzem, który wykonuje operację",
+       "Osobą, która prowadzi rejestr"
+      ]
+     },
+     {
+      "question": "Czym jest transplantacja?",
+      "right_answer": "Przeniesieniem narządu lub tkanki",
+      "wrong_answers": [
+       "Podaniem szczepionki przed chorobą",
+       "Badaniem grupy krwi i limfocytów",
+       "Leczeniem alergii małymi dawkami"
+      ]
+     },
+     {
+      "question": "Co można oddać za życia?",
+      "right_answer": "Jedną nerkę",
+      "wrong_answers": [
+       "Serce",
+       "Obie nerki",
+       "Całą wątrobę"
+      ]
+     },
+     {
+      "question": "Który narząd pobiera się do przeszczepu tylko od zmarłych dawców?",
+      "right_answer": "Serce",
+      "wrong_answers": [
+       "Nerkę",
+       "Fragment wątroby",
+       "Szpik"
+      ]
+     },
+     {
+      "question": "Osobie z oparzeniem przeniesiono skórę z jej uda na rękę. Co to za przeszczep?",
+      "right_answer": "Własny",
+      "wrong_answers": [
+       "Od żywego obcego dawcy",
+       "Od zmarłego dawcy",
+       "Od zwierzęcia"
+      ]
+     },
+     {
+      "question": "Kiedy lekarze rozważają przeszczep narządu?",
+      "right_answer": "Gdy narząd jest ciężko uszkodzony",
+      "wrong_answers": [
+       "Przy każdym silnym przeziębieniu",
+       "Po każdym obowiązkowym szczepieniu",
+       "Gdy ktoś chce szybciej biegać"
+      ]
+     },
+     {
+      "question": "Który zestaw zawiera tylko przykłady tego, co można przeszczepić?",
+      "right_answer": "Nerka, rogówka, szpik",
+      "wrong_answers": [
+       "Mózg, nerka, katar",
+       "Szpik, gorączka, serce",
+       "Rogówka, kaszel, wątroba"
+      ]
+     },
+     {
+      "question": "Dlaczego można oddać fragment wątroby za życia?",
+      "right_answer": "Wątroba potrafi się odbudować",
+      "wrong_answers": [
+       "Wątroba nie jest potrzebna",
+       "Każdy ma dwie wątroby",
+       "Fragment zastępuje się nerką"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Ochrona nie wpuszcza nowego narządu",
+    "content": "Twoja odporność świetnie odróżnia „swoje” od „obcego”. Na co dzień super. Przy przeszczepie robi się kłopot, bo ochrona widzi nowy narząd i mówi: „pana nie ma na liście”. Potem atakuje. To odrzucenie przeszczepu.\n\nŻeby zmniejszyć ryzyko, lekarze szukają dawcy jak najbardziej podobnego: zgodne cechy tkanek i odpowiednia grupa krwi. Największą zgodność mają bliźnięta jednojajowe. Dla odporności wyglądają prawie jak ta sama osoba.\n\nBiorca zwykle bierze też leki immunosupresyjne. Trudne słowo, prosty sens: uspokajają ochronę. Niestety uspokojona ochrona słabiej łapie prawdziwe zarazki, więc osoba po przeszczepie musi bardziej uważać na infekcje.",
+    "questions": [
+     {
+      "question": "Co to jest odrzucenie przeszczepu?",
+      "right_answer": "Atak układu odpornościowego na narząd",
+      "wrong_answers": [
+       "Rezygnacja pacjenta z operacji",
+       "Sprzeciw zgłoszony wcześniej przez dawcę",
+       "Pobranie narządu od złego dawcy"
+      ]
+     },
+     {
+      "question": "Po co biorca przyjmuje leki immunosupresyjne?",
+      "right_answer": "Żeby zmniejszyć ryzyko odrzucenia",
+      "wrong_answers": [
+       "Żeby po operacji szybciej urosnąć",
+       "Żeby na stałe zmienić grupę krwi",
+       "Żeby zabić wszystkie bakterie"
+      ]
+     },
+     {
+      "question": "Jaki jest skutek uboczny leków immunosupresyjnych?",
+      "right_answer": "Większa podatność na zakażenia",
+      "wrong_answers": [
+       "Całkowita odporność na wirusy",
+       "Utrata wszystkich krwinek w jeden dzień",
+       "Natychmiastowa alergia na wodę"
+      ]
+     },
+     {
+      "question": "Co lekarze sprawdzają, dobierając dawcę do biorcy?",
+      "right_answer": "Zgodność tkanek i grupę krwi",
+      "wrong_answers": [
+       "Kolor oczu i długość włosów",
+       "Znak zodiaku i datę imienin",
+       "Ulubiony sport i dietę"
+      ]
+     },
+     {
+      "question": "Między kim ryzyko odrzucenia jest najmniejsze?",
+      "right_answer": "Między bliźniętami jednojajowymi",
+      "wrong_answers": [
+       "Między przyjaciółmi od przedszkola",
+       "Między sąsiadami z jednego bloku",
+       "Między dziadkiem a wnukiem"
+      ]
+     },
+     {
+      "question": "Dlaczego przeszczep własnej skóry nie jest odrzucany?",
+      "right_answer": "Komórki są rozpoznawane jako swoje",
+      "wrong_answers": [
+       "Skóra nie ma komórek",
+       "Skóra jest zawsze martwa",
+       "Oparzenie wyłącza całą odporność"
+      ]
+     },
+     {
+      "question": "Która cecha układu odpornościowego utrudnia przeszczepy?",
+      "right_answer": "Rozpoznawanie obcych komórek",
+      "wrong_answers": [
+       "Transportowanie tlenu",
+       "Trawienie białek",
+       "Wytwarzanie hormonu wzrostu"
+      ]
+     },
+     {
+      "question": "Osoba po przeszczepie nerki unika kontaktu z przeziębionymi. Dlaczego to rozsądne?",
+      "right_answer": "Leki osłabiają jej odporność",
+      "wrong_answers": [
+       "Nowa nerka przyciąga wirusy",
+       "Przeziębienie zmienia grupę krwi",
+       "Kaszel uszkadza szwy innych osób"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Zgoda na transplantację",
+    "content": "Teraz trochę poważniej, bo temat jest ważny. Jeden zmarły dawca może pomóc kilku osobom. Wielu chorych czeka na narząd, a dawców jest za mało.\n\nW Polsce działa zgoda domniemana. Brzmi jak z sądu, a znaczy tyle: jeśli ktoś za życia nie powiedział „nie”, po śmierci można pobrać jego narządy. Swoje „nie” można zgłosić między innymi do Centralnego Rejestru Sprzeciwów, który prowadzi Poltransplant.\n\nNarządy pobiera się dopiero wtedy, gdy lekarze stwierdzą śmierć według ścisłych zasad. Za narządy nie wolno płacić ani brać pieniędzy. Bez wyjątków.\n\nNajprostsza rzecz, którą można zrobić? Porozmawiać o tym z bliskimi. Wtedy w trudnej chwili nie muszą zgadywać, co ktoś naprawdę myślał.",
+    "questions": [
+     {
+      "question": "Co oznacza zgoda domniemana na pobranie narządów?",
+      "right_answer": "Brak sprzeciwu traktuje się jak zgodę",
+      "wrong_answers": [
+       "Zgodę zawsze podpisuje wychowawca",
+       "Narządów nigdy nie wolno pobierać",
+       "Zgodę wydaje osoba, która czeka na narząd"
+      ]
+     },
+     {
+      "question": "Gdzie w Polsce można zgłosić sprzeciw wobec pobrania narządów?",
+      "right_answer": "W Centralnym Rejestrze Sprzeciwów",
+      "wrong_answers": [
+       "W sekretariacie najbliższej szkoły",
+       "W urzędzie skarbowym",
+       "W Krajowym Rejestrze Sądowym"
+      ]
+     },
+     {
+      "question": "Czy w Polsce wolno sprzedać swoją nerkę?",
+      "right_answer": "Nie, jest to zakazane",
+      "wrong_answers": [
+       "Tak, może to zrobić każdy",
+       "Tak, ale tylko rodzinie",
+       "Tak, po ukończeniu 18 lat"
+      ]
+     },
+     {
+      "question": "Dlaczego oddanie narządów po śmierci jest tak cenne?",
+      "right_answer": "Może pomóc kilku chorym osobom",
+      "wrong_answers": [
+       "Chroni rodzinę dawcy przed alergią",
+       "Zastępuje szczepienia obowiązkowe",
+       "Zwiększa odporność lekarzy"
+      ]
+     },
+     {
+      "question": "Kiedy można pobrać narządy od zmarłego dawcy?",
+      "right_answer": "Po stwierdzeniu śmierci przez lekarzy",
+      "wrong_answers": [
+       "Po utracie przytomności w wypadku",
+       "Zawsze po upływie jednego roku",
+       "Gdy tylko zdecyduje o tym biorca"
+      ]
+     },
+     {
+      "question": "Dlaczego warto powiedzieć bliskim, co myślisz o transplantacji?",
+      "right_answer": "Będą znać twoją wolę",
+      "wrong_answers": [
+       "Automatycznie zmieni się prawo",
+       "Dostaniesz pierwszeństwo w szkole",
+       "Zwiększy się twoja odporność"
+      ]
+     },
+     {
+      "question": "Co jest głównym powodem długiego czekania na przeszczep?",
+      "right_answer": "Za mało dostępnych narządów",
+      "wrong_answers": [
+       "Za dużo chętnych dawców",
+       "Brak szpitali w całej Europie",
+       "Zakaz wykonywania operacji"
+      ]
+     },
+     {
+      "question": "Adam za życia zgłosił sprzeciw do rejestru. Co to oznacza po jego śmierci?",
+      "right_answer": "Nie wolno pobrać jego narządów",
+      "wrong_answers": [
+       "Narządy wolno pobrać po tygodniu",
+       "Decyzję podejmuje biorca",
+       "Sprzeciw traci ważność w chwili śmierci"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biologia.sp.odpornosc.szczepienia",
+  "schema": 1,
+  "title": "Szczepienia",
+  "subject": "biology",
+  "stage": "primary",
+  "grades": [
+   7
+  ],
+  "language": "pl",
+  "advancement_level": "normal",
+  "sub_topics": [
+   {
+    "title": "Jak działa szczepionka?",
+    "content": "Nikt nie wychodzi na finał bez treningu. Szczepionka to właśnie trening dla twojej odporności. Zawiera zarazki osłabione albo zabite, ich kawałki albo instrukcję, dzięki której twoje komórki na krótko same zrobią taki kawałek.\n\nOrganizm widzi obcy antygen i rusza do pracy: robi przeciwciała i komórki pamięci. Wszystko bez przechodzenia prawdziwej choroby. Gdy później wpadnie groźny oryginał, obrona już wie, co z nim zrobić.\n\nRodzaje szczepionek\n• Żywa osłabiona: Zawiera zarazek tak osłabiony, że u zdrowej osoby zwykle nie wywołuje choroby. Przykład: szczepionka przeciw odrze.\n• Inaktywowana: Zawiera zabity zarazek, który nie może się namnażać. Przykład: szczepionka przeciw polio podawana w zastrzyku.\n• Z fragmentem zarazka: Zawiera tylko wybrany kawałek zarazka, na przykład białko z jego powierzchni. Przykład: szczepionka przeciw wirusowi zapalenia wątroby typu B.\n• mRNA: Zawiera instrukcję, według której komórki na krótko wytwarzają białko zarazka. Przykład: część szczepionek przeciw COVID-19.\n\nTylko bez magii: pełna odporność zwykle potrzebuje kilkunastu dni. Niektóre szczepionki podaje się kilka razy, bo dawki przypominające odświeżają pamięć, tak jak powtórka przed sprawdzianem. Po zastrzyku może boleć ręka albo pojawić się lekka gorączka. Zazwyczaj szybko mija.\n\nCzy szczepionka może wywołać chorobę?\nSzczepionki inaktywowane, z fragmentem zarazka i mRNA nie zawierają żywego zarazka, więc nie mogą wywołać choroby, przed którą chronią.\nŻywe osłabione czasem dają łagodne objawy. Nie podaje się ich osobom z bardzo słabą odpornością, dlatego przed szczepieniem bada cię lekarz.",
+    "questions": [
+     {
+      "question": "Co zostaje w organizmie po szczepieniu i chroni na przyszłość?",
+      "right_answer": "Komórki pamięci",
+      "wrong_answers": [
+       "Antybiotyki",
+       "Dodatkowe czerwone krwinki",
+       "Komórki tłuszczowe"
+      ]
+     },
+     {
+      "question": "Co może zawierać szczepionka?",
+      "right_answer": "Osłabione zarazki lub ich fragmenty",
+      "wrong_answers": [
+       "Dużą dawkę antybiotyku na bakterie",
+       "Gotowe czerwone krwinki od dawcy",
+       "Substancję, która usuwa limfocyty"
+      ]
+     },
+     {
+      "question": "Jaki jest cel szczepienia?",
+      "right_answer": "Przygotowanie organizmu na zarazek",
+      "wrong_answers": [
+       "Wyleczenie złamania",
+       "Usunięcie wszystkich bakterii z ciała",
+       "Zastąpienie snu i jedzenia"
+      ]
+     },
+     {
+      "question": "Po co podaje się dawki przypominające?",
+      "right_answer": "Żeby wzmocnić pamięć odpornościową",
+      "wrong_answers": [
+       "Żeby usunąć stare przeciwciała z krwi",
+       "Żeby wywołać prawdziwą chorobę",
+       "Żeby na stałe zmienić grupę krwi"
+      ]
+     },
+     {
+      "question": "Czy szczepionka chroni od razu po zastrzyku?",
+      "right_answer": "Nie, organizm potrzebuje czasu",
+      "wrong_answers": [
+       "Tak, w tej samej sekundzie",
+       "Nie, działa dopiero po zachorowaniu",
+       "Tak, ale tylko przez godzinę"
+      ]
+     },
+     {
+      "question": "Po szczepieniu boli cię ręka i masz lekką gorączkę. Co to zwykle oznacza?",
+      "right_answer": "Przejściową reakcję organizmu",
+      "wrong_answers": [
+       "Trwałą utratę odporności",
+       "Pęknięcie kości w ramieniu",
+       "Nagłą zmianę grupy krwi"
+      ]
+     },
+     {
+      "question": "Dlaczego odporność po szczepieniu nazywamy czynną?",
+      "right_answer": "Organizm sam wytwarza przeciwciała",
+      "wrong_answers": [
+       "Dostajesz w niej gotowe przeciwciała",
+       "Masz ją od pierwszego dnia życia",
+       "Działa tylko podczas ruchu"
+      ]
+     },
+     {
+      "question": "Co łączy szczepienie i przechorowanie infekcji?",
+      "right_answer": "Powstają komórki pamięci",
+      "wrong_answers": [
+       "Zawsze występują ciężkie objawy",
+       "Organizm dostaje antybiotyk",
+       "Znikają wszystkie limfocyty"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Szczepisz się i chronisz całą ekipę",
+    "content": "W Polsce część szczepień dzieci i młodzieży jest obowiązkowa i bezpłatna. Chronią między innymi przed odrą, krztuścem, błonicą, tężcem i polio. Aktualna lista co roku trafia do Programu Szczepień Ochronnych.\n\nA teraz najlepsze: szczepiąc się, chronisz nie tylko siebie. Zarazek potrzebuje kolejnych osób, żeby iść dalej. Gdy prawie wszyscy są odporni, trafia na ścianę. To odporność zbiorowiskowa. Pomaga tym, którzy sami nie mogą się zaszczepić, na przykład najmłodszym niemowlętom i niektórym ciężko chorym.\n\nCzy to działa? Ospa prawdziwa, jedna z najgroźniejszych chorób w historii, zniknęła ze świata dzięki szczepieniom. Koniec, nie ma jej. Ale gdy szczepi się za mało ludzi, choroby wracają. Odra jest tak zaraźliwa, że do jej zatrzymania odpornych musi być około 95 procent ludzi. Czyli prawie każdy.\n\nSą też szczepienia zalecane, na przykład przeciw grypie. Czy możesz się zaszczepić danego dnia, decyduje lekarz po badaniu, a nie wujek przy świątecznym stole.",
+    "questions": [
+     {
+      "question": "Przed którą chorobą chroni szczepienie obowiązkowe dzieci w Polsce?",
+      "right_answer": "Odra",
+      "wrong_answers": [
+       "Krótkowzroczność",
+       "Cukrzyca typu 1",
+       "Złamanie kości"
+      ]
+     },
+     {
+      "question": "Czym jest odporność zbiorowiskowa?",
+      "right_answer": "Ochroną grupy dzięki wielu odpornym osobom",
+      "wrong_answers": [
+       "Odpornością zwierząt żyjących w stadzie",
+       "Wspólnym leczeniem kilku osób w szpitalu",
+       "Odpornością przekazaną w genach"
+      ]
+     },
+     {
+      "question": "Komu szczególnie pomaga odporność zbiorowiskowa?",
+      "right_answer": "Osobom, które nie mogą się zaszczepić",
+      "wrong_answers": [
+       "Zawodowym sportowcom przed zawodami",
+       "Tylko osobom już zaszczepionym",
+       "Tylko lekarzom i pielęgniarkom"
+      ]
+     },
+     {
+      "question": "Która choroba zniknęła ze świata dzięki szczepieniom?",
+      "right_answer": "Ospa prawdziwa",
+      "wrong_answers": [
+       "Grypa",
+       "Przeziębienie",
+       "Angina"
+      ]
+     },
+     {
+      "question": "Co się dzieje, gdy szczepi się coraz mniej ludzi?",
+      "right_answer": "Choroby zakaźne łatwiej wracają",
+      "wrong_answers": [
+       "Zarazki całkowicie znikają",
+       "Rośnie odporność zbiorowiskowa",
+       "Szczepionki stają się niepotrzebne"
+      ]
+     },
+     {
+      "question": "Kto decyduje, czy dziś możesz się zaszczepić?",
+      "right_answer": "Lekarz po badaniu",
+      "wrong_answers": [
+       "Kolega z klasy",
+       "Sprzedawca w sklepie",
+       "Nauczyciel biologii"
+      ]
+     },
+     {
+      "question": "Dlaczego przy odrze odpornych musi być aż około 95 procent ludzi?",
+      "right_answer": "Odra jest bardzo zaraźliwa",
+      "wrong_answers": [
+       "Odrę wywołują bakterie z gleby",
+       "Szczepionka działa tylko zimą",
+       "Na odrę chorują tylko dorośli"
+      ]
+     },
+     {
+      "question": "Które zdanie najlepiej uzasadnia obowiązkowe szczepienia?",
+      "right_answer": "Chronią zaszczepionych i osoby wokół nich",
+      "wrong_answers": [
+       "Zastępują sen, ruch i zdrowe jedzenie",
+       "Leczą wszystkie choroby, które już masz",
+       "Sprawiają, że zarazki przestają istnieć"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Szczepionka, surowica, antybiotyk: kto jest kim?",
+    "content": "Trzy rzeczy z apteki, trzy zupełnie różne zadania. Na sprawdzianie wszyscy je mylą. Ty nie będziesz.\n\nSzczepionka to trener. Przychodzi przed meczem, a organizm sam robi przeciwciała. Na efekt trzeba chwilę poczekać, ale trzyma długo.\n\nSurowica to straż pożarna. Wpada, gdy już się pali, i przynosi gotowe przeciwciała. Lekarz może ją podać na przykład po ukąszeniu przez żmiję. Działa szybko, ale krótko.\n\nAntybiotyk to lek na bakterie. Tylko na bakterie. Grypa i zwykłe przeziębienie to wirusy, więc antybiotyk nic im nie zrobi. Bierzesz go wyłącznie wtedy, gdy zleci go lekarz. Ten z szuflady po zeszłorocznej anginie się nie liczy.",
+    "questions": [
+     {
+      "question": "Co zawiera surowica odpornościowa?",
+      "right_answer": "Gotowe przeciwciała",
+      "wrong_answers": [
+       "Żywe, silne bakterie",
+       "Dawkę antybiotyku",
+       "Czerwone krwinki"
+      ]
+     },
+     {
+      "question": "Na co działają antybiotyki?",
+      "right_answer": "Na bakterie",
+      "wrong_answers": [
+       "Na wirusy",
+       "Na alergeny",
+       "Na złamania"
+      ]
+     },
+     {
+      "question": "Ktoś został ukąszony przez żmiję. Co może podać lekarz, by szybko unieszkodliwić jad?",
+      "right_answer": "Surowicę",
+      "wrong_answers": [
+       "Szczepionkę przeciw grypie",
+       "Witaminę C",
+       "Antybiotyk na gardło"
+      ]
+     },
+     {
+      "question": "Dlaczego antybiotyk z szuflady nie pomoże ci na grypę?",
+      "right_answer": "Grypę wywołuje wirus",
+      "wrong_answers": [
+       "Grypę wywołuje alergia",
+       "Grypa trwa za krótko",
+       "Antybiotyk działa tylko na skórze"
+      ]
+     },
+     {
+      "question": "Która para jest poprawna?",
+      "right_answer": "Szczepionka: odporność czynna",
+      "wrong_answers": [
+       "Surowica: odporność czynna",
+       "Antybiotyk: odporność bierna",
+       "Szczepionka: odporność wrodzona"
+      ]
+     },
+     {
+      "question": "Jaka jest zaleta surowicy w porównaniu ze szczepionką?",
+      "right_answer": "Działa szybciej",
+      "wrong_answers": [
+       "Chroni przez całe życie",
+       "Tworzy więcej komórek pamięci",
+       "Zabija wszystkie wirusy na świecie"
+      ]
+     },
+     {
+      "question": "Dlaczego ochrona po surowicy trwa krótko?",
+      "right_answer": "Podane przeciwciała stopniowo znikają",
+      "wrong_answers": [
+       "Surowica niszczy wszystkie limfocyty",
+       "Organizm zamienia ją w czysty tlen",
+       "Surowica działa tylko w nocy"
+      ]
+     },
+     {
+      "question": "Nie masz ochoty na grypę w tym sezonie, a na razie nic ci nie dolega. Co ma sens?",
+      "right_answer": "Zaszczepić się po rozmowie z lekarzem",
+      "wrong_answers": [
+       "Brać antybiotyk codziennie przez całą zimę",
+       "Poprosić o surowicę na jad żmii",
+       "Poczekać, aż zachoruje cała klasa"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biologia.sp.uklad-krazenia.dwa-obiegi-krwi",
+  "schema": 1,
+  "title": "Dwa obiegi krwi",
+  "subject": "biology",
+  "stage": "primary",
+  "grades": [
+   7
+  ],
+  "language": "pl",
+  "advancement_level": "normal",
+  "sub_topics": [
+   {
+    "title": "Po co krwi aż dwie trasy?",
+    "content": "Wyobraź sobie kuriera. Najpierw jedzie do magazynu po paczki, potem rozwozi je po mieście i wraca z pustymi pudełkami. Krew robi dokładnie to samo, tylko paczką jest tlen, a pustym pudełkiem dwutlenek węgla.\n\nMagazyn to płuca. Trasa serce, płuca, serce to obieg mały, inaczej płucny. Miasto to reszta twojego ciała. Trasa serce, narządy, serce to obieg duży.\n\nOba obiegi działają jednocześnie. Prawa strona serca obsługuje trasę do płuc, a lewa trasę po ciele. Jedno serce, dwie pompy w jednym.",
+    "questions": [
+     {
+      "question": "Dokąd płynie krew w obiegu małym?",
+      "right_answer": "Do płuc",
+      "wrong_answers": [
+       "Do nóg",
+       "Do wątroby",
+       "Do mózgu"
+      ]
+     },
+     {
+      "question": "Co krew zabiera z płuc?",
+      "right_answer": "Tlen",
+      "wrong_answers": [
+       "Dwutlenek węgla",
+       "Mocz",
+       "Kwas solny"
+      ]
+     },
+     {
+      "question": "Jak inaczej nazywa się obieg mały?",
+      "right_answer": "Płucny",
+      "wrong_answers": [
+       "Wieńcowy",
+       "Limfatyczny",
+       "Pokarmowy"
+      ]
+     },
+     {
+      "question": "Krew jest jak kurier. Co jest „pustym pudełkiem”, które zabiera od komórek?",
+      "right_answer": "Dwutlenek węgla",
+      "wrong_answers": [
+       "Tlen z powietrza",
+       "Glukoza z obiadu",
+       "Krwinki białe"
+      ]
+     },
+     {
+      "question": "Która strona serca wypycha krew do obiegu dużego?",
+      "right_answer": "Lewa",
+      "wrong_answers": [
+       "Prawa",
+       "Obie na zmianę co godzinę",
+       "Żadna, robią to płuca"
+      ]
+     },
+     {
+      "question": "Kiedy działają oba obiegi krwi?",
+      "right_answer": "Cały czas jednocześnie",
+      "wrong_answers": [
+       "Mały w dzień, a duży w nocy",
+       "Duży tylko podczas wysiłku",
+       "Na zmianę co minutę"
+      ]
+     },
+     {
+      "question": "Co jest celem obiegu małego?",
+      "right_answer": "Wymiana gazów w płucach",
+      "wrong_answers": [
+       "Dostarczenie tlenu do mięśni nóg",
+       "Trawienie składników obiadu",
+       "Wytwarzanie moczu w nerkach"
+      ]
+     },
+     {
+      "question": "Dlaczego krew po obiegu dużym musi trafić do płuc?",
+      "right_answer": "Oddała tlen i trzeba go uzupełnić",
+      "wrong_answers": [
+       "Straciła wszystkie krwinki czerwone",
+       "Jest zbyt gorąca dla serca",
+       "Musi zamienić się w osocze"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Obieg mały: szybki kurs po tlen",
+    "content": "Start: prawa komora. Krew jest zmęczona, uboga w tlen, za to pełna dwutlenku węgla. Prawa komora wypycha ją do tętnic płucnych.\n\nNastępny przystanek: naczynia włosowate, które oplatają pęcherzyki płucne. Tu odbywa się wymiana. Dwutlenek węgla wysiada i wylatuje z wydechem, a tlen wsiada.\n\nOdświeżona krew wraca żyłami płucnymi do lewego przedsionka. Meta! Cała trasa: prawa komora, tętnice płucne, płuca, żyły płucne, lewy przedsionek.\n\nPułapka ze sprawdzianu\nW tętnicach płucnych płynie krew odtlenowana, a w żyłach płucnych utlenowana. Odwrotnie niż w reszcie ciała.\nDlaczego? Bo o nazwie decyduje kierunek. Tętnica prowadzi od serca, nawet jeśli wiezie krew bez tlenu.",
+    "questions": [
+     {
+      "question": "Gdzie zaczyna się obieg mały?",
+      "right_answer": "W prawej komorze",
+      "wrong_answers": [
+       "W lewej komorze",
+       "W lewym przedsionku",
+       "W aorcie"
+      ]
+     },
+     {
+      "question": "Gdzie kończy się obieg mały?",
+      "right_answer": "W lewym przedsionku",
+      "wrong_answers": [
+       "W prawym przedsionku",
+       "W prawej komorze",
+       "W nerkach"
+      ]
+     },
+     {
+      "question": "Co opuszcza krew w płucach?",
+      "right_answer": "Dwutlenek węgla",
+      "wrong_answers": [
+       "Tlen",
+       "Krwinki czerwone",
+       "Płytki krwi"
+      ]
+     },
+     {
+      "question": "Jaka krew płynie w tętnicach płucnych?",
+      "right_answer": "Odtlenowana",
+      "wrong_answers": [
+       "Utlenowana",
+       "Pozbawiona osocza",
+       "Zmieszana z limfą"
+      ]
+     },
+     {
+      "question": "Którymi naczyniami krew wraca z płuc do serca?",
+      "right_answer": "Żyłami płucnymi",
+      "wrong_answers": [
+       "Tętnicami płucnymi",
+       "Żyłami głównymi",
+       "Naczyniami wieńcowymi"
+      ]
+     },
+     {
+      "question": "Gdzie dokładnie zachodzi wymiana gazów w płucach?",
+      "right_answer": "Przy pęcherzykach płucnych",
+      "wrong_answers": [
+       "W tchawicy, zaraz za gardłem",
+       "Na powierzchni żeber",
+       "W prawej komorze serca"
+      ]
+     },
+     {
+      "question": "Kolega twierdzi: „W każdej tętnicy płynie krew utlenowana”. Co odpowiesz?",
+      "right_answer": "Tętnice płucne niosą odtlenowaną",
+      "wrong_answers": [
+       "Racja, w żyłach nigdy nie ma tlenu",
+       "Racja, bo tętnice są zawsze czerwone",
+       "W tętnicach w ogóle nie ma krwi"
+      ]
+     },
+     {
+      "question": "Która kolejność opisuje obieg mały?",
+      "right_answer": "Prawa komora, płuca, lewy przedsionek",
+      "wrong_answers": [
+       "Lewa komora, płuca, prawy przedsionek",
+       "Lewa komora, narządy, prawy przedsionek",
+       "Prawy przedsionek, nerki, lewa komora"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Obieg duży: dostawa do każdej komórki",
+    "content": "Krew ma już tlen, więc czas na dostawę. Z lewego przedsionka wpada do lewej komory, a ta z całej siły wypycha ją do aorty.\n\nAorta dzieli się na coraz mniejsze tętnice, jak autostrada na zjazdy i ulice. Na końcu są naczynia włosowate, od mózgu po mały palec u stopy. Komórki dostają tam tlen i składniki odżywcze, a oddają dwutlenek węgla i inne zbędne produkty.\n\nPowrót: żyły łączą się w coraz większe, aż do dwóch żył głównych, górnej i dolnej. Wpadają one do prawego przedsionka. Cała trasa: lewa komora, aorta, narządy, żyły główne, prawy przedsionek.\n\nZ prawego przedsionka krew przechodzi do prawej komory i co dalej? Rusza po tlen, czyli wraca do obiegu małego. I tak w kółko, przez całe życie.",
+    "questions": [
+     {
+      "question": "Do którego naczynia krew wypływa z lewej komory?",
+      "right_answer": "Do aorty",
+      "wrong_answers": [
+       "Do żyły głównej",
+       "Do tętnicy płucnej",
+       "Do żyły płucnej"
+      ]
+     },
+     {
+      "question": "Gdzie kończy się obieg duży?",
+      "right_answer": "W prawym przedsionku",
+      "wrong_answers": [
+       "W lewym przedsionku",
+       "W lewej komorze",
+       "W płucach"
+      ]
+     },
+     {
+      "question": "Co komórki dostają z krwi w obiegu dużym?",
+      "right_answer": "Tlen i składniki odżywcze",
+      "wrong_answers": [
+       "Dwutlenek węgla i mocz",
+       "Tylko płytki krwi",
+       "Powietrze w pęcherzykach"
+      ]
+     },
+     {
+      "question": "Jakie naczynia wprowadzają krew do prawego przedsionka?",
+      "right_answer": "Żyły główne",
+      "wrong_answers": [
+       "Żyły płucne",
+       "Tętnice płucne",
+       "Tętnice wieńcowe"
+      ]
+     },
+     {
+      "question": "Jaka krew płynie w żyłach głównych?",
+      "right_answer": "Odtlenowana",
+      "wrong_answers": [
+       "Utlenowana",
+       "Bez krwinek czerwonych",
+       "Prosto z płuc"
+      ]
+     },
+     {
+      "question": "Krew jest w prawym przedsionku. Dokąd popłynie teraz?",
+      "right_answer": "Do prawej komory",
+      "wrong_answers": [
+       "Prosto do aorty",
+       "Do lewego przedsionka",
+       "Do żyły głównej dolnej"
+      ]
+     },
+     {
+      "question": "Cząsteczka tlenu jedzie z płuc do mięśnia w łydce. Przez co musi przejechać?",
+      "right_answer": "Przez lewą stronę serca i aortę",
+      "wrong_answers": [
+       "Przez prawą stronę serca i żyły główne",
+       "Tylko przez żyły w nodze",
+       "Przez żołądek i jelita"
+      ]
+     },
+     {
+      "question": "Która kolejność opisuje obieg duży?",
+      "right_answer": "Lewa komora, aorta, narządy, żyły główne",
+      "wrong_answers": [
+       "Prawa komora, tętnice płucne, płuca, żyły płucne",
+       "Żyły główne, płuca, aorta, prawa komora",
+       "Aorta, lewa komora, żyły płucne, narządy"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biologia.sp.uklad-krazenia.grupy-krwi",
+  "schema": 1,
+  "title": "Grupy krwi i krwiodawstwo",
+  "subject": "biology",
+  "stage": "primary",
+  "grades": [
+   7
+  ],
+  "language": "pl",
+  "advancement_level": "normal",
+  "sub_topics": [
+   {
+    "title": "A, B, AB i 0: o co chodzi z literkami?",
+    "content": "Na krwinkach czerwonych mogą siedzieć małe znaczniki, czyli antygeny. Są dwa rodzaje: A i B. Masz tylko A? Grupa A. Tylko B? Grupa B. Oba? Grupa AB. Żadnego? Grupa 0, czyli zero.\n\nDo tego dochodzi czynnik Rh. Jeśli go masz, przy grupie stoi plus, na przykład A Rh+. Jeśli nie, minus. Cztery literowe grupy razy dwa daje osiem możliwości.\n\nPo co to wiedzieć? Bo odporność atakuje obce antygeny. Jeśli ktoś z grupą A dostanie krwinki B, jego przeciwciała się na nie rzucą i krwinki zaczną się zlepiać. To groźne dla życia. Dlatego przed przetoczeniem krew zawsze się sprawdza, a najlepiej podać dokładnie taką samą grupę.",
+    "questions": [
+     {
+      "question": "Które grupy krwi należą do układu AB0?",
+      "right_answer": "A, B, AB i 0",
+      "wrong_answers": [
+       "A, B, C i D",
+       "A, E, I i O",
+       "X, Y, XY i 0"
+      ]
+     },
+     {
+      "question": "Co oznacza plus w zapisie B Rh+?",
+      "right_answer": "Krwinki mają czynnik Rh",
+      "wrong_answers": [
+       "Ktoś ma więcej krwi niż inni",
+       "Krew jest lepszej jakości",
+       "Ta osoba jest pełnoletnia"
+      ]
+     },
+     {
+      "question": "Jakie antygeny mają krwinki grupy 0?",
+      "right_answer": "Ani A, ani B",
+      "wrong_answers": [
+       "Tylko A",
+       "Tylko B",
+       "Oba: A i B"
+      ]
+     },
+     {
+      "question": "Ktoś ma na krwinkach antygeny A i B. Jaka to grupa?",
+      "right_answer": "AB",
+      "wrong_answers": [
+       "A",
+       "B",
+       "0"
+      ]
+     },
+     {
+      "question": "Dlaczego nie wolno podać krwinek B osobie z grupą A?",
+      "right_answer": "Przeciwciała zaatakują te krwinki",
+      "wrong_answers": [
+       "Krwinki B nie potrafią przenosić tlenu",
+       "Krew zmieni kolor na niebieski",
+       "Grupa A nie ma osocza"
+      ]
+     },
+     {
+      "question": "Co robi się przed każdym przetoczeniem krwi?",
+      "right_answer": "Sprawdza się zgodność krwi",
+      "wrong_answers": [
+       "Miesza się krew kilku dawców",
+       "Usuwa się z krwi cały tlen",
+       "Zmienia się grupę krwi chorego"
+      ]
+     },
+     {
+      "question": "Krwinki której grupy AB0 można podać osobom z każdą inną grupą AB0?",
+      "right_answer": "0",
+      "wrong_answers": [
+       "AB",
+       "A",
+       "B"
+      ]
+     },
+     {
+      "question": "Dlaczego osoba z grupą AB może przyjąć krwinki A, B i 0?",
+      "right_answer": "Nie ma przeciwciał anty-A ani anty-B",
+      "wrong_answers": [
+       "Jej krew w ogóle nie zawiera osocza",
+       "Ma dwa razy więcej krwi niż inni",
+       "Jej odporność wcale nie działa"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Krwiodawstwo: supermoc od osiemnastki",
+    "content": "Krwi nie da się zrobić w fabryce. Jedyne źródło to drugi człowiek. Potrzebują jej ofiary wypadków, osoby po operacjach, chorzy na nowotwory i wiele innych osób. Dlatego krwiodawstwo to pomoc, której nie zastąpi żadna maszyna.\n\nW Polsce krew oddaje się honorowo, czyli bez zapłaty. Dawcą może zostać zdrowa osoba w wieku od 18 do 65 lat, która waży co najmniej 50 kilogramów. Najpierw są ankieta, badanie i rozmowa z lekarzem.\n\nJednorazowo pobiera się około 450 mililitrów, mniej niż mała butelka wody. Trwa to około 10 minut, a sprzęt jest jednorazowy, więc oddając krew, nie można się niczym zakazić. Organizm potem uzupełnia braki.\n\nNie masz jeszcze osiemnastki? I tak możesz działać: opowiedz o krwiodawstwie w domu, pomóż przy szkolnej akcji, namów dorosłych. Czasem jedno zdanie przy obiedzie daje komuś pół litra szansy.",
+    "questions": [
+     {
+      "question": "Od jakiego wieku można w Polsce oddać krew?",
+      "right_answer": "Od 18 lat",
+      "wrong_answers": [
+       "Od 13 lat",
+       "Od 15 lat",
+       "Od 30 lat"
+      ]
+     },
+     {
+      "question": "Co znaczy, że krew oddaje się honorowo?",
+      "right_answer": "Bez zapłaty",
+      "wrong_answers": [
+       "Tylko w mundurze",
+       "Raz w całym życiu",
+       "Wyłącznie w święta"
+      ]
+     },
+     {
+      "question": "Ile krwi pobiera się zwykle od dawcy?",
+      "right_answer": "Około 450 ml",
+      "wrong_answers": [
+       "Około 5 litrów",
+       "Około 5 ml",
+       "Około 2 litrów"
+      ]
+     },
+     {
+      "question": "Dlaczego krwiodawcy są niezastąpieni?",
+      "right_answer": "Krwi nie da się zrobić w fabryce",
+      "wrong_answers": [
+       "Szpitale nie mają lodówek na leki",
+       "Krew psuje się po pięciu minutach",
+       "Lekarze nie mogą badać krwi"
+      ]
+     },
+     {
+      "question": "Dlaczego dawca nie zakazi się podczas oddawania krwi?",
+      "right_answer": "Sprzęt jest jednorazowy",
+      "wrong_answers": [
+       "Igła jest bardzo krótka",
+       "Krew płynie zbyt szybko",
+       "Dawca dostaje antybiotyk"
+      ]
+     },
+     {
+      "question": "Co dzieje się przed oddaniem krwi?",
+      "right_answer": "Badanie i rozmowa z lekarzem",
+      "wrong_answers": [
+       "Bieg na 5 kilometrów",
+       "Zmiana grupy krwi",
+       "Test z biologii"
+      ]
+     },
+     {
+      "question": "Jak osoba w wieku 13 lat może wesprzeć krwiodawstwo?",
+      "right_answer": "Zachęcić dorosłych i pomóc przy akcji",
+      "wrong_answers": [
+       "Oddać krew, jeśli ma grupę 0",
+       "Oddać krew za zgodą kolegi",
+       "Nie może zrobić zupełnie nic"
+      ]
+     },
+     {
+      "question": "Które zdanie najlepiej opisuje społeczne znaczenie krwiodawstwa?",
+      "right_answer": "Obcy ludzie ratują sobie życie",
+      "wrong_answers": [
+       "Dawcy dostają za krew wysoką pensję",
+       "Każdy dawca zmienia swoją grupę krwi",
+       "Szpitale mogą zrezygnować z operacji"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biologia.sp.uklad-krazenia.krew",
+  "schema": 1,
+  "title": "Co płynie w twoich żyłach",
+  "subject": "biology",
+  "stage": "primary",
+  "grades": [
+   7
+  ],
+  "language": "pl",
+  "advancement_level": "normal",
+  "sub_topics": [
+   {
+    "title": "Osocze i krwinki czerwone: rzeka i ciężarówki",
+    "content": "Człowiek ma w sobie około 5 do 6 litrów krwi. Gdyby ją zostawić w probówce i rozdzielić, zobaczysz dwie główne części: żółtawy płyn i krwinki razem z płytkami.\n\nTen płyn to osocze, trochę ponad połowa krwi. W większości to woda, a w niej płyną składniki odżywcze, hormony, przeciwciała i zbędne produkty do wywiezienia. Osocze to rzeka, która niesie całą resztę.\n\nPo rzece suną ciężarówki, czyli krwinki czerwone, inaczej erytrocyty. Wożą tlen dzięki hemoglobinie. To czerwony barwnik z żelazem, który łapie tlen w płucach i puszcza go przy komórkach. To dzięki niej krew jest czerwona. Gdy hemoglobiny jest za mało, komórki dostają mniej tlenu i człowiek szybko się męczy. Taki stan to anemia.",
+    "questions": [
+     {
+      "question": "Czym jest osocze?",
+      "right_answer": "Płynną częścią krwi",
+      "wrong_answers": [
+       "Rodzajem krwinki białej",
+       "Największą żyłą w ciele",
+       "Zastawką w sercu"
+      ]
+     },
+     {
+      "question": "Co przenoszą krwinki czerwone?",
+      "right_answer": "Tlen",
+      "wrong_answers": [
+       "Jedzenie w kawałkach",
+       "Impulsy nerwowe",
+       "Zarazki do żołądka"
+      ]
+     },
+     {
+      "question": "Dzięki czemu krew jest czerwona?",
+      "right_answer": "Dzięki hemoglobinie",
+      "wrong_answers": [
+       "Dzięki płytkom krwi",
+       "Dzięki osoczu",
+       "Dzięki krwinkom białym"
+      ]
+     },
+     {
+      "question": "Jaki pierwiastek jest potrzebny do budowy hemoglobiny?",
+      "right_answer": "Żelazo",
+      "wrong_answers": [
+       "Złoto",
+       "Hel",
+       "Fluor"
+      ]
+     },
+     {
+      "question": "Co płynie w osoczu oprócz wody?",
+      "right_answer": "Składniki odżywcze i hormony",
+      "wrong_answers": [
+       "Pęcherzyki powietrza z płuc",
+       "Kawałki niestrawionego jedzenia",
+       "Sok żołądkowy"
+      ]
+     },
+     {
+      "question": "Gdzie hemoglobina łapie tlen?",
+      "right_answer": "W płucach",
+      "wrong_answers": [
+       "W żołądku",
+       "W nerkach",
+       "W mięśniach nóg"
+      ]
+     },
+     {
+      "question": "Dlaczego przy anemii człowiek szybko się męczy?",
+      "right_answer": "Komórki dostają za mało tlenu",
+      "wrong_answers": [
+       "Krew płynie w złą stronę",
+       "Mięśnie zamieniają się w tłuszcz",
+       "Płuca przestają się poruszać"
+      ]
+     },
+     {
+      "question": "Co najlepiej opisuje rolę osocza?",
+      "right_answer": "Rzeka, która niesie całą resztę",
+      "wrong_answers": [
+       "Ciężarówka, która wozi tylko tlen",
+       "Strażnik, który łapie zarazki",
+       "Plaster, który zakleja ranę"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Krwinki białe i płytki: ochrona i ekipa remontowa",
+    "content": "Krwinki białe, czyli leukocyty, to ochrona. Jest ich dużo mniej niż czerwonych, ale mają mocne wejście. Jedne pożerają zarazki, inne wytwarzają przeciwciała. Podczas infekcji ich liczba często rośnie, dlatego lekarz patrzy na nią w wynikach.\n\nPłytki krwi to ekipa remontowa. Skaleczysz się? Płytki zlatują się do dziury w naczyniu, przyklejają się i uruchamiają krzepnięcie. Powstaje skrzep, czyli naturalny plaster. Strup na kolanie to ich dzieło, więc go nie zdrapuj.\n\nKrwinki i płytki powstają głównie w szpiku kostnym, czyli w środku niektórych kości. Fabryka działa non stop, bo zużyte trzeba ciągle wymieniać.\n\nMały krwotok z nosa czy skaleczenie zwykle ustaje po uciśnięciu. Gdy krew leci mocno i nie przestaje, uciskaj ranę przez czysty materiał, najlepiej w rękawiczkach, zawołaj dorosłego i dzwoń pod 112.",
+    "questions": [
+     {
+      "question": "Za co odpowiadają krwinki białe?",
+      "right_answer": "Za obronę przed zarazkami",
+      "wrong_answers": [
+       "Za przenoszenie tlenu",
+       "Za kolor krwi",
+       "Za bicie serca"
+      ]
+     },
+     {
+      "question": "Co robią płytki krwi?",
+      "right_answer": "Pomagają zatrzymać krwawienie",
+      "wrong_answers": [
+       "Wytwarzają hemoglobinę",
+       "Pompują krew do nóg",
+       "Trawią białka"
+      ]
+     },
+     {
+      "question": "Gdzie głównie powstają krwinki?",
+      "right_answer": "W szpiku kostnym",
+      "wrong_answers": [
+       "W sercu",
+       "W żołądku",
+       "W płucach"
+      ]
+     },
+     {
+      "question": "Strup na kolanie to dzieło kogo?",
+      "right_answer": "Płytek krwi",
+      "wrong_answers": [
+       "Krwinek czerwonych",
+       "Hemoglobiny",
+       "Zastawek"
+      ]
+     },
+     {
+      "question": "W wynikach badania krwi jest za dużo krwinek białych. Co to może oznaczać?",
+      "right_answer": "Organizm walczy z infekcją",
+      "wrong_answers": [
+       "Serce ma za dużo jam",
+       "Krew nie zawiera tlenu",
+       "Kości przestały rosnąć"
+      ]
+     },
+     {
+      "question": "Ktoś mocno krwawi z nogi. Co zrobić najpierw?",
+      "right_answer": "Ucisnąć ranę i wezwać pomoc",
+      "wrong_answers": [
+       "Polać ranę sokiem z cytryny",
+       "Kazać tej osobie pobiegać",
+       "Poczekać do jutra"
+      ]
+     },
+     {
+      "question": "Ktoś ma bardzo mało płytek krwi. Jaki problem jest najbardziej prawdopodobny?",
+      "right_answer": "Długie krwawienie po skaleczeniu",
+      "wrong_answers": [
+       "Brak czerwonego koloru krwi",
+       "Zbyt szybkie zrastanie się kości",
+       "Brak osocza w naczyniach"
+      ]
+     },
+     {
+      "question": "Dopasuj zespół do zadań: tlen, obrona, krzepnięcie.",
+      "right_answer": "Czerwone, białe, płytki",
+      "wrong_answers": [
+       "Białe, płytki, czerwone",
+       "Płytki, czerwone, białe",
+       "Czerwone, płytki, białe"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biologia.sp.uklad-krazenia.serce-i-naczynia",
+  "schema": 1,
+  "title": "Serce i naczynia krwionośne",
+  "subject": "biology",
+  "stage": "primary",
+  "grades": [
+   7
+  ],
+  "language": "pl",
+  "advancement_level": "normal",
+  "sub_topics": [
+   {
+    "title": "Serce, czyli dom z czterema pokojami",
+    "content": "Zaciśnij pięść. Mniej więcej tak duże jest twoje serce. To mięsień, który kurczy się i rozkurcza całą dobę, także wtedy, gdy ty śpisz do południa.\n\nW środku są cztery jamy. Na górze dwa przedsionki, które przyjmują krew. Na dole dwie komory, które ją wypychają. Prawą i lewą stronę oddziela przegroda, więc krew z jednej nie miesza się z krwią z drugiej. Po prawej płynie krew odtlenowana, czyli uboga w tlen. Po lewej utlenowana, czyli bogata w tlen.\n\nMiędzy przedsionkami a komorami są zastawki. Działają jak bramka w metrze: przepuszczają w jedną stronę i ani kroku z powrotem. Uwaga na rysunki: patrzysz na kogoś, kto stoi przodem do ciebie, więc prawa strona serca jest po lewej stronie kartki. Na tym wpada pół klasy.",
+    "questions": [
+     {
+      "question": "Ile jam ma serce człowieka?",
+      "right_answer": "Cztery",
+      "wrong_answers": [
+       "Dwie",
+       "Trzy",
+       "Sześć"
+      ]
+     },
+     {
+      "question": "Z czego przede wszystkim zbudowane jest serce?",
+      "right_answer": "Z mięśnia",
+      "wrong_answers": [
+       "Z kości",
+       "Z chrząstki",
+       "Z tkanki tłuszczowej"
+      ]
+     },
+     {
+      "question": "Które części serca przyjmują krew z żył?",
+      "right_answer": "Przedsionki",
+      "wrong_answers": [
+       "Komory",
+       "Zastawki",
+       "Przegroda"
+      ]
+     },
+     {
+      "question": "Zastawki działają jak bramka w metrze. Co to znaczy?",
+      "right_answer": "Krew płynie w jedną stronę",
+      "wrong_answers": [
+       "Krew płynie raz w przód, a raz w tył",
+       "Krew zatrzymuje się na noc",
+       "Krew zamienia się w limfę"
+      ]
+     },
+     {
+      "question": "Jaka krew płynie przez prawą stronę serca?",
+      "right_answer": "Uboga w tlen",
+      "wrong_answers": [
+       "Bogata w tlen",
+       "Pozbawiona krwinek",
+       "Zmieszana z powietrzem"
+      ]
+     },
+     {
+      "question": "Po co w sercu jest przegroda?",
+      "right_answer": "Rozdziela prawą i lewą stronę",
+      "wrong_answers": [
+       "Wytwarza nowe krwinki czerwone",
+       "Łączy serce bezpośrednio z żołądkiem",
+       "Podgrzewa krew przed wysiłkiem"
+      ]
+     },
+     {
+      "question": "Dlaczego lewa komora ma grubszą ścianę niż prawa?",
+      "right_answer": "Tłoczy krew do całego ciała",
+      "wrong_answers": [
+       "Przechowuje zapas krwi na noc",
+       "Leży bliżej kości klatki piersiowej",
+       "Tłoczy krew tylko do płuc"
+      ]
+     },
+     {
+      "question": "Zastawka między przedsionkiem a komorą się nie domyka. Co się stanie?",
+      "right_answer": "Część krwi będzie się cofać",
+      "wrong_answers": [
+       "Krew przestanie zawierać osocze",
+       "Serce zamieni się miejscem z płucem",
+       "Tętnice zaczną wytwarzać krew"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tętnice, żyły i włoski: trzy rodzaje dróg",
+    "content": "Krew nie chlupie po ciele luzem. Płynie rurkami, czyli naczyniami krwionośnymi. Są trzy rodzaje i każdy ma inną robotę.\n\nKto jest kim\n• Tętnice: Autostrady od serca. Mają grube, sprężyste ściany, bo krew pędzi w nich pod dużym ciśnieniem. Największa to aorta.\n• Żyły: Drogi powrotne do serca. Ściany mają cieńsze, a w wielu z nich są zastawki, żeby krew nie spływała z powrotem w dół.\n• Naczynia włosowate: Osiedlowe uliczki, cieńsze od włosa. Przez ich cieniutkie ściany tlen i składniki odżywcze przechodzą do komórek.\n\nNajważniejsza zasada: o nazwie decyduje kierunek, a nie kolor. Tętnica zawsze prowadzi krew od serca, żyła zawsze do serca. Zapamiętaj to teraz, bo w obiegu płucnym czeka na ciebie pułapka.",
+    "questions": [
+     {
+      "question": "Dokąd płynie krew w żyłach?",
+      "right_answer": "Do serca",
+      "wrong_answers": [
+       "Od serca do narządów",
+       "Zawsze do żołądka",
+       "Tylko do mózgu"
+      ]
+     },
+     {
+      "question": "Jak nazywa się największa tętnica?",
+      "right_answer": "Aorta",
+      "wrong_answers": [
+       "Żyła główna",
+       "Przegroda",
+       "Osocze"
+      ]
+     },
+     {
+      "question": "Które naczynia są najcieńsze?",
+      "right_answer": "Włosowate",
+      "wrong_answers": [
+       "Tętnice",
+       "Żyły",
+       "Aorta"
+      ]
+     },
+     {
+      "question": "Dlaczego tętnice mają grube, sprężyste ściany?",
+      "right_answer": "Płynie w nich krew pod dużym ciśnieniem",
+      "wrong_answers": [
+       "Muszą utrzymać ciężar całego kręgosłupa",
+       "Przechowują tłuszcz na zimę",
+       "Wytwarzają przeciwciała"
+      ]
+     },
+     {
+      "question": "Co robią zastawki w żyłach?",
+      "right_answer": "Nie pozwalają krwi się cofać",
+      "wrong_answers": [
+       "Zamieniają krew w limfę",
+       "Produkują krwinki czerwone",
+       "Przyspieszają bicie serca"
+      ]
+     },
+     {
+      "question": "Gdzie tlen przechodzi z krwi do komórek?",
+      "right_answer": "W naczyniach włosowatych",
+      "wrong_answers": [
+       "W aorcie, zaraz za sercem",
+       "W prawym przedsionku serca",
+       "W zastawkach żył"
+      ]
+     },
+     {
+      "question": "Po czym najpewniej poznasz, że naczynie to tętnica?",
+      "right_answer": "Prowadzi krew od serca",
+      "wrong_answers": [
+       "Zawsze zawiera krew utlenowaną",
+       "Leży zawsze po lewej stronie ciała",
+       "Ma na schemacie czerwony kolor"
+      ]
+     },
+     {
+      "question": "Co byłoby problemem, gdyby naczynia włosowate miały ściany grube jak aorta?",
+      "right_answer": "Tlen nie dotarłby do komórek",
+      "wrong_answers": [
+       "Krew płynęłaby tylko w nocy",
+       "Serce miałoby pięć jam zamiast czterech",
+       "Żyły zmieniłyby się w tętnice"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Bum, bum: jak pracuje serce",
+    "content": "Serce ma prosty rytm. Najpierw kurczą się przedsionki i przepychają krew do komór. Potem kurczą się komory i wyrzucają ją do tętnic. Na koniec chwila luzu, czyli rozkurcz, i od nowa.\n\nKażde uderzenie wysyła falę, która rozciąga ściany tętnic. To właśnie tętno, czyli puls. Wyczujesz je na nadgarstku od strony kciuka albo z boku szyi. Połóż dwa palce, policz uderzenia przez 30 sekund i pomnóż przez dwa.\n\nW spoczynku tętno dorosłej osoby to zwykle od 60 do 100 uderzeń na minutę. Gdy biegniesz na autobus, serce przyspiesza, bo mięśnie wołają o tlen. Gdy usiądziesz, powinno się uspokoić.\n\nSamo serce też musi coś jeść. Krew dostarczają mu osobne naczynia, które je oplatają. To naczynia wieńcowe. Zapamiętaj je, bo wrócą przy zawale.",
+    "questions": [
+     {
+      "question": "Czym jest tętno?",
+      "right_answer": "Falą w tętnicach po uderzeniu serca",
+      "wrong_answers": [
+       "Liczbą oddechów w ciągu jednej minuty",
+       "Ilością krwi w całym organizmie",
+       "Szumem powietrza w płucach"
+      ]
+     },
+     {
+      "question": "Gdzie łatwo wyczuć puls?",
+      "right_answer": "Na nadgarstku i na szyi",
+      "wrong_answers": [
+       "Na łokciu i na czubku nosa",
+       "Tylko na dużym palcu stopy",
+       "Na płatku ucha"
+      ]
+     },
+     {
+      "question": "Co dzieje się z tętnem, gdy biegniesz na autobus?",
+      "right_answer": "Przyspiesza",
+      "wrong_answers": [
+       "Zwalnia",
+       "Zanika",
+       "Nie zmienia się"
+      ]
+     },
+     {
+      "question": "Przez 30 sekund pod palcami czujesz 40 uderzeń. Ile wynosi tętno na minutę?",
+      "right_answer": "80",
+      "wrong_answers": [
+       "40",
+       "70",
+       "120"
+      ]
+     },
+     {
+      "question": "Co kurczy się najpierw w jednym cyklu pracy serca?",
+      "right_answer": "Przedsionki",
+      "wrong_answers": [
+       "Komory",
+       "Tętnice",
+       "Płuca"
+      ]
+     },
+     {
+      "question": "Do czego służą naczynia wieńcowe?",
+      "right_answer": "Dostarczają krew do mięśnia serca",
+      "wrong_answers": [
+       "Odprowadzają mocz z nerek do pęcherza",
+       "Łączą prawą komorę z lewą",
+       "Doprowadzają powietrze do płuc"
+      ]
+     },
+     {
+      "question": "Dlaczego podczas wysiłku serce bije szybciej?",
+      "right_answer": "Mięśnie zużywają więcej tlenu",
+      "wrong_answers": [
+       "Krew staje się wtedy lżejsza",
+       "Zastawki przestają działać",
+       "Płuca przestają pobierać tlen"
+      ]
+     },
+     {
+      "question": "Co działoby się, gdyby przedsionki i komory kurczyły się dokładnie jednocześnie?",
+      "right_answer": "Komory słabiej napełniałyby się krwią",
+      "wrong_answers": [
+       "Krew płynęłaby dwa razy szybciej",
+       "Serce nie potrzebowałoby tlenu",
+       "Zniknęłaby przegroda serca"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biologia.sp.uklad-krazenia.zdrowe-serce",
+  "schema": 1,
+  "title": "Jak dbać o serce",
+  "subject": "biology",
+  "stage": "primary",
+  "grades": [
+   7
+  ],
+  "language": "pl",
+  "advancement_level": "normal",
+  "sub_topics": [
+   {
+    "title": "Jak zmierzyć ciśnienie i nie oszukać aparatu",
+    "content": "Krew naciska na ściany tętnic. Siła tego nacisku to ciśnienie tętnicze. Wynik to zawsze dwie liczby, na przykład 120/80. Pierwsza, wyższa, to ciśnienie skurczowe, gdy serce wypycha krew. Druga, niższa, to rozkurczowe, gdy serce odpoczywa.\n\nAparat łatwo oszukać. Wbiegniesz po schodach, zaczniesz gadać i już wynik szaleje. Dlatego są zasady: przez 30 minut przed pomiarem bez kawy, energetyka i wysiłku. Potem 5 minut spokojnego siedzenia.\n\nUsiądź z podpartymi plecami, stopy płasko na podłodze. Rękę połóż na stole, żeby mankiet na ramieniu był na wysokości serca. Nie mów i się nie wierć. Zmierz dwa razy z przerwą 1 do 2 minut i zapisz oba wyniki. U dorosłych wynik od 140/90 w górę, jeśli się powtarza, to sygnał nadciśnienia. U dzieci i nastolatków normy zależą od wieku, wzrostu i płci, więc wynik ocenia lekarz.",
+    "questions": [
+     {
+      "question": "Ile liczb ma wynik pomiaru ciśnienia?",
+      "right_answer": "Dwie",
+      "wrong_answers": [
+       "Jedną",
+       "Trzy",
+       "Pięć"
+      ]
+     },
+     {
+      "question": "Co zrobić tuż przed pomiarem ciśnienia?",
+      "right_answer": "Posiedzieć spokojnie 5 minut",
+      "wrong_answers": [
+       "Zrobić 20 przysiadów",
+       "Wypić energetyk",
+       "Wbiec po schodach"
+      ]
+     },
+     {
+      "question": "Na jakiej wysokości powinien być mankiet na ramieniu?",
+      "right_answer": "Na wysokości serca",
+      "wrong_answers": [
+       "Nad głową",
+       "Przy kolanie",
+       "Na wysokości uszu"
+      ]
+     },
+     {
+      "question": "Wynik to 118/76. Co oznacza liczba 118?",
+      "right_answer": "Ciśnienie skurczowe",
+      "wrong_answers": [
+       "Ciśnienie rozkurczowe",
+       "Liczbę uderzeń na godzinę",
+       "Ilość krwi w mililitrach"
+      ]
+     },
+     {
+      "question": "Dlaczego podczas pomiaru nie wolno rozmawiać?",
+      "right_answer": "Rozmowa zmienia wynik",
+      "wrong_answers": [
+       "Aparat nagrywa głos",
+       "Mankiet może spaść z nogi",
+       "Krew przestaje wtedy płynąć"
+      ]
+     },
+     {
+      "question": "Po co mierzyć ciśnienie dwa razy z krótką przerwą?",
+      "right_answer": "Wynik jest bardziej wiarygodny",
+      "wrong_answers": [
+       "Drugi pomiar leczy nadciśnienie",
+       "Aparat musi się najpierw rozgrzać",
+       "Pierwszy pomiar mierzy tylko tętno"
+      ]
+     },
+     {
+      "question": "Bartek zmierzył ciśnienie zaraz po meczu i wyszło wysokie. Co powinien zrobić?",
+      "right_answer": "Odpocząć i zmierzyć jeszcze raz",
+      "wrong_answers": [
+       "Od razu wziąć tabletki dziadka",
+       "Uznać, że ma chore serce",
+       "Przestać uprawiać sport na zawsze"
+      ]
+     },
+     {
+      "question": "Kto prawidłowo mierzy ciśnienie?",
+      "right_answer": "Ola: siedzi, plecy oparte, milczy",
+      "wrong_answers": [
+       "Jan: stoi i rozmawia przez telefon",
+       "Ewa: siedzi z nogą na nogę po kawie",
+       "Leon: leży z ręką zwisającą z łóżka"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Co lubi twoje serce",
+    "content": "Serce to mięsień, a mięsień lubi trening. Gdy regularnie się ruszasz, robi się silniejsze i jednym uderzeniem przepycha więcej krwi. W spoczynku może wtedy bić wolniej, czyli mniej się męczy. Zalecenie dla osób w twoim wieku: co najmniej 60 minut ruchu dziennie. Liczy się rower, taniec, boisko i szybki marsz do szkoły.\n\nDruga sprawa to talerz. Serce lubi warzywa, owoce, pełne ziarna, ryby, orzechy i strączki. Nie lubi nadmiaru soli, bo sól podnosi ciśnienie. Dorosłym zaleca się mniej niż 5 gramów dziennie, czyli mniej niż płaską łyżeczkę. Dzieciom jeszcze mniej. Najwięcej soli chowa się w chipsach, zupkach instant i fast foodach.\n\nTłuszcze też mają znaczenie. Te z ryb, orzechów i oliwy służą naczyniom. Nadmiar tłustych, smażonych i słodkich rzeczy im szkodzi. Nie chodzi o to, że pizza jest zakazana. Chodzi o to, żeby nie była warzywem dnia.\n\nDo kompletu: sen, mniej stresu i zero papierosów oraz e-papierosów. Nikotyna przyspiesza serce i podnosi ciśnienie, a dym tytoniowy niszczy ściany naczyń.",
+    "questions": [
+     {
+      "question": "Ile ruchu dziennie zaleca się osobom w wieku od 5 do 17 lat?",
+      "right_answer": "Co najmniej 60 minut",
+      "wrong_answers": [
+       "Najwyżej 5 minut",
+       "Dokładnie 6 godzin",
+       "Tylko w weekendy"
+      ]
+     },
+     {
+      "question": "Nadmiar czego podnosi ciśnienie krwi?",
+      "right_answer": "Soli",
+      "wrong_answers": [
+       "Wody",
+       "Warzyw",
+       "Snu"
+      ]
+     },
+     {
+      "question": "Który posiłek najbardziej ucieszy twoje serce?",
+      "right_answer": "Ryba z warzywami i kaszą",
+      "wrong_answers": [
+       "Zupka instant z chipsami",
+       "Podwójne frytki z majonezem",
+       "Paczka słonych paluszków"
+      ]
+     },
+     {
+      "question": "Jak regularny ruch zmienia serce?",
+      "right_answer": "Staje się silniejsze",
+      "wrong_answers": [
+       "Kurczy się i słabnie",
+       "Traci zastawki",
+       "Przestaje potrzebować tlenu"
+      ]
+     },
+     {
+      "question": "Dlaczego osoba wytrenowana może mieć w spoczynku niższe tętno?",
+      "right_answer": "Serce pompuje więcej krwi na raz",
+      "wrong_answers": [
+       "Serce ma mniej jam niż u innych",
+       "Jej krew nie zawiera krwinek",
+       "Jej mięśnie nie zużywają tlenu"
+      ]
+     },
+     {
+      "question": "Co nikotyna robi z układem krążenia?",
+      "right_answer": "Przyspiesza serce i podnosi ciśnienie",
+      "wrong_answers": [
+       "Uspokaja serce i oczyszcza naczynia",
+       "Dostarcza krwi dodatkowego tlenu",
+       "Wzmacnia ściany naczyń włosowatych"
+      ]
+     },
+     {
+      "question": "Kuba je dużo chipsów i zupek instant. Czym najbardziej ryzykuje?",
+      "right_answer": "Nadciśnieniem w przyszłości",
+      "wrong_answers": [
+       "Zmianą grupy krwi",
+       "Utratą zastawek w sercu",
+       "Zanikiem naczyń wieńcowych"
+      ]
+     },
+     {
+      "question": "Która zmiana najlepiej pomoże sercu osoby, która cały dzień siedzi?",
+      "right_answer": "Codzienny szybki marsz",
+      "wrong_answers": [
+       "Dłuższe siedzenie w wygodniejszym fotelu",
+       "Jeden maraton raz na pięć lat",
+       "Dosypywanie soli do obiadu"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Miażdżyca, nadciśnienie i zawał",
+    "content": "Miażdżyca to jak kamień w rurach. W ścianach tętnic latami odkładają się między innymi złogi cholesterolu. Tworzą się blaszki miażdżycowe, a światło naczynia robi się coraz węższe. Krew płynie przez nie coraz gorzej.\n\nNadciśnienie tętnicze to stan, w którym ciśnienie jest stale za wysokie. Zwykle nic nie boli, dlatego nazywa się je cichym zabójcą. Przez lata przeciąża serce i niszczy naczynia.\n\nZawał serca zdarza się, gdy tętnica wieńcowa nagle się zatka i część mięśnia serca nie dostaje tlenu. Główny objaw to silny, gniotący ból w klatce piersiowej, czasem też w ramieniu, szyi lub żuchwie. Mogą dojść duszność, zimny pot i lęk. Liczy się każda minuta: dzwoń pod 112 i zostań z tą osobą.\n\nProfilaktyka, czyli jak nie dać się zaskoczyć\nRuszaj się, jedz mniej soli i tłustych smażonych rzeczy, dbaj o sen i prawidłową masę ciała, nie pal.\nDorosłym przypominaj o mierzeniu ciśnienia i badaniu krwi. Dobre nawyki zaczęte teraz działają przez całe życie.",
+    "questions": [
+     {
+      "question": "Co dzieje się z tętnicami przy miażdżycy?",
+      "right_answer": "Zwężają się",
+      "wrong_answers": [
+       "Znikają",
+       "Zamieniają się w żyły",
+       "Rosną bez końca"
+      ]
+     },
+     {
+      "question": "Ktoś ma nagły, silny ból w klatce piersiowej. Pod jaki numer dzwonisz?",
+      "right_answer": "112",
+      "wrong_answers": [
+       "981",
+       "801",
+       "123"
+      ]
+     },
+     {
+      "question": "Czym jest nadciśnienie tętnicze?",
+      "right_answer": "Stale za wysokim ciśnieniem krwi",
+      "wrong_answers": [
+       "Zbyt dużą liczbą płytek krwi",
+       "Zbyt wolnym oddychaniem w nocy",
+       "Krótkim wzrostem tętna po biegu"
+      ]
+     },
+     {
+      "question": "Co bezpośrednio wywołuje zawał serca?",
+      "right_answer": "Zatkanie tętnicy wieńcowej",
+      "wrong_answers": [
+       "Skaleczenie żyły na ręce",
+       "Zbyt głośna muzyka",
+       "Zakażenie krwi wirusem grypy"
+      ]
+     },
+     {
+      "question": "Dlaczego nadciśnienie nazywa się cichym zabójcą?",
+      "right_answer": "Długo nie daje objawów",
+      "wrong_answers": [
+       "Występuje tylko w nocy",
+       "Przenosi się przez szept",
+       "Atakuje wyłącznie słuch"
+      ]
+     },
+     {
+      "question": "Które działanie to profilaktyka chorób serca?",
+      "right_answer": "Regularny ruch i niepalenie",
+      "wrong_answers": [
+       "Czekanie na pierwszy zawał",
+       "Dosalanie każdego posiłku",
+       "Unikanie wszystkich badań"
+      ]
+     },
+     {
+      "question": "Jak miażdżyca może doprowadzić do zawału?",
+      "right_answer": "Zwężona tętnica wieńcowa się zatyka",
+      "wrong_answers": [
+       "Krew zmienia kolor i przestaje krzepnąć",
+       "Zastawki żył zamieniają się w kości",
+       "Płuca przestają wymieniać gazy"
+      ]
+     },
+     {
+      "question": "Dziadek kolegi ma od 20 minut silny ból w klatce i zimny pot, ale mówi: „przejdzie”. Co robicie?",
+      "right_answer": "Dzwonimy pod 112 i zostajemy przy nim",
+      "wrong_answers": [
+       "Czekamy do rana, bo tak prosi",
+       "Idziemy z nim na szybki spacer",
+       "Dajemy mu dużą kawę"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Przegląd techniczny, czyli po co te badania",
+    "content": "Samochód jeździ na przegląd, zanim się rozkraczy na środku drogi. Z ciałem jest podobnie. Wiele chorób układu krążenia długo nie boli, więc bez badań możesz nic nie zauważyć.\n\nJakie badania? Morfologia krwi pokazuje między innymi liczbę krwinek i ilość hemoglobiny, więc pomaga wykryć anemię albo infekcję. Badanie cholesterolu i glukozy mówi, czy naczynia są zagrożone. Do tego pomiar ciśnienia i tętna. Szybko, tanio i prawie bezboleśnie. Ukłucie trwa krócej niż reklama na YouTubie.\n\nJak często? O tym decyduje lekarz, bo zależy to od wieku, zdrowia i chorób w rodzinie. Osobom w twoim wieku lekarz mierzy ciśnienie na przykład podczas bilansu zdrowia.\n\nWyników nie diagnozuj z internetem. Jedna liczba poza normą nie musi oznaczać choroby. Od czytania całości jest lekarz.",
+    "questions": [
+     {
+      "question": "Które badanie pokazuje liczbę krwinek?",
+      "right_answer": "Morfologia krwi",
+      "wrong_answers": [
+       "Pomiar wzrostu",
+       "Badanie wzroku",
+       "Prześwietlenie zęba"
+      ]
+     },
+     {
+      "question": "Kto powinien ocenić wyniki badań krwi?",
+      "right_answer": "Lekarz",
+      "wrong_answers": [
+       "Influencer",
+       "Kolega z ławki",
+       "Wyszukiwarka"
+      ]
+     },
+     {
+      "question": "Po co mierzy się ciśnienie, gdy nic nie boli?",
+      "right_answer": "Nadciśnienie może nie dawać objawów",
+      "wrong_answers": [
+       "Pomiar wzmacnia mięśnie ramion",
+       "Aparat musi być często używany",
+       "Pomiar obniża poziom cukru"
+      ]
+     },
+     {
+      "question": "Morfologia pokazała za mało hemoglobiny. Na co może to wskazywać?",
+      "right_answer": "Na anemię",
+      "wrong_answers": [
+       "Na złamanie",
+       "Na krótkowzroczność",
+       "Na próchnicę"
+      ]
+     },
+     {
+      "question": "Które badanie pomaga ocenić ryzyko miażdżycy?",
+      "right_answer": "Badanie cholesterolu",
+      "wrong_answers": [
+       "Badanie słuchu",
+       "Pomiar temperatury",
+       "Test alergiczny"
+      ]
+     },
+     {
+      "question": "Od czego zależy, jak często robić badania kontrolne?",
+      "right_answer": "Od wieku i stanu zdrowia",
+      "wrong_answers": [
+       "Od koloru oczu i włosów",
+       "Od pory roku i pogody",
+       "Od ulubionego sportu"
+      ]
+     },
+     {
+      "question": "Dlaczego wczesne wykrycie nadciśnienia jest tak ważne?",
+      "right_answer": "Leczenie może zapobiec zawałowi",
+      "wrong_answers": [
+       "Można wtedy od razu oddać nerkę",
+       "Choroba sama mija po pomiarze",
+       "Dzięki temu zmienia się grupa krwi"
+      ]
+     },
+     {
+      "question": "Jeden wynik jest minimalnie poza normą. Co jest rozsądne?",
+      "right_answer": "Pokazać wynik lekarzowi",
+      "wrong_answers": [
+       "Uznać, że to na pewno ciężka choroba",
+       "Wyrzucić wynik i o nim zapomnieć",
+       "Wziąć leki, które polecił sąsiad"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biologia.sp.uklad-oddechowy.budowa-ukladu-oddechowego",
+  "schema": 1,
+  "title": "Budowa układu oddechowego",
+  "subject": "biology",
+  "stage": "primary",
+  "grades": [
+   7
+  ],
+  "language": "pl",
+  "advancement_level": "normal",
+  "sub_topics": [
+   {
+    "title": "Nos, czyli najlepszy filtr świata",
+    "content": "Powietrze na zewnątrz bywa zimne, suche i brudne. Płuca tego nie lubią. Dlatego na wejściu stoi jama nosowa, czyli odprawa bagażowa dla powietrza.\n\nRobi trzy rzeczy. Ogrzewa powietrze, bo pod jej powierzchnią biegnie dużo naczyń krwionośnych. Nawilża je dzięki śluzowi. Oczyszcza, bo włoski i lepki śluz łapią kurz i zarazki. Dlatego lepiej oddychać nosem niż ustami. Usta nie mają takiego filtra.\n\nZ nosa powietrze wpada do gardła. To wspólny korytarz dla powietrza i jedzenia. Zaraz za nim drogi się rozchodzą: jedzenie skręca do przełyku, a powietrze do krtani.",
+    "questions": [
+     {
+      "question": "Gdzie zaczyna się układ oddechowy?",
+      "right_answer": "W jamie nosowej",
+      "wrong_answers": [
+       "W tchawicy",
+       "W przełyku",
+       "W przeponie"
+      ]
+     },
+     {
+      "question": "Który narząd jest wspólną drogą dla jedzenia i powietrza?",
+      "right_answer": "Gardło",
+      "wrong_answers": [
+       "Krtań",
+       "Tchawica",
+       "Oskrzele"
+      ]
+     },
+     {
+      "question": "Co robi śluz w nosie?",
+      "right_answer": "Łapie kurz i zarazki",
+      "wrong_answers": [
+       "Wytwarza tlen",
+       "Zatrzymuje cały tlen",
+       "Trawi pokarm"
+      ]
+     },
+     {
+      "question": "Dzięki czemu nos ogrzewa powietrze?",
+      "right_answer": "Dzięki licznym naczyniom krwionośnym",
+      "wrong_answers": [
+       "Dzięki chrząstkom w kształcie podkowy",
+       "Dzięki pęcherzykom płucnym",
+       "Dzięki pracy przepony"
+      ]
+     },
+     {
+      "question": "Dlaczego zimą lepiej oddychać nosem niż ustami?",
+      "right_answer": "Nos ogrzewa i oczyszcza powietrze",
+      "wrong_answers": [
+       "Przez usta nie dostaje się tlen",
+       "Nos prowadzi prosto do serca",
+       "Usta zatrzymują parę wodną z płuc"
+      ]
+     },
+     {
+      "question": "Dokąd trafia powietrze zaraz po przejściu przez gardło?",
+      "right_answer": "Do krtani",
+      "wrong_answers": [
+       "Do przełyku",
+       "Do żołądka",
+       "Do pęcherzyków"
+      ]
+     },
+     {
+      "question": "Masz mocny katar i oddychasz ustami. Co dostają wtedy twoje płuca?",
+      "right_answer": "Powietrze chłodniejsze i mniej czyste",
+      "wrong_answers": [
+       "Powietrze całkiem pozbawione tlenu",
+       "Powietrze zmieszane z pokarmem",
+       "Powietrze z większą ilością azotu"
+      ]
+     },
+     {
+      "question": "Która cecha jamy nosowej najbardziej pomaga jej oczyszczać powietrze?",
+      "right_answer": "Włoski i lepki śluz",
+      "wrong_answers": [
+       "Położenie nad ustami",
+       "Twarda ściana z kości",
+       "Połączenie z przełykiem"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Krtań, tchawica i oskrzela: rury z gadżetami",
+    "content": "Krtań ma dwie fuchy. Pierwsza to głos: są w niej fałdy głosowe, które drgają, gdy przechodzi powietrze. Druga to ochrona. Gdy przełykasz, nagłośnia zamyka wejście do krtani jak klapka. Jeśli gadasz z pełną buzią, klapka może nie zdążyć i zaczynasz się krztusić.\n\nDalej jest tchawica, czyli rura z chrząstkami w kształcie podkowy. Działają jak pierścienie w rurze od odkurzacza: dzięki nim tchawica się nie zapada. Na dole dzieli się na dwa oskrzela, a te na coraz mniejsze oskrzeliki. Wygląda to jak drzewo do góry nogami.\n\nOd środka tchawicę i oskrzela wyściełają komórki z rzęskami. To malutkie miotełki, które bez przerwy wymiatają śluz z brudem w górę, do gardła. Kaszel pomaga, gdy brudu jest za dużo.",
+    "questions": [
+     {
+      "question": "W którym narządzie powstaje głos?",
+      "right_answer": "W krtani",
+      "wrong_answers": [
+       "W tchawicy",
+       "W płucach",
+       "W nosie"
+      ]
+     },
+     {
+      "question": "Co zamyka wejście do krtani, gdy przełykasz?",
+      "right_answer": "Nagłośnia",
+      "wrong_answers": [
+       "Przepona",
+       "Oskrzele",
+       "Rzęska"
+      ]
+     },
+     {
+      "question": "Na co dzieli się tchawica?",
+      "right_answer": "Na dwa oskrzela",
+      "wrong_answers": [
+       "Na trzy płuca",
+       "Na dwie krtanie",
+       "Na cztery przełyki"
+      ]
+     },
+     {
+      "question": "Po co w tchawicy są chrząstki?",
+      "right_answer": "Żeby się nie zapadała",
+      "wrong_answers": [
+       "Żeby wytwarzała głos",
+       "Żeby trawiła śluz",
+       "Żeby pobierała tlen"
+      ]
+     },
+     {
+      "question": "W którą stronę rzęski przesuwają śluz z brudem?",
+      "right_answer": "W górę, do gardła",
+      "wrong_answers": [
+       "W dół, do pęcherzyków",
+       "Na boki, do żeber",
+       "W głąb, do serca"
+      ]
+     },
+     {
+      "question": "Dlaczego można się zakrztusić, mówiąc z pełną buzią?",
+      "right_answer": "Pokarm może wpaść do krtani",
+      "wrong_answers": [
+       "Śluz zamienia się w pokarm",
+       "Tchawica łączy się z żołądkiem",
+       "Oskrzela zaczynają trawić"
+      ]
+     },
+     {
+      "question": "Co by się stało, gdyby rzęski przestały działać?",
+      "right_answer": "Śluz z brudem zalegałby w drogach",
+      "wrong_answers": [
+       "Powietrze omijałoby gardło i krtań",
+       "Tchawica straciłaby swoje chrząstki",
+       "Głos powstawałby w płucach"
+      ]
+     },
+     {
+      "question": "Która kolejność jest prawidłowa dla wdychanego powietrza?",
+      "right_answer": "Krtań, tchawica, oskrzela",
+      "wrong_answers": [
+       "Tchawica, krtań, oskrzela",
+       "Oskrzela, tchawica, krtań",
+       "Krtań, oskrzela, tchawica"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Płuca, czyli miliony malutkich baloników",
+    "content": "Płuca są dwa i leżą w klatce piersiowej, chronione przez żebra. Lewe jest trochę mniejsze, bo robi miejsce dla serca. Miły gest.\n\nW środku nie ma pustej torby. Oskrzeliki kończą się kiściami pęcherzyków płucnych, trochę jak winogrona. To właśnie tu tlen przechodzi do krwi, a dwutlenek węgla z krwi do powietrza.\n\nDlaczego pęcherzyki są tak dobre w swojej robocie\n• Bardzo cienka ściana: Gazy mają do pokonania malutką odległość.\n• Ogromna powierzchnia: Pęcherzyków są setki milionów, więc dużo gazu przechodzi naraz.\n• Sieć naczyń włosowatych: Krew jest tuż obok i od razu odbiera tlen.\n\nTo świetny przykład na sprawdzian: budowa pasuje do funkcji. Gdyby płuco było jednym dużym balonem, powierzchnia byłaby o wiele za mała i tlenu brakowałoby już przy wejściu na schody.",
+    "questions": [
+     {
+      "question": "Gdzie w płucach tlen przechodzi do krwi?",
+      "right_answer": "W pęcherzykach płucnych",
+      "wrong_answers": [
+       "W oskrzelach głównych",
+       "W chrząstkach tchawicy",
+       "W żebrach"
+      ]
+     },
+     {
+      "question": "Co chroni płuca z zewnątrz?",
+      "right_answer": "Żebra",
+      "wrong_answers": [
+       "Rzęski",
+       "Nagłośnia",
+       "Śluz"
+      ]
+     },
+     {
+      "question": "Co oplata pęcherzyki płucne?",
+      "right_answer": "Naczynia włosowate",
+      "wrong_answers": [
+       "Mięśnie nóg",
+       "Włoski nosowe",
+       "Chrząstki krtani"
+      ]
+     },
+     {
+      "question": "Dlaczego lewe płuco jest trochę mniejsze?",
+      "right_answer": "Obok leży serce",
+      "wrong_answers": [
+       "Ma tylko jeden pęcherzyk",
+       "Pracuje tylko w nocy",
+       "Obok leży tchawica"
+      ]
+     },
+     {
+      "question": "Dlaczego ściany pęcherzyków są bardzo cienkie?",
+      "right_answer": "Gazy łatwiej przez nie przechodzą",
+      "wrong_answers": [
+       "Powietrze lepiej się nagrzewa",
+       "Śluz szybciej wysycha",
+       "Płuca mniej ważą podczas biegu"
+      ]
+     },
+     {
+      "question": "Co daje ogromna liczba małych pęcherzyków?",
+      "right_answer": "Dużą powierzchnię wymiany gazów",
+      "wrong_answers": [
+       "Mocniejszy i głośniejszy głos",
+       "Lepszą ochronę przed upadkiem",
+       "Wolniejsze krążenie krwi"
+      ]
+     },
+     {
+      "question": "W pewnej chorobie ściany między pęcherzykami zanikają. Dlaczego brakuje wtedy tchu?",
+      "right_answer": "Maleje powierzchnia wymiany gazów",
+      "wrong_answers": [
+       "Rośnie liczba naczyń włosowatych",
+       "Tchawica zmienia się w przełyk",
+       "Powietrze przestaje zawierać tlen"
+      ]
+     },
+     {
+      "question": "Które zdanie najlepiej łączy budowę pęcherzyka z jego funkcją?",
+      "right_answer": "Cienka ściana ułatwia przenikanie gazów",
+      "wrong_answers": [
+       "Gruba ściana magazynuje tlen na noc",
+       "Sztywna ściana wytwarza głos",
+       "Owłosiona ściana łapie kurz"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biologia.sp.uklad-oddechowy.choroby-ukladu-oddechowego",
+  "schema": 1,
+  "title": "Choroby układu oddechowego",
+  "subject": "biology",
+  "stage": "primary",
+  "grades": [
+   7
+  ],
+  "language": "pl",
+  "advancement_level": "normal",
+  "sub_topics": [
+   {
+    "title": "Angina: gdy gardło boli przy każdym łyku",
+    "content": "Angina to ostre zapalenie gardła i migdałków. Boli przy przełykaniu, często pojawia się gorączka, a węzły chłonne na szyi mogą być powiększone. Na migdałkach czasem widać biały nalot.\n\nWywołują ją wirusy albo bakterie, najczęściej paciorkowce. Katar i kaszel częściej wskazują na wirusy. Samodzielnie trudno to odróżnić, dlatego zostawiamy to lekarzowi, który może zrobić szybki test z wymazu.\n\nPo co to rozróżnienie? Antybiotyk działa na bakterie, a na wirusy nie. Jeśli lekarz go przepisze, bierze się go dokładnie tak długo, jak zalecił, nawet gdy gardło przestało boleć. Nieleczona angina bakteryjna może dać powikłania, na przykład uszkodzić serce.\n\nAngina przenosi się drogą kropelkową i przez wspólne przedmioty. Myj ręce, zasłaniaj usta przy kaszlu, nie pij z cudzej butelki, a podczas choroby zostań w domu. Koledzy docenią, serio.",
+    "questions": [
+     {
+      "question": "Czego zapaleniem jest angina?",
+      "right_answer": "Gardła i migdałków",
+      "wrong_answers": [
+       "Pęcherzyków płucnych",
+       "Przepony",
+       "Żołądka"
+      ]
+     },
+     {
+      "question": "Który objaw jest typowy dla anginy?",
+      "right_answer": "Ból przy przełykaniu",
+      "wrong_answers": [
+       "Ból kolana",
+       "Swędzenie stóp",
+       "Utrata włosów"
+      ]
+     },
+     {
+      "question": "Kto decyduje, czy przy anginie potrzebny jest antybiotyk?",
+      "right_answer": "Lekarz",
+      "wrong_answers": [
+       "Kolega z klasy",
+       "Sprzedawca w sklepie",
+       "Osoba chora"
+      ]
+     },
+     {
+      "question": "Na którą anginę działa antybiotyk?",
+      "right_answer": "Na bakteryjną",
+      "wrong_answers": [
+       "Na wirusową",
+       "Na każdą",
+       "Na żadną"
+      ]
+     },
+     {
+      "question": "Które zachowanie ułatwia zarażenie się anginą?",
+      "right_answer": "Picie z jednej butelki",
+      "wrong_answers": [
+       "Mycie rąk po powrocie",
+       "Zasłanianie ust przy kaszlu",
+       "Zostanie w domu podczas choroby"
+      ]
+     },
+     {
+      "question": "Po co robi się wymaz z gardła?",
+      "right_answer": "Żeby wykryć bakterie",
+      "wrong_answers": [
+       "Żeby zmierzyć gorączkę",
+       "Żeby usunąć migdałki",
+       "Żeby zbadać grupę krwi"
+      ]
+     },
+     {
+      "question": "Zosia ma anginę bakteryjną i po 3 dniach antybiotyku czuje się świetnie. Co powinna zrobić?",
+      "right_answer": "Brać lek tak długo, jak zalecił lekarz",
+      "wrong_answers": [
+       "Odstawić lek i schować resztę na zimę",
+       "Oddać resztę leku chorej koleżance",
+       "Wziąć resztę tabletek naraz"
+      ]
+     },
+     {
+      "question": "Ktoś ma ból gardła, katar i kaszel. Co jest bardziej prawdopodobne?",
+      "right_answer": "Zakażenie wirusowe",
+      "wrong_answers": [
+       "Rak płuca",
+       "Gruźlica kości",
+       "Zatrucie czadem"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Gruźlica: poważna, ale uleczalna",
+    "content": "Gruźlicę wywołują bakterie, które nazywamy prątkami gruźlicy. Najczęściej atakują płuca. Można się nimi zakazić, wdychając powietrze, w którym są prątki od chorej osoby. Zwykle potrzebny jest do tego dłuższy, bliski kontakt.\n\nNajważniejszy sygnał to kaszel, który trwa co najmniej 3 tygodnie. Mogą dojść gorączka, nocne poty, chudnięcie, zmęczenie i krew w odkrztuszanej wydzielinie. Z takimi objawami trzeba iść do lekarza.\n\nGruźlicę można wyleczyć. Leczenie antybiotykami trwa wiele miesięcy i nie wolno go przerywać. W Polsce leczenie gruźlicy jest bezpłatne.\n\nProfilaktyka to szczepienie BCG, które w Polsce dostają noworodki, szybkie wykrywanie chorych i wietrzenie pomieszczeń. Do wykrycia zmian w płucach służy między innymi zdjęcie rentgenowskie klatki piersiowej.",
+    "questions": [
+     {
+      "question": "Co wywołuje gruźlicę?",
+      "right_answer": "Bakterie",
+      "wrong_answers": [
+       "Wirusy",
+       "Pyłki roślin",
+       "Dym z ogniska"
+      ]
+     },
+     {
+      "question": "Który narząd gruźlica atakuje najczęściej?",
+      "right_answer": "Płuca",
+      "wrong_answers": [
+       "Nerki",
+       "Oczy",
+       "Skórę"
+      ]
+     },
+     {
+      "question": "Jak nazywa się szczepionka przeciw gruźlicy?",
+      "right_answer": "BCG",
+      "wrong_answers": [
+       "ABO",
+       "PM10",
+       "HIV"
+      ]
+     },
+     {
+      "question": "Jak długi kaszel powinien skłonić do wizyty u lekarza z myślą o gruźlicy?",
+      "right_answer": "Co najmniej 3 tygodnie",
+      "wrong_answers": [
+       "Dokładnie jeden dzień",
+       "Kilka minut po biegu",
+       "Co najmniej 10 lat"
+      ]
+     },
+     {
+      "question": "Jak najczęściej dochodzi do zakażenia gruźlicą?",
+      "right_answer": "Przez wdychanie prątków",
+      "wrong_answers": [
+       "Przez ukąszenie komara",
+       "Przez zimny napój",
+       "Przez spacer w deszczu"
+      ]
+     },
+     {
+      "question": "Które badanie pomaga wykryć zmiany w płucach?",
+      "right_answer": "Zdjęcie rentgenowskie klatki",
+      "wrong_answers": [
+       "Pomiar ciśnienia krwi",
+       "Badanie wzroku",
+       "Pomiar wzrostu"
+      ]
+     },
+     {
+      "question": "Dlaczego nie wolno przerywać leczenia gruźlicy, gdy objawy miną?",
+      "right_answer": "Część bakterii może przetrwać",
+      "wrong_answers": [
+       "Lek zmienia się w szczepionkę",
+       "Płuca tracą wtedy rzęski",
+       "Kaszel jest potrzebny do trawienia"
+      ]
+     },
+     {
+      "question": "Co łączy szczepienie BCG i wczesne wykrywanie chorych?",
+      "right_answer": "To sposoby profilaktyki gruźlicy",
+      "wrong_answers": [
+       "To metody leczenia raka płuca",
+       "To przyczyny zakażenia prątkami",
+       "To badania składu powietrza"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Rak płuca i to, na co mamy wpływ",
+    "content": "Rak płuca to nowotwór złośliwy. Niektóre komórki zaczynają dzielić się bez kontroli i tworzą guz, który może rozprzestrzenić się na inne narządy. Nie można się nim zarazić.\n\nGłówną przyczyną jest dym tytoniowy. Zdecydowana większość zachorowań dotyczy osób, które palą lub paliły. Ryzyko zwiększają też bierne palenie, zanieczyszczone powietrze i niektóre szkodliwe substancje w pracy. Chorują jednak także osoby, które nigdy nie paliły, więc nikogo nie oceniamy.\n\nNa początku choroba często nie daje objawów. Później może pojawić się kaszel, który nie mija, krew w odkrztuszanej wydzielinie, duszność lub ból w klatce piersiowej. Im wcześniej lekarz ją wykryje, tym większa szansa na skuteczne leczenie.\n\nProfilaktyka chorób układu oddechowego\nNie pal i unikaj cudzego dymu. Ruszaj się, najlepiej tam, gdzie powietrze jest czyste. Wietrz pokój.\nMyj ręce, szczep się zgodnie z zaleceniami i idź do lekarza, gdy kaszel nie mija.",
+    "questions": [
+     {
+      "question": "Co jest główną przyczyną raka płuca?",
+      "right_answer": "Dym tytoniowy",
+      "wrong_answers": [
+       "Zimne powietrze",
+       "Kaszel po bieganiu",
+       "Głośne mówienie"
+      ]
+     },
+     {
+      "question": "Czy rakiem płuca można się zarazić?",
+      "right_answer": "Nie",
+      "wrong_answers": [
+       "Tak, przez kaszel",
+       "Tak, przez dotyk",
+       "Tak, przez wspólny kubek"
+      ]
+     },
+     {
+      "question": "Które działanie najbardziej zmniejsza ryzyko raka płuca?",
+      "right_answer": "Niepalenie",
+      "wrong_answers": [
+       "Picie soku",
+       "Noszenie szalika",
+       "Spanie przy oknie"
+      ]
+     },
+     {
+      "question": "Co dzieje się z komórkami w nowotworze złośliwym?",
+      "right_answer": "Dzielą się bez kontroli",
+      "wrong_answers": [
+       "Zamieniają się w bakterie",
+       "Przestają istnieć po jednym dniu",
+       "Wypełniają się powietrzem"
+      ]
+     },
+     {
+      "question": "Dlaczego raka płuca często wykrywa się późno?",
+      "right_answer": "Na początku może nie dawać objawów",
+      "wrong_answers": [
+       "Występuje wyłącznie u niemowląt",
+       "Zawsze zaczyna się od bólu nogi",
+       "Nie istnieją żadne badania płuc"
+      ]
+     },
+     {
+      "question": "Które zdanie o raku płuca jest prawdziwe?",
+      "right_answer": "Mogą chorować też osoby niepalące",
+      "wrong_answers": [
+       "Chorują tylko osoby po dziewięćdziesiątce",
+       "Wywołują go prątki gruźlicy",
+       "Leczy się go syropem na kaszel"
+      ]
+     },
+     {
+      "question": "Która para „choroba i przyczyna” jest poprawna?",
+      "right_answer": "Gruźlica: bakterie",
+      "wrong_answers": [
+       "Angina: dym tytoniowy",
+       "Rak płuca: paciorkowce",
+       "Gruźlica: smog"
+      ]
+     },
+     {
+      "question": "Które działanie chroni jednocześnie przed skutkami dymu i zmniejsza ryzyko raka płuca?",
+      "right_answer": "Zakaz palenia w domu",
+      "wrong_answers": [
+       "Mycie zębów po obiedzie",
+       "Wczesne chodzenie spać",
+       "Picie ciepłej herbaty"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biologia.sp.uklad-oddechowy.dym-i-smog",
+  "schema": 1,
+  "title": "Dym, smog i twoje płuca",
+  "subject": "biology",
+  "stage": "primary",
+  "grades": [
+   7
+  ],
+  "language": "pl",
+  "advancement_level": "normal",
+  "sub_topics": [
+   {
+    "title": "Co dym robi z płucami",
+    "content": "W dymie tytoniowym jest ponad 7000 związków chemicznych, a co najmniej 73 z nich to substancje rakotwórcze. Na etykiecie jogurtu taki skład by nie przeszedł.\n\nTrzech głównych szkodników\n• Substancje smoliste: Osiadają w drogach oddechowych i pęcherzykach. Zawierają związki rakotwórcze.\n• Tlenek węgla: Czyli czad. Zajmuje miejsce tlenu w hemoglobinie, więc krew przenosi mniej tlenu.\n• Nikotyna: Uzależnia. To przez nią tak trudno rzucić palenie.\n\nDym uszkadza też rzęski. Miotełki przestają zamiatać, śluz zalega, a organizm próbuje go usunąć kaszlem. Stąd poranny kaszel wielu osób palących. Z czasem niszczą się również pęcherzyki, więc brakuje tchu nawet przy małym wysiłku.\n\nDobra wiadomość: rzucenie palenia w każdym wieku zmniejsza ryzyko chorób. Najprościej jednak nie zaczynać. Jeśli ktoś częstuje, wystarczy „nie, dzięki”. Nie musisz pisać uzasadnienia.",
+    "questions": [
+     {
+      "question": "Która substancja z papierosów uzależnia?",
+      "right_answer": "Nikotyna",
+      "wrong_answers": [
+       "Tlen",
+       "Azot",
+       "Woda wapienna"
+      ]
+     },
+     {
+      "question": "Co dym tytoniowy robi z rzęskami?",
+      "right_answer": "Uszkadza je",
+      "wrong_answers": [
+       "Wydłuża je",
+       "Czyści je",
+       "Barwi na niebiesko"
+      ]
+     },
+     {
+      "question": "Jak inaczej nazywa się tlenek węgla?",
+      "right_answer": "Czad",
+      "wrong_answers": [
+       "Smog",
+       "Ozon",
+       "Para"
+      ]
+     },
+     {
+      "question": "Dlaczego osoby palące często kaszlą rano?",
+      "right_answer": "W drogach oddechowych zalega śluz",
+      "wrong_answers": [
+       "Przepona pracuje tylko w nocy",
+       "Krtań wytwarza za dużo głosu",
+       "Pęcherzyki produkują dym"
+      ]
+     },
+     {
+      "question": "Jak tlenek węgla szkodzi krwi?",
+      "right_answer": "Zajmuje miejsce tlenu w hemoglobinie",
+      "wrong_answers": [
+       "Zamienia krwinki czerwone w białe",
+       "Usuwa z krwi całe osocze",
+       "Zatrzymuje krzepnięcie krwi"
+      ]
+     },
+     {
+      "question": "Czym grożą substancje smoliste z dymu?",
+      "right_answer": "Rozwojem nowotworu",
+      "wrong_answers": [
+       "Zmianą koloru oczu",
+       "Złamaniem żeber",
+       "Zanikiem słuchu"
+      ]
+     },
+     {
+      "question": "Osoba paląca od lat męczy się na schodach. Co najlepiej to tłumaczy?",
+      "right_answer": "Uszkodzone pęcherzyki i mniej tlenu we krwi",
+      "wrong_answers": [
+       "Zbyt duża liczba zdrowych pęcherzyków",
+       "Nadmiar tlenu w tkankach mięśni",
+       "Zbyt szybko pracujące rzęski"
+      ]
+     },
+     {
+      "question": "Kto zyska na rzuceniu palenia?",
+      "right_answer": "Każdy, bez względu na wiek",
+      "wrong_answers": [
+       "Tylko osoba przed dwudziestką",
+       "Tylko osoba, która pali od roku",
+       "Nikt, bo szkody się nie zmieniają"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Bierne palenie i chmurki o smaku mango",
+    "content": "Możesz nigdy nie mieć papierosa w ręku, a i tak wdychać dym. Wystarczy siedzieć obok osoby, która pali. To bierne palenie. Czynne palenie to samo palenie papierosa.\n\nCudzy dym zawiera te same trujące składniki. U dzieci zwiększa ryzyko infekcji dróg oddechowych i nasila astmę, a u dorosłych także chorób serca i raka płuca. Otwarte okno nie załatwia sprawy. Najlepiej, gdy w domu i w aucie nikt nie pali.\n\nA e-papierosy? Chmurka pachnie jak deser, ale to nie sama para wodna. To aerozol, w którym zwykle jest nikotyna i inne drażniące substancje. Nikotyna uzależnia i szkodzi rozwijającemu się mózgowi nastolatków. Smak mango niczego tu nie zmienia.\n\nCo możesz zrobić? Odejdź od dymu, poproś dorosłych, żeby nie palili przy tobie, a w razie kłopotu pogadaj z kimś zaufanym. Prośba o czyste powietrze to nie czepianie się.",
+    "questions": [
+     {
+      "question": "Czym jest bierne palenie?",
+      "right_answer": "Wdychaniem cudzego dymu",
+      "wrong_answers": [
+       "Paleniem raz w tygodniu",
+       "Trzymaniem zgaszonego papierosa",
+       "Paleniem na leżąco"
+      ]
+     },
+     {
+      "question": "Co zwykle zawierają e-papierosy?",
+      "right_answer": "Nikotynę",
+      "wrong_answers": [
+       "Witaminę C",
+       "Czysty tlen",
+       "Wodę wapienną"
+      ]
+     },
+     {
+      "question": "Kto pali czynnie?",
+      "right_answer": "Osoba z papierosem w ustach",
+      "wrong_answers": [
+       "Dziecko w zadymionym pokoju",
+       "Pies osoby palącej",
+       "Pasażer w zadymionym aucie"
+      ]
+     },
+     {
+      "question": "Dlaczego dym w domu szkodzi dziecku, które nie pali?",
+      "right_answer": "Wdycha te same trujące składniki",
+      "wrong_answers": [
+       "Dziecko ma dodatkowe płuco",
+       "Dym zmienia się w parę wodną",
+       "Dym usuwa azot z powietrza"
+      ]
+     },
+     {
+      "question": "Jaki jest najlepszy sposób ochrony domowników przed dymem?",
+      "right_answer": "Nikt nie pali w domu ani w aucie",
+      "wrong_answers": [
+       "Palenie przy uchylonym oknie",
+       "Palenie tylko w kuchni",
+       "Odświeżacz powietrza w pokoju"
+      ]
+     },
+     {
+      "question": "Dlaczego nikotyna jest szczególnie groźna dla nastolatków?",
+      "right_answer": "Ich mózg jeszcze się rozwija",
+      "wrong_answers": [
+       "Ich płuca nie mają pęcherzyków",
+       "Ich krew nie zawiera hemoglobiny",
+       "Ich przepona się nie kurczy"
+      ]
+     },
+     {
+      "question": "Znajoma mówi: „To tylko para wodna o smaku mango”. Co odpowiesz?",
+      "right_answer": "To aerozol, zwykle z nikotyną",
+      "wrong_answers": [
+       "Racja, para nigdy nie szkodzi",
+       "Racja, mango oczyszcza płuca",
+       "To czysty tlen z dodatkiem cukru"
+      ]
+     },
+     {
+      "question": "Które zestawienie jest poprawne?",
+      "right_answer": "Pali: czynne, siedzi obok: bierne",
+      "wrong_answers": [
+       "Pali: bierne, siedzi obok: czynne",
+       "Oboje palą czynnie",
+       "Nikt nie wdycha dymu"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Smog, czyli powietrze z wkładką",
+    "content": "Smog to zanieczyszczone powietrze, które zalega nad okolicą, zwłaszcza przy bezwietrznej pogodzie. W Polsce zimą powstaje głównie wtedy, gdy ludzie ogrzewają domy, spalając paliwa stałe w piecach. Dokładają się też auta i przemysł.\n\nNajwięcej mówi się o pyłach. PM10 to drobiny mniejsze niż 10 mikrometrów, a PM2,5 mniejsze niż 2,5 mikrometra. Dla porównania: włos ma grubość kilkudziesięciu mikrometrów. Większe drobiny zatrzymują się w górnych drogach oddechowych. Najmniejsze docierają do pęcherzyków, a część może przejść do krwi.\n\nSkutki? Kaszel, podrażnienie dróg oddechowych, częstsze infekcje i nasilenie astmy. Długie oddychanie takim powietrzem zwiększa ryzyko chorób płuc i serca. Najbardziej narażone są dzieci, kobiety w ciąży, osoby starsze i chore.\n\nPlan na dzień ze smogiem\nSprawdź jakość powietrza w aplikacji lub na stronie Głównego Inspektoratu Ochrony Środowiska. Gdy jest zła, przenieś trening do środka i nie wietrz długo.\nNa co dzień: mniej jazdy autem, więcej roweru i komunikacji. I nigdy nie palimy śmieci w piecu.",
+    "questions": [
+     {
+      "question": "Czym jest smog?",
+      "right_answer": "Zanieczyszczonym powietrzem",
+      "wrong_answers": [
+       "Rodzajem chmury burzowej",
+       "Mgłą nad czystym jeziorem",
+       "Częścią krtani"
+      ]
+     },
+     {
+      "question": "Co jest zimą głównym źródłem smogu w Polsce?",
+      "right_answer": "Ogrzewanie domów paliwami stałymi",
+      "wrong_answers": [
+       "Oddychanie ludzi i zwierząt",
+       "Parowanie wody z rzek",
+       "Topnienie śniegu na dachach"
+      ]
+     },
+     {
+      "question": "Co sprawdzić przed treningiem na dworze w zimie?",
+      "right_answer": "Jakość powietrza",
+      "wrong_answers": [
+       "Poziom wody w rzece",
+       "Fazę Księżyca",
+       "Skład pokarmu"
+      ]
+     },
+     {
+      "question": "Dlaczego pył PM2,5 jest groźniejszy niż PM10?",
+      "right_answer": "Dociera głębiej, do pęcherzyków",
+      "wrong_answers": [
+       "Jest większy i cięższy",
+       "Zatrzymuje się na włoskach w nosie",
+       "Szybciej opada na ziemię"
+      ]
+     },
+     {
+      "question": "Kto jest szczególnie narażony na skutki smogu?",
+      "right_answer": "Osoby z astmą",
+      "wrong_answers": [
+       "Osoby z krótkimi włosami",
+       "Osoby po szczepieniu",
+       "Osoby z grupą krwi 0"
+      ]
+     },
+     {
+      "question": "Które działanie zmniejsza smog?",
+      "right_answer": "Jazda rowerem zamiast autem",
+      "wrong_answers": [
+       "Spalanie śmieci w piecu",
+       "Ogrzewanie domu starymi meblami",
+       "Czekanie na zimę"
+      ]
+     },
+     {
+      "question": "Aplikacja pokazuje bardzo złą jakość powietrza, a macie w planie bieg na 5 km. Co jest rozsądne?",
+      "right_answer": "Przenieść trening do sali",
+      "wrong_answers": [
+       "Biec szybciej, żeby skończyć wcześniej",
+       "Oddychać ustami zamiast nosem",
+       "Biec wzdłuż ruchliwej ulicy"
+      ]
+     },
+     {
+      "question": "Dlaczego w bezwietrzny dzień smog bywa gorszy?",
+      "right_answer": "Zanieczyszczenia nie są rozwiewane",
+      "wrong_answers": [
+       "W powietrzu brakuje wtedy azotu",
+       "Płuca przestają pobierać tlen",
+       "Pył zamienia się w parę wodną"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biologia.sp.uklad-oddechowy.oddychanie-i-wymiana-gazowa",
+  "schema": 1,
+  "title": "Wdech, wydech i wymiana gazów",
+  "subject": "biology",
+  "stage": "primary",
+  "grades": [
+   7
+  ],
+  "language": "pl",
+  "advancement_level": "normal",
+  "sub_topics": [
+   {
+    "title": "Wdech i wydech: kto tu pompuje?",
+    "content": "Płuca same się nie ruszają, bo nie mają mięśni, które by je napompowały. Robotę odwalają przepona i mięśnie międzyżebrowe. Przepona to duży mięsień pod płucami, który oddziela klatkę piersiową od brzucha.\n\nWdech: przepona się kurczy i opuszcza, a mięśnie międzyżebrowe unoszą żebra. Klatka piersiowa robi się większa, płuca się rozciągają, a powietrze wpada do środka. Trochę jak w strzykawce, gdy ciągniesz tłok.\n\nSpokojny wydech: mięśnie się rozkurczają, przepona unosi się jak kopuła, żebra opadają, a powietrze wychodzi. Całość to wentylacja płuc. Połóż rękę na brzuchu i weź głęboki wdech. Czujesz, jak się unosi? To przepona zrobiła sobie miejsce.",
+    "questions": [
+     {
+      "question": "Jak nazywa się mięsień leżący pod płucami?",
+      "right_answer": "Przepona",
+      "wrong_answers": [
+       "Krtań",
+       "Biceps",
+       "Nagłośnia"
+      ]
+     },
+     {
+      "question": "Co dzieje się z klatką piersiową podczas wdechu?",
+      "right_answer": "Powiększa się",
+      "wrong_answers": [
+       "Zmniejsza się",
+       "Nie zmienia się",
+       "Twardnieje"
+      ]
+     },
+     {
+      "question": "Co składa się na wentylację płuc?",
+      "right_answer": "Wdech i wydech",
+      "wrong_answers": [
+       "Kaszel i kichanie",
+       "Skurcz i rozkurcz serca",
+       "Połykanie i trawienie"
+      ]
+     },
+     {
+      "question": "Co robi przepona podczas wdechu?",
+      "right_answer": "Kurczy się i opuszcza",
+      "wrong_answers": [
+       "Rozkurcza się i unosi",
+       "Kurczy się i unosi",
+       "Znika między żebrami"
+      ]
+     },
+     {
+      "question": "Co robią żebra podczas spokojnego wydechu?",
+      "right_answer": "Opadają",
+      "wrong_answers": [
+       "Unoszą się",
+       "Odłączają się",
+       "Obracają się"
+      ]
+     },
+     {
+      "question": "Dlaczego płuca nie mogą same nabrać powietrza?",
+      "right_answer": "Nie mają mięśni do poruszania",
+      "wrong_answers": [
+       "Mają zbyt cienkie pęcherzyki",
+       "Są połączone z sercem",
+       "Zawierają za dużo krwi"
+      ]
+     },
+     {
+      "question": "Wdech przypomina odciąganie tłoka w strzykawce. Czym jest w tym porównaniu tłok?",
+      "right_answer": "Przeponą",
+      "wrong_answers": [
+       "Tchawicą",
+       "Nagłośnią",
+       "Pęcherzykiem"
+      ]
+     },
+     {
+      "question": "Czyjaś przepona nagle nie może się kurczyć. Co będzie najtrudniejsze?",
+      "right_answer": "Nabranie powietrza",
+      "wrong_answers": [
+       "Ogrzanie powietrza",
+       "Wyczucie zapachu",
+       "Połknięcie śliny"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Wielka wymiana: tlen za dwutlenek węgla",
+    "content": "Wymiana gazowa odbywa się w dwóch miejscach. Pierwsze to płuca. W pęcherzyku jest dużo tlenu, a we krwi, która właśnie przypłynęła, mało. Tlen przechodzi więc do krwi. Dwutlenek węgla robi odwrotny ruch i wylatuje z wydechem.\n\nDrugie miejsce to tkanki, na przykład mięśnie. Tam krew ma dużo tlenu, a komórki mało, więc tlen przechodzi do komórek. Oddają one za to dwutlenek węgla. Zasada jest prosta: gaz przenika stamtąd, gdzie jest go więcej, tam, gdzie jest go mniej.\n\nOddychanie to nie tylko dmuchanie\nPo co komórkom tlen? Do oddychania komórkowego, czyli uwalniania energii ze składników pokarmowych, głównie z glukozy.\nPowstają przy tym dwutlenek węgla i woda. Dlatego podczas sprintu oddychasz szybciej: mięśnie potrzebują więcej energii.",
+    "questions": [
+     {
+      "question": "Co przechodzi z pęcherzyka płucnego do krwi?",
+      "right_answer": "Tlen",
+      "wrong_answers": [
+       "Dwutlenek węgla",
+       "Śluz",
+       "Glukoza"
+      ]
+     },
+     {
+      "question": "Co komórki oddają do krwi?",
+      "right_answer": "Dwutlenek węgla",
+      "wrong_answers": [
+       "Tlen",
+       "Azot",
+       "Powietrze"
+      ]
+     },
+     {
+      "question": "Do czego komórki potrzebują tlenu?",
+      "right_answer": "Do uwalniania energii",
+      "wrong_answers": [
+       "Do wytwarzania śluzu",
+       "Do ogrzewania nosa",
+       "Do budowania żeber"
+      ]
+     },
+     {
+      "question": "W jakich dwóch miejscach zachodzi wymiana gazowa?",
+      "right_answer": "W płucach i w tkankach",
+      "wrong_answers": [
+       "W nosie i w gardle",
+       "W krtani i w tchawicy",
+       "W sercu i w żołądku"
+      ]
+     },
+     {
+      "question": "Dlaczego tlen przechodzi z krwi do komórek mięśnia?",
+      "right_answer": "W komórkach jest go mniej",
+      "wrong_answers": [
+       "W komórkach jest go więcej",
+       "Popycha go przepona",
+       "Przyciąga go śluz"
+      ]
+     },
+     {
+      "question": "Dlaczego podczas sprintu oddychasz szybciej?",
+      "right_answer": "Mięśnie potrzebują więcej energii",
+      "wrong_answers": [
+       "Powietrze zawiera wtedy mniej tlenu",
+       "Płuca zmniejszają swoją objętość",
+       "Przepona przestaje się kurczyć"
+      ]
+     },
+     {
+      "question": "Czym różni się wymiana gazowa w tkankach od tej w płucach?",
+      "right_answer": "Tlen opuszcza krew, zamiast do niej wchodzić",
+      "wrong_answers": [
+       "Dwutlenek węgla w ogóle nie bierze udziału",
+       "Zachodzi tylko podczas głębokiego snu",
+       "Odbywa się bez udziału krwi"
+      ]
+     },
+     {
+      "question": "Krew wypływająca z mięśnia ma mało tlenu. Dlaczego?",
+      "right_answer": "Komórki zużyły go do uwalniania energii",
+      "wrong_answers": [
+       "Serce zamieniło go w dwutlenek węgla",
+       "Naczynia wypuściły go przez skórę",
+       "Krwinki białe zniszczyły go po drodze"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Detektyw w szkolnej pracowni: co wydychasz?",
+    "content": "Powietrze, które wdychasz, ma około 21% tlenu i około 0,04% dwutlenku węgla. To wydychane ma około 16% tlenu i około 4% dwutlenku węgla. Uwaga: w wydychanym powietrzu nadal jest sporo tlenu. Na sprawdzianie łatwo o tym zapomnieć.\n\nJak udowodnić, że wydychasz dwutlenek węgla? Służy do tego woda wapienna. Jest przezroczysta, ale mętnieje, gdy trafi do niej dużo tego gazu.\n\nDoświadczenie robi się w dwóch zlewkach. Do pierwszej, czyli próby badawczej, wdmuchujesz powietrze przez słomkę. Do drugiej, czyli próby kontrolnej, trafia zwykłe powietrze z sali, na przykład z pompki. Pierwsza mętnieje, druga zostaje przejrzysta. A para wodna? Chuchnij na zimne lusterko. Mgiełka to skroplona para z twojego oddechu. Ważne: woda wapienna podrażnia, więc doświadczenie prowadzi nauczyciel, zakładasz okulary, a przez słomkę tylko dmuchasz. Nigdy nie wciągasz płynu.",
+    "questions": [
+     {
+      "question": "Co dzieje się z wodą wapienną pod wpływem dwutlenku węgla?",
+      "right_answer": "Mętnieje",
+      "wrong_answers": [
+       "Zamarza",
+       "Paruje",
+       "Czerwienieje"
+      ]
+     },
+     {
+      "question": "Ile mniej więcej tlenu jest w powietrzu wdychanym?",
+      "right_answer": "21%",
+      "wrong_answers": [
+       "4%",
+       "50%",
+       "100%"
+      ]
+     },
+     {
+      "question": "Skąd się bierze mgiełka na lusterku, na które chuchasz?",
+      "right_answer": "Z pary wodnej",
+      "wrong_answers": [
+       "Z dwutlenku węgla",
+       "Z wody wapiennej",
+       "Z azotu"
+      ]
+     },
+     {
+      "question": "Czego jest więcej w powietrzu wydychanym niż we wdychanym?",
+      "right_answer": "Dwutlenku węgla",
+      "wrong_answers": [
+       "Tlenu",
+       "Kurzu i pyłków",
+       "Dymu"
+      ]
+     },
+     {
+      "question": "Po co w doświadczeniu próba kontrolna?",
+      "right_answer": "Żeby mieć z czym porównać wynik",
+      "wrong_answers": [
+       "Żeby zużyć resztę wody wapiennej",
+       "Żeby doświadczenie trwało dłużej",
+       "Żeby woda szybciej zmętniała"
+      ]
+     },
+     {
+      "question": "Która zasada bezpieczeństwa dotyczy wody wapiennej?",
+      "right_answer": "Przez słomkę tylko dmuchamy",
+      "wrong_answers": [
+       "Przed użyciem trzeba jej spróbować",
+       "Okulary zakładamy po doświadczeniu",
+       "Zlewki myjemy gołymi rękami"
+      ]
+     },
+     {
+      "question": "Kolega twierdzi, że w wydychanym powietrzu nie ma już tlenu. Co odpowiesz?",
+      "right_answer": "Jest go nadal około 16%",
+      "wrong_answers": [
+       "Racja, płuca zużyły cały",
+       "Racja, zostaje sama para",
+       "Jest go nawet więcej niż przed wdechem"
+      ]
+     },
+     {
+      "question": "Obie zlewki zmętniały tak samo mocno. Jaki wniosek jest rozsądny?",
+      "right_answer": "Coś poszło nie tak, trzeba powtórzyć",
+      "wrong_answers": [
+       "Wydychane powietrze nie zawiera gazów",
+       "Powietrze w sali składa się z tlenu",
+       "Woda wapienna wykrywa parę wodną"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]
