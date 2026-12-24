@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T23:07:32.009426Z",
+  "generatedAt": "2026-12-24T10:24:53.294969Z",
   "source": "studdly/lib/ui_preview/ui_preview_catalog.dart",
   "screens": [
     {
@@ -145,6 +145,16 @@
       "name": "Home — Streak",
       "route": "/home",
       "state": "streak",
+      "group": "Home",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "screenKey": "home",
+      "name": "Home — Trophy Shelf",
+      "route": "/home",
+      "state": "shelf",
       "group": "Home",
       "tags": [
         "home"
