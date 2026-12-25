@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T07:23:42.660068Z",
+  "generatedAt": "2026-12-25T10:18:46.710169Z",
   "source": "studdly/lib/ui_preview/ui_preview_catalog.dart",
   "screens": [
     {
@@ -155,16 +155,6 @@
       "name": "Home — Trophy Shelf",
       "route": "/home",
       "state": "shelf",
-      "group": "Home",
-      "tags": [
-        "home"
-      ]
-    },
-    {
-      "screenKey": "home",
-      "name": "Home — Suggested Tab",
-      "route": "/home",
-      "state": "suggested_tab",
       "group": "Home",
       "tags": [
         "home"

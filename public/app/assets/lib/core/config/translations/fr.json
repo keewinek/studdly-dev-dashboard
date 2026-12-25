@@ -100,7 +100,6 @@
   "homeStreakToday": "{count} jours d'affilée ! Continue comme ça !",
   "homeStreakPending": "{count} jours d'affilée, ne casse pas la série aujourd'hui !",
   "catalogTitle": "Suggestions",
-  "homeTabMine": "Mes sujets",
   "catalogDownload": "Télécharger le sujet",
   "catalogGrade_primary": "Niveau {grade}",
   "catalogGrade_high": "Niveau {grade}, lycée",
