@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T20:32:33.560902Z",
+  "generatedAt": "2026-12-27T20:58:23.728866Z",
   "source": "studdly/lib/ui_preview/ui_preview_catalog.dart",
   "screens": [
     {
@@ -489,29 +489,9 @@
     },
     {
       "screenKey": "topic_path",
-      "name": "Learning Path — Expanded",
-      "route": "/topic",
-      "state": "expanded",
-      "group": "Learning",
-      "tags": [
-        "path"
-      ]
-    },
-    {
-      "screenKey": "topic_path",
       "name": "Learning Path — Completed Nodes",
       "route": "/topic",
       "state": "completed_nodes",
-      "group": "Learning",
-      "tags": [
-        "path"
-      ]
-    },
-    {
-      "screenKey": "topic_path",
-      "name": "Learning Path — Completed Expanded",
-      "route": "/topic",
-      "state": "completed_nodes_expanded",
       "group": "Learning",
       "tags": [
         "path"
@@ -525,28 +505,6 @@
       "group": "Learning",
       "tags": [
         "path"
-      ]
-    },
-    {
-      "screenKey": "topic_path",
-      "name": "Learning Path — Scrolled Mid",
-      "route": "/topic",
-      "state": "scrolled",
-      "group": "Learning",
-      "tags": [
-        "path",
-        "scrolled"
-      ]
-    },
-    {
-      "screenKey": "topic_path",
-      "name": "Learning Path — Scrolled Bottom",
-      "route": "/topic",
-      "state": "ready_scrolled_bottom",
-      "group": "Learning",
-      "tags": [
-        "path",
-        "scrolled"
       ]
     },
     {
@@ -639,191 +597,6 @@
       ]
     },
     {
-      "screenKey": "read_text",
-      "name": "Read Text — Quiz Disabled",
-      "route": "/read",
-      "state": "quiz_disabled",
-      "group": "Learning",
-      "tags": [
-        "read"
-      ]
-    },
-    {
-      "screenKey": "read_text",
-      "name": "Read Text — Quiz Enabled",
-      "route": "/read",
-      "state": "quiz_enabled",
-      "group": "Learning",
-      "tags": [
-        "read"
-      ]
-    },
-    {
-      "screenKey": "read_text",
-      "name": "Read Text — Empty Content",
-      "route": "/read",
-      "state": "empty_content",
-      "group": "Learning",
-      "tags": [
-        "read",
-        "empty"
-      ]
-    },
-    {
-      "screenKey": "read_text",
-      "name": "Read Text — Reading Aloud",
-      "route": "/read",
-      "state": "reading_aloud",
-      "group": "Learning",
-      "tags": [
-        "read"
-      ]
-    },
-    {
-      "screenKey": "read_text",
-      "name": "Read Text — Scrolled Mid",
-      "route": "/read",
-      "state": "scrolled",
-      "group": "Learning",
-      "tags": [
-        "read",
-        "scrolled"
-      ]
-    },
-    {
-      "screenKey": "read_text",
-      "name": "Read Text — Scrolled Bottom",
-      "route": "/read",
-      "state": "scrolled_bottom",
-      "group": "Learning",
-      "tags": [
-        "read",
-        "scrolled"
-      ]
-    },
-    {
-      "screenKey": "quiz",
-      "name": "Quiz — Unanswered",
-      "route": "/quiz",
-      "state": "unanswered",
-      "group": "Quiz",
-      "tags": [
-        "quiz"
-      ]
-    },
-    {
-      "screenKey": "quiz",
-      "name": "Quiz — Correct",
-      "route": "/quiz",
-      "state": "correct",
-      "group": "Quiz",
-      "tags": [
-        "quiz"
-      ]
-    },
-    {
-      "screenKey": "quiz",
-      "name": "Quiz — Wrong",
-      "route": "/quiz",
-      "state": "wrong",
-      "group": "Quiz",
-      "tags": [
-        "quiz"
-      ]
-    },
-    {
-      "screenKey": "quiz",
-      "name": "Quiz — Lesson Done",
-      "route": "/quiz",
-      "state": "lesson_done",
-      "group": "Quiz",
-      "tags": [
-        "quiz"
-      ]
-    },
-    {
-      "screenKey": "quiz",
-      "name": "Quiz — Path Completed",
-      "route": "/quiz",
-      "state": "completed",
-      "group": "Quiz",
-      "tags": [
-        "quiz"
-      ]
-    },
-    {
-      "screenKey": "quiz",
-      "name": "Quiz — Mid Progress",
-      "route": "/quiz",
-      "state": "mid_progress",
-      "group": "Quiz",
-      "tags": [
-        "quiz"
-      ]
-    },
-    {
-      "screenKey": "quiz",
-      "name": "Quiz — Mid Wrong",
-      "route": "/quiz",
-      "state": "mid_progress_wrong",
-      "group": "Quiz",
-      "tags": [
-        "quiz"
-      ]
-    },
-    {
-      "screenKey": "quiz",
-      "name": "Quiz — Revision",
-      "route": "/quiz",
-      "state": "revision",
-      "group": "Quiz",
-      "tags": [
-        "quiz"
-      ]
-    },
-    {
-      "screenKey": "quiz",
-      "name": "Quiz — Revision Wrong",
-      "route": "/quiz",
-      "state": "revision_wrong",
-      "group": "Quiz",
-      "tags": [
-        "quiz"
-      ]
-    },
-    {
-      "screenKey": "quiz",
-      "name": "Quiz — No Questions",
-      "route": "/quiz",
-      "state": "no_questions",
-      "group": "Quiz",
-      "tags": [
-        "quiz",
-        "empty"
-      ]
-    },
-    {
-      "screenKey": "quiz",
-      "name": "Quiz — Long Options",
-      "route": "/quiz",
-      "state": "long_options",
-      "group": "Quiz",
-      "tags": [
-        "quiz"
-      ]
-    },
-    {
-      "screenKey": "quiz",
-      "name": "Quiz — Long Options Scrolled",
-      "route": "/quiz",
-      "state": "long_options_scrolled_mid",
-      "group": "Quiz",
-      "tags": [
-        "quiz",
-        "scrolled"
-      ]
-    },
-    {
       "screenKey": "course_path",
       "name": "Course Path — New",
       "route": "/topic",
@@ -861,6 +634,16 @@
       "name": "Course Lesson — Text",
       "route": "/course-lesson",
       "state": "text",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Text Written by AI",
+      "route": "/course-lesson",
+      "state": "ai_text",
       "group": "Course",
       "tags": [
         "course"
@@ -1061,6 +844,16 @@
       "name": "Course Speed Round",
       "route": "/course-speed",
       "state": "default",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_summary",
+      "name": "Course Summary — Topic Done (party)",
+      "route": "/course-lesson",
+      "state": "topic_done",
       "group": "Course",
       "tags": [
         "course"
