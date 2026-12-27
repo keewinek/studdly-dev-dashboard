@@ -1,15 +1,15 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-25T10:46:25.482Z",
-  "gitSha": "c17c7daa0584",
+  "generatedAt": "2026-12-27T13:21:11.796Z",
+  "gitSha": "000a8f49037f",
   "appVersion": "preview-capture",
   "flutterPreviewBaseUrl": "/app/",
-  "captureInProgress": false,
+  "captureInProgress": true,
   "captureSummary": {
-    "total": 1308,
+    "total": 1368,
     "failed": 0,
     "keptOld": 0,
-    "missing": 0,
+    "missing": 55,
     "stale": 0
   },
   "device": {
@@ -82,9 +82,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.831Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.744Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "language_picker.default.light.en",
@@ -107,9 +107,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.832Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.745Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "language_picker.no_selection.light.en",
@@ -133,9 +133,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.832Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.745Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "language_picker.search.light.en",
@@ -159,9 +159,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.832Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.745Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "language_picker.search_empty.light.en",
@@ -186,9 +186,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.832Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.745Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "language_picker.scrolled_mid.light.en",
@@ -212,9 +212,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.832Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.745Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "onboarding_film.default.light.en",
@@ -237,9 +237,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.832Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.745Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "onboarding_name.empty.light.en",
@@ -263,9 +263,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.832Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.745Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "onboarding_name.filled.light.en",
@@ -288,9 +288,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.832Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.746Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "onboarding_quiz.default.light.en",
@@ -313,9 +313,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.833Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.746Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "onboarding_start.default.light.en",
@@ -338,9 +338,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.833Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.746Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "home.empty.light.en",
@@ -364,9 +364,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.833Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.746Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "home.ready.light.en",
@@ -389,9 +389,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.833Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.746Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "home.streak.light.en",
@@ -414,9 +414,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.833Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.746Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "home.shelf.light.en",
@@ -439,9 +439,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.833Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.746Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "home.intro.light.en",
@@ -464,9 +464,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.833Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.746Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "home.ready_scrolled_mid.light.en",
@@ -490,9 +490,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.833Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.746Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "home.ready_scrolled_bottom.light.en",
@@ -516,9 +516,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.833Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.746Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "home.empty_ready.light.en",
@@ -542,9 +542,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.833Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.746Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "home.partial_progress.light.en",
@@ -567,9 +567,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.834Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.746Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "home.analyzing.light.en",
@@ -592,9 +592,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.834Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.746Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "home.queued.light.en",
@@ -617,9 +617,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.834Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.746Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "home.mixed_statuses.light.en",
@@ -642,9 +642,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.834Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.747Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "home.mixed_scrolled_mid.light.en",
@@ -668,9 +668,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.834Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.747Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "home.search_no_results.light.en",
@@ -695,9 +695,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.834Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.747Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "home.context_menu.light.en",
@@ -721,9 +721,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.834Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.747Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "home.reorder.light.en",
@@ -747,9 +747,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.834Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.747Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "home.rename.light.en",
@@ -772,9 +772,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.834Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.747Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "home.delete_dialog.light.en",
@@ -798,9 +798,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.835Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.747Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "create_topic.empty.light.en",
@@ -824,9 +824,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.835Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.747Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "create_topic.title_only.light.en",
@@ -849,9 +849,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.835Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.747Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "create_topic.with_pages.light.en",
@@ -874,9 +874,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.835Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.747Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "create_topic.pages_one.light.en",
@@ -899,9 +899,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.835Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.747Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "create_topic.ocr.light.en",
@@ -924,9 +924,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.835Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.747Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "create_topic.ocr_start.light.en",
@@ -949,9 +949,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.835Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.748Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "create_topic.creating.light.en",
@@ -974,9 +974,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.835Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.748Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "create_topic.pages_many_scrolled_mid.light.en",
@@ -1000,9 +1000,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.835Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.748Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "create_topic.permission_dialog.light.en",
@@ -1026,9 +1026,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.836Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.748Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "create_topic.suggested_title_dialog.light.en",
@@ -1052,9 +1052,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.836Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.748Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "create_topic.add_page_sheet.light.en",
@@ -1078,9 +1078,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.836Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.748Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "pdf_page_selector.default.light.en",
@@ -1104,9 +1104,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.836Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.748Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "pdf_page_selector.with_selection.light.en",
@@ -1130,9 +1130,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.836Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.748Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "topic_path.empty.light.en",
@@ -1156,9 +1156,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.836Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.748Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "topic_path.partial.light.en",
@@ -1181,9 +1181,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.836Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.748Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "topic_path.ready.light.en",
@@ -1206,9 +1206,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.836Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.748Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "topic_path.expanded.light.en",
@@ -1231,9 +1231,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.836Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.748Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "topic_path.completed_nodes.light.en",
@@ -1256,9 +1256,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.836Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.748Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "topic_path.completed_nodes_expanded.light.en",
@@ -1281,9 +1281,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.836Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.748Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "topic_path.analyzing_with_path.light.en",
@@ -1306,9 +1306,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.837Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.748Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "topic_path.scrolled.light.en",
@@ -1332,9 +1332,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.837Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.749Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "topic_path.ready_scrolled_bottom.light.en",
@@ -1358,9 +1358,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.837Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.749Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "topic_path.mode_quiz.light.en",
@@ -1384,9 +1384,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.837Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.749Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "topic_path.mode_flashcards.light.en",
@@ -1410,9 +1410,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.837Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.749Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "topic_path.mode_read.light.en",
@@ -1436,9 +1436,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.837Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.749Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "topic_path.empty_content_dialog.light.en",
@@ -1462,9 +1462,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.837Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.749Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "topic_path.share_loading.light.en",
@@ -1488,9 +1488,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.837Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.749Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "topic_path.share_shared.light.en",
@@ -1514,9 +1514,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.837Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.749Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "topic_path.import_confirm.light.en",
@@ -1541,9 +1541,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.837Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.749Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "read_text.quiz_disabled.light.en",
@@ -1566,9 +1566,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.837Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.749Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "read_text.quiz_enabled.light.en",
@@ -1591,9 +1591,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.838Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.749Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "read_text.empty_content.light.en",
@@ -1617,9 +1617,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.838Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.749Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "read_text.reading_aloud.light.en",
@@ -1642,9 +1642,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.838Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.749Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "read_text.scrolled.light.en",
@@ -1668,9 +1668,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.838Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.749Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "read_text.scrolled_bottom.light.en",
@@ -1694,9 +1694,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.838Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.749Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "quiz.unanswered.light.en",
@@ -1719,9 +1719,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.838Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.749Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "quiz.correct.light.en",
@@ -1744,9 +1744,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.838Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.749Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "quiz.wrong.light.en",
@@ -1769,9 +1769,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.838Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.750Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "quiz.lesson_done.light.en",
@@ -1794,9 +1794,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.838Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.750Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "quiz.completed.light.en",
@@ -1819,9 +1819,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.838Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.750Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "quiz.mid_progress.light.en",
@@ -1844,9 +1844,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.839Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.750Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "quiz.mid_progress_wrong.light.en",
@@ -1869,9 +1869,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.839Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.750Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "quiz.revision.light.en",
@@ -1894,9 +1894,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.839Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.750Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "quiz.revision_wrong.light.en",
@@ -1919,9 +1919,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.839Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.750Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "quiz.no_questions.light.en",
@@ -1945,9 +1945,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.839Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.750Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "quiz.long_options.light.en",
@@ -1970,9 +1970,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.839Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.750Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "quiz.long_options_scrolled_mid.light.en",
@@ -1996,9 +1996,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.839Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.750Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_path.new.light.en",
@@ -2022,9 +2022,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.839Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.750Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_path.halfway.light.en",
@@ -2048,9 +2048,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.839Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.750Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_path.done.light.en",
@@ -2074,9 +2074,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.839Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.750Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_step.text.light.en",
@@ -2099,9 +2099,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.839Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.750Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_step.image.light.en",
@@ -2124,9 +2124,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.840Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.750Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_step.cards.light.en",
@@ -2149,9 +2149,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.840Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.750Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_step.callout.light.en",
@@ -2174,9 +2174,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.840Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.750Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_step.simulation.light.en",
@@ -2199,9 +2199,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.840Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.751Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_step.choice.light.en",
@@ -2224,9 +2224,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.840Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.751Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_step.chat.light.en",
@@ -2249,9 +2249,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.840Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.751Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_step.true_false.light.en",
@@ -2274,9 +2274,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.840Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.751Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_step.deck.light.en",
@@ -2299,9 +2299,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.840Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.751Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_step.match.light.en",
@@ -2324,9 +2324,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.840Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.751Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_step.pick.light.en",
@@ -2349,9 +2349,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.840Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.751Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_step.gaps.light.en",
@@ -2374,9 +2374,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.841Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.751Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_step.order.light.en",
@@ -2399,9 +2399,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.841Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.751Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_step.sort.light.en",
@@ -2424,9 +2424,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.841Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.751Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_step.hotspot.light.en",
@@ -2449,9 +2449,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.841Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.751Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_step.type_answer.light.en",
@@ -2474,9 +2474,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.841Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.751Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_step.estimate.light.en",
@@ -2499,9 +2499,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.841Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.751Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_step.open.light.en",
@@ -2524,9 +2524,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.841Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.751Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_step.picture.light.en",
@@ -2549,9 +2549,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.841Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.751Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_step.boss.light.en",
@@ -2574,9 +2574,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.841Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.751Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_speed.default.light.en",
@@ -2599,9 +2599,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.841Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.752Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_summary.lesson.light.en",
@@ -2624,9 +2624,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.841Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.752Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_summary.boss_won.light.en",
@@ -2649,9 +2649,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.842Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.752Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "course_summary.boss_lost.light.en",
@@ -2674,9 +2674,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.842Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.752Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "settings.default.light.en",
@@ -2699,9 +2699,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.842Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.752Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "settings.sound_muted.light.en",
@@ -2724,9 +2724,135 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.842Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.752Z",
+      "attemptSha": "000a8f49037f"
+    },
+    {
+      "id": "settings.voice_absent.light.en",
+      "name": "Settings — Voice: Download",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "en",
+      "state": "voice_absent",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_absent",
+      "imageUrl": "/screens/thumbs/settings.voice_absent.light.en.webp",
+      "fullImageUrl": "/screens/settings.voice_absent.light.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": false,
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.752Z",
+      "attemptSha": "000a8f49037f"
+    },
+    {
+      "id": "settings.voice_downloading.light.en",
+      "name": "Settings — Voice: Downloading",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "en",
+      "state": "voice_downloading",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_downloading",
+      "imageUrl": "/screens/thumbs/settings.voice_downloading.light.en.webp",
+      "fullImageUrl": "/screens/settings.voice_downloading.light.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": false,
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.752Z",
+      "attemptSha": "000a8f49037f"
+    },
+    {
+      "id": "settings.voice_failed.light.en",
+      "name": "Settings — Voice: Failed",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "en",
+      "state": "voice_failed",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_failed",
+      "imageUrl": "/screens/thumbs/settings.voice_failed.light.en.webp",
+      "fullImageUrl": "/screens/settings.voice_failed.light.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": false,
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.752Z",
+      "attemptSha": "000a8f49037f"
+    },
+    {
+      "id": "settings.voice_ready.light.en",
+      "name": "Settings — Voice: Ready",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "en",
+      "state": "voice_ready",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_ready",
+      "imageUrl": "/screens/thumbs/settings.voice_ready.light.en.webp",
+      "fullImageUrl": "/screens/settings.voice_ready.light.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": false,
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.752Z",
+      "attemptSha": "000a8f49037f"
+    },
+    {
+      "id": "settings.voice_offer.light.en",
+      "name": "Settings — Voice: Offer Dialog",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "en",
+      "state": "voice_offer",
+      "tags": [
+        "settings",
+        "dialog"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_offer",
+      "imageUrl": "/screens/thumbs/settings.voice_offer.light.en.webp",
+      "fullImageUrl": "/screens/settings.voice_offer.light.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": false,
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.752Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "settings.scrolled_mid.light.en",
@@ -2750,9 +2876,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.842Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.752Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "settings.scrolled_bottom.light.en",
@@ -2776,9 +2902,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.842Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.752Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "logs.empty.light.en",
@@ -2803,9 +2929,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.842Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.752Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "logs.with_entries.light.en",
@@ -2829,9 +2955,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "c17c7daa0584",
-      "lastSuccessAt": "2026-12-25T10:21:35.842Z",
-      "attemptSha": "c17c7daa0584"
+      "lastSuccessSha": "000a8f49037f",
+      "lastSuccessAt": "2026-12-27T13:21:11.752Z",
+      "attemptSha": "000a8f49037f"
     },
     {
       "id": "onboarding_language.default.dark.en",
@@ -5499,6 +5625,122 @@
       "lastSuccessSha": "c17c7daa0584",
       "lastSuccessAt": "2026-12-25T10:23:51.182Z",
       "attemptSha": "c17c7daa0584"
+    },
+    {
+      "id": "settings.voice_absent.dark.en",
+      "name": "Settings — Voice: Download",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "en",
+      "state": "voice_absent",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_absent",
+      "imageUrl": "/screens/settings.voice_absent.dark.en.png",
+      "fullImageUrl": "/screens/settings.voice_absent.dark.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_downloading.dark.en",
+      "name": "Settings — Voice: Downloading",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "en",
+      "state": "voice_downloading",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_downloading",
+      "imageUrl": "/screens/settings.voice_downloading.dark.en.png",
+      "fullImageUrl": "/screens/settings.voice_downloading.dark.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_failed.dark.en",
+      "name": "Settings — Voice: Failed",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "en",
+      "state": "voice_failed",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_failed",
+      "imageUrl": "/screens/settings.voice_failed.dark.en.png",
+      "fullImageUrl": "/screens/settings.voice_failed.dark.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_ready.dark.en",
+      "name": "Settings — Voice: Ready",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "en",
+      "state": "voice_ready",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_ready",
+      "imageUrl": "/screens/settings.voice_ready.dark.en.png",
+      "fullImageUrl": "/screens/settings.voice_ready.dark.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_offer.dark.en",
+      "name": "Settings — Voice: Offer Dialog",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "en",
+      "state": "voice_offer",
+      "tags": [
+        "settings",
+        "dialog"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_offer",
+      "imageUrl": "/screens/settings.voice_offer.dark.en.png",
+      "fullImageUrl": "/screens/settings.voice_offer.dark.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
       "id": "settings.scrolled_mid.dark.en",
@@ -8273,6 +8515,122 @@
       "attemptSha": "c17c7daa0584"
     },
     {
+      "id": "settings.voice_absent.light.pl",
+      "name": "Settings — Voice: Download",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "pl",
+      "state": "voice_absent",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_absent",
+      "imageUrl": "/screens/settings.voice_absent.light.pl.png",
+      "fullImageUrl": "/screens/settings.voice_absent.light.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_downloading.light.pl",
+      "name": "Settings — Voice: Downloading",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "pl",
+      "state": "voice_downloading",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_downloading",
+      "imageUrl": "/screens/settings.voice_downloading.light.pl.png",
+      "fullImageUrl": "/screens/settings.voice_downloading.light.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_failed.light.pl",
+      "name": "Settings — Voice: Failed",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "pl",
+      "state": "voice_failed",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_failed",
+      "imageUrl": "/screens/settings.voice_failed.light.pl.png",
+      "fullImageUrl": "/screens/settings.voice_failed.light.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_ready.light.pl",
+      "name": "Settings — Voice: Ready",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "pl",
+      "state": "voice_ready",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_ready",
+      "imageUrl": "/screens/settings.voice_ready.light.pl.png",
+      "fullImageUrl": "/screens/settings.voice_ready.light.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_offer.light.pl",
+      "name": "Settings — Voice: Offer Dialog",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "pl",
+      "state": "voice_offer",
+      "tags": [
+        "settings",
+        "dialog"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_offer",
+      "imageUrl": "/screens/settings.voice_offer.light.pl.png",
+      "fullImageUrl": "/screens/settings.voice_offer.light.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
       "id": "settings.scrolled_mid.light.pl",
       "name": "Settings — Scrolled Mid",
       "screenKey": "settings",
@@ -11043,6 +11401,122 @@
       "lastSuccessSha": "c17c7daa0584",
       "lastSuccessAt": "2026-12-25T10:28:20.165Z",
       "attemptSha": "c17c7daa0584"
+    },
+    {
+      "id": "settings.voice_absent.dark.pl",
+      "name": "Settings — Voice: Download",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "pl",
+      "state": "voice_absent",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_absent",
+      "imageUrl": "/screens/settings.voice_absent.dark.pl.png",
+      "fullImageUrl": "/screens/settings.voice_absent.dark.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_downloading.dark.pl",
+      "name": "Settings — Voice: Downloading",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "pl",
+      "state": "voice_downloading",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_downloading",
+      "imageUrl": "/screens/settings.voice_downloading.dark.pl.png",
+      "fullImageUrl": "/screens/settings.voice_downloading.dark.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_failed.dark.pl",
+      "name": "Settings — Voice: Failed",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "pl",
+      "state": "voice_failed",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_failed",
+      "imageUrl": "/screens/settings.voice_failed.dark.pl.png",
+      "fullImageUrl": "/screens/settings.voice_failed.dark.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_ready.dark.pl",
+      "name": "Settings — Voice: Ready",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "pl",
+      "state": "voice_ready",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_ready",
+      "imageUrl": "/screens/settings.voice_ready.dark.pl.png",
+      "fullImageUrl": "/screens/settings.voice_ready.dark.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_offer.dark.pl",
+      "name": "Settings — Voice: Offer Dialog",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "pl",
+      "state": "voice_offer",
+      "tags": [
+        "settings",
+        "dialog"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_offer",
+      "imageUrl": "/screens/settings.voice_offer.dark.pl.png",
+      "fullImageUrl": "/screens/settings.voice_offer.dark.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
       "id": "settings.scrolled_mid.dark.pl",
@@ -13817,6 +14291,122 @@
       "attemptSha": "c17c7daa0584"
     },
     {
+      "id": "settings.voice_absent.light.es",
+      "name": "Settings — Voice: Download",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "es",
+      "state": "voice_absent",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_absent",
+      "imageUrl": "/screens/settings.voice_absent.light.es.png",
+      "fullImageUrl": "/screens/settings.voice_absent.light.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_downloading.light.es",
+      "name": "Settings — Voice: Downloading",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "es",
+      "state": "voice_downloading",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_downloading",
+      "imageUrl": "/screens/settings.voice_downloading.light.es.png",
+      "fullImageUrl": "/screens/settings.voice_downloading.light.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_failed.light.es",
+      "name": "Settings — Voice: Failed",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "es",
+      "state": "voice_failed",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_failed",
+      "imageUrl": "/screens/settings.voice_failed.light.es.png",
+      "fullImageUrl": "/screens/settings.voice_failed.light.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_ready.light.es",
+      "name": "Settings — Voice: Ready",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "es",
+      "state": "voice_ready",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_ready",
+      "imageUrl": "/screens/settings.voice_ready.light.es.png",
+      "fullImageUrl": "/screens/settings.voice_ready.light.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_offer.light.es",
+      "name": "Settings — Voice: Offer Dialog",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "es",
+      "state": "voice_offer",
+      "tags": [
+        "settings",
+        "dialog"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_offer",
+      "imageUrl": "/screens/settings.voice_offer.light.es.png",
+      "fullImageUrl": "/screens/settings.voice_offer.light.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
       "id": "settings.scrolled_mid.light.es",
       "name": "Settings — Scrolled Mid",
       "screenKey": "settings",
@@ -16587,6 +17177,122 @@
       "lastSuccessSha": "c17c7daa0584",
       "lastSuccessAt": "2026-12-25T10:32:47.231Z",
       "attemptSha": "c17c7daa0584"
+    },
+    {
+      "id": "settings.voice_absent.dark.es",
+      "name": "Settings — Voice: Download",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "es",
+      "state": "voice_absent",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_absent",
+      "imageUrl": "/screens/settings.voice_absent.dark.es.png",
+      "fullImageUrl": "/screens/settings.voice_absent.dark.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_downloading.dark.es",
+      "name": "Settings — Voice: Downloading",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "es",
+      "state": "voice_downloading",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_downloading",
+      "imageUrl": "/screens/settings.voice_downloading.dark.es.png",
+      "fullImageUrl": "/screens/settings.voice_downloading.dark.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_failed.dark.es",
+      "name": "Settings — Voice: Failed",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "es",
+      "state": "voice_failed",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_failed",
+      "imageUrl": "/screens/settings.voice_failed.dark.es.png",
+      "fullImageUrl": "/screens/settings.voice_failed.dark.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_ready.dark.es",
+      "name": "Settings — Voice: Ready",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "es",
+      "state": "voice_ready",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_ready",
+      "imageUrl": "/screens/settings.voice_ready.dark.es.png",
+      "fullImageUrl": "/screens/settings.voice_ready.dark.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_offer.dark.es",
+      "name": "Settings — Voice: Offer Dialog",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "es",
+      "state": "voice_offer",
+      "tags": [
+        "settings",
+        "dialog"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_offer",
+      "imageUrl": "/screens/settings.voice_offer.dark.es.png",
+      "fullImageUrl": "/screens/settings.voice_offer.dark.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
       "id": "settings.scrolled_mid.dark.es",
@@ -19361,6 +20067,122 @@
       "attemptSha": "c17c7daa0584"
     },
     {
+      "id": "settings.voice_absent.light.de",
+      "name": "Settings — Voice: Download",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "de",
+      "state": "voice_absent",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_absent",
+      "imageUrl": "/screens/settings.voice_absent.light.de.png",
+      "fullImageUrl": "/screens/settings.voice_absent.light.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_downloading.light.de",
+      "name": "Settings — Voice: Downloading",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "de",
+      "state": "voice_downloading",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_downloading",
+      "imageUrl": "/screens/settings.voice_downloading.light.de.png",
+      "fullImageUrl": "/screens/settings.voice_downloading.light.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_failed.light.de",
+      "name": "Settings — Voice: Failed",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "de",
+      "state": "voice_failed",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_failed",
+      "imageUrl": "/screens/settings.voice_failed.light.de.png",
+      "fullImageUrl": "/screens/settings.voice_failed.light.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_ready.light.de",
+      "name": "Settings — Voice: Ready",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "de",
+      "state": "voice_ready",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_ready",
+      "imageUrl": "/screens/settings.voice_ready.light.de.png",
+      "fullImageUrl": "/screens/settings.voice_ready.light.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_offer.light.de",
+      "name": "Settings — Voice: Offer Dialog",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "de",
+      "state": "voice_offer",
+      "tags": [
+        "settings",
+        "dialog"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_offer",
+      "imageUrl": "/screens/settings.voice_offer.light.de.png",
+      "fullImageUrl": "/screens/settings.voice_offer.light.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
       "id": "settings.scrolled_mid.light.de",
       "name": "Settings — Scrolled Mid",
       "screenKey": "settings",
@@ -22131,6 +22953,122 @@
       "lastSuccessSha": "c17c7daa0584",
       "lastSuccessAt": "2026-12-25T10:37:27.515Z",
       "attemptSha": "c17c7daa0584"
+    },
+    {
+      "id": "settings.voice_absent.dark.de",
+      "name": "Settings — Voice: Download",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "de",
+      "state": "voice_absent",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_absent",
+      "imageUrl": "/screens/settings.voice_absent.dark.de.png",
+      "fullImageUrl": "/screens/settings.voice_absent.dark.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_downloading.dark.de",
+      "name": "Settings — Voice: Downloading",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "de",
+      "state": "voice_downloading",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_downloading",
+      "imageUrl": "/screens/settings.voice_downloading.dark.de.png",
+      "fullImageUrl": "/screens/settings.voice_downloading.dark.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_failed.dark.de",
+      "name": "Settings — Voice: Failed",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "de",
+      "state": "voice_failed",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_failed",
+      "imageUrl": "/screens/settings.voice_failed.dark.de.png",
+      "fullImageUrl": "/screens/settings.voice_failed.dark.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_ready.dark.de",
+      "name": "Settings — Voice: Ready",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "de",
+      "state": "voice_ready",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_ready",
+      "imageUrl": "/screens/settings.voice_ready.dark.de.png",
+      "fullImageUrl": "/screens/settings.voice_ready.dark.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_offer.dark.de",
+      "name": "Settings — Voice: Offer Dialog",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "de",
+      "state": "voice_offer",
+      "tags": [
+        "settings",
+        "dialog"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_offer",
+      "imageUrl": "/screens/settings.voice_offer.dark.de.png",
+      "fullImageUrl": "/screens/settings.voice_offer.dark.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
       "id": "settings.scrolled_mid.dark.de",
@@ -24905,6 +25843,122 @@
       "attemptSha": "c17c7daa0584"
     },
     {
+      "id": "settings.voice_absent.light.fr",
+      "name": "Settings — Voice: Download",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "fr",
+      "state": "voice_absent",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_absent",
+      "imageUrl": "/screens/settings.voice_absent.light.fr.png",
+      "fullImageUrl": "/screens/settings.voice_absent.light.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_downloading.light.fr",
+      "name": "Settings — Voice: Downloading",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "fr",
+      "state": "voice_downloading",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_downloading",
+      "imageUrl": "/screens/settings.voice_downloading.light.fr.png",
+      "fullImageUrl": "/screens/settings.voice_downloading.light.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_failed.light.fr",
+      "name": "Settings — Voice: Failed",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "fr",
+      "state": "voice_failed",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_failed",
+      "imageUrl": "/screens/settings.voice_failed.light.fr.png",
+      "fullImageUrl": "/screens/settings.voice_failed.light.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_ready.light.fr",
+      "name": "Settings — Voice: Ready",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "fr",
+      "state": "voice_ready",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_ready",
+      "imageUrl": "/screens/settings.voice_ready.light.fr.png",
+      "fullImageUrl": "/screens/settings.voice_ready.light.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_offer.light.fr",
+      "name": "Settings — Voice: Offer Dialog",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "fr",
+      "state": "voice_offer",
+      "tags": [
+        "settings",
+        "dialog"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_offer",
+      "imageUrl": "/screens/settings.voice_offer.light.fr.png",
+      "fullImageUrl": "/screens/settings.voice_offer.light.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
       "id": "settings.scrolled_mid.light.fr",
       "name": "Settings — Scrolled Mid",
       "screenKey": "settings",
@@ -27675,6 +28729,122 @@
       "lastSuccessSha": "c17c7daa0584",
       "lastSuccessAt": "2026-12-25T10:41:55.349Z",
       "attemptSha": "c17c7daa0584"
+    },
+    {
+      "id": "settings.voice_absent.dark.fr",
+      "name": "Settings — Voice: Download",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "fr",
+      "state": "voice_absent",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_absent",
+      "imageUrl": "/screens/settings.voice_absent.dark.fr.png",
+      "fullImageUrl": "/screens/settings.voice_absent.dark.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_downloading.dark.fr",
+      "name": "Settings — Voice: Downloading",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "fr",
+      "state": "voice_downloading",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_downloading",
+      "imageUrl": "/screens/settings.voice_downloading.dark.fr.png",
+      "fullImageUrl": "/screens/settings.voice_downloading.dark.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_failed.dark.fr",
+      "name": "Settings — Voice: Failed",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "fr",
+      "state": "voice_failed",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_failed",
+      "imageUrl": "/screens/settings.voice_failed.dark.fr.png",
+      "fullImageUrl": "/screens/settings.voice_failed.dark.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_ready.dark.fr",
+      "name": "Settings — Voice: Ready",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "fr",
+      "state": "voice_ready",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_ready",
+      "imageUrl": "/screens/settings.voice_ready.dark.fr.png",
+      "fullImageUrl": "/screens/settings.voice_ready.dark.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_offer.dark.fr",
+      "name": "Settings — Voice: Offer Dialog",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "fr",
+      "state": "voice_offer",
+      "tags": [
+        "settings",
+        "dialog"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_offer",
+      "imageUrl": "/screens/settings.voice_offer.dark.fr.png",
+      "fullImageUrl": "/screens/settings.voice_offer.dark.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
       "id": "settings.scrolled_mid.dark.fr",
@@ -30449,6 +31619,122 @@
       "attemptSha": "c17c7daa0584"
     },
     {
+      "id": "settings.voice_absent.light.uk",
+      "name": "Settings — Voice: Download",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "uk",
+      "state": "voice_absent",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_absent",
+      "imageUrl": "/screens/settings.voice_absent.light.uk.png",
+      "fullImageUrl": "/screens/settings.voice_absent.light.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_downloading.light.uk",
+      "name": "Settings — Voice: Downloading",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "uk",
+      "state": "voice_downloading",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_downloading",
+      "imageUrl": "/screens/settings.voice_downloading.light.uk.png",
+      "fullImageUrl": "/screens/settings.voice_downloading.light.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_failed.light.uk",
+      "name": "Settings — Voice: Failed",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "uk",
+      "state": "voice_failed",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_failed",
+      "imageUrl": "/screens/settings.voice_failed.light.uk.png",
+      "fullImageUrl": "/screens/settings.voice_failed.light.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_ready.light.uk",
+      "name": "Settings — Voice: Ready",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "uk",
+      "state": "voice_ready",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_ready",
+      "imageUrl": "/screens/settings.voice_ready.light.uk.png",
+      "fullImageUrl": "/screens/settings.voice_ready.light.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_offer.light.uk",
+      "name": "Settings — Voice: Offer Dialog",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "light",
+      "locale": "uk",
+      "state": "voice_offer",
+      "tags": [
+        "settings",
+        "dialog"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_offer",
+      "imageUrl": "/screens/settings.voice_offer.light.uk.png",
+      "fullImageUrl": "/screens/settings.voice_offer.light.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
       "id": "settings.scrolled_mid.light.uk",
       "name": "Settings — Scrolled Mid",
       "screenKey": "settings",
@@ -33219,6 +34505,122 @@
       "lastSuccessSha": "c17c7daa0584",
       "lastSuccessAt": "2026-12-25T10:46:25.433Z",
       "attemptSha": "c17c7daa0584"
+    },
+    {
+      "id": "settings.voice_absent.dark.uk",
+      "name": "Settings — Voice: Download",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "uk",
+      "state": "voice_absent",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_absent",
+      "imageUrl": "/screens/settings.voice_absent.dark.uk.png",
+      "fullImageUrl": "/screens/settings.voice_absent.dark.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_downloading.dark.uk",
+      "name": "Settings — Voice: Downloading",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "uk",
+      "state": "voice_downloading",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_downloading",
+      "imageUrl": "/screens/settings.voice_downloading.dark.uk.png",
+      "fullImageUrl": "/screens/settings.voice_downloading.dark.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_failed.dark.uk",
+      "name": "Settings — Voice: Failed",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "uk",
+      "state": "voice_failed",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_failed",
+      "imageUrl": "/screens/settings.voice_failed.dark.uk.png",
+      "fullImageUrl": "/screens/settings.voice_failed.dark.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_ready.dark.uk",
+      "name": "Settings — Voice: Ready",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "uk",
+      "state": "voice_ready",
+      "tags": [
+        "settings"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_ready",
+      "imageUrl": "/screens/settings.voice_ready.dark.uk.png",
+      "fullImageUrl": "/screens/settings.voice_ready.dark.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "settings.voice_offer.dark.uk",
+      "name": "Settings — Voice: Offer Dialog",
+      "screenKey": "settings",
+      "route": "/settings",
+      "theme": "dark",
+      "locale": "uk",
+      "state": "voice_offer",
+      "tags": [
+        "settings",
+        "dialog"
+      ],
+      "group": "Settings",
+      "compareKey": "settings|voice_offer",
+      "imageUrl": "/screens/settings.voice_offer.dark.uk.png",
+      "fullImageUrl": "/screens/settings.voice_offer.dark.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
       "id": "settings.scrolled_mid.dark.uk",
