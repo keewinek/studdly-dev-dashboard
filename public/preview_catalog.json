@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T10:18:47.129424Z",
+  "generatedAt": "2026-12-27T13:18:51.167265Z",
   "source": "studdly/lib/ui_preview/ui_preview_catalog.dart",
   "screens": [
     {
@@ -1093,6 +1093,57 @@
       "group": "Settings",
       "tags": [
         "settings"
+      ]
+    },
+    {
+      "screenKey": "settings",
+      "name": "Settings — Voice: Download",
+      "route": "/settings",
+      "state": "voice_absent",
+      "group": "Settings",
+      "tags": [
+        "settings"
+      ]
+    },
+    {
+      "screenKey": "settings",
+      "name": "Settings — Voice: Downloading",
+      "route": "/settings",
+      "state": "voice_downloading",
+      "group": "Settings",
+      "tags": [
+        "settings"
+      ]
+    },
+    {
+      "screenKey": "settings",
+      "name": "Settings — Voice: Failed",
+      "route": "/settings",
+      "state": "voice_failed",
+      "group": "Settings",
+      "tags": [
+        "settings"
+      ]
+    },
+    {
+      "screenKey": "settings",
+      "name": "Settings — Voice: Ready",
+      "route": "/settings",
+      "state": "voice_ready",
+      "group": "Settings",
+      "tags": [
+        "settings"
+      ]
+    },
+    {
+      "screenKey": "settings",
+      "name": "Settings — Voice: Offer Dialog",
+      "route": "/settings",
+      "state": "voice_offer",
+      "group": "Settings",
+      "tags": [
+        "settings",
+        "dialog"
       ]
     },
     {
