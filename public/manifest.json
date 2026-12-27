@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-27T20:50:02.900Z",
+  "generatedAt": "2026-12-27T20:52:28.539Z",
   "gitSha": "b81d99ffae5f",
   "appVersion": "preview-capture",
   "flutterPreviewBaseUrl": "/app/",
@@ -9,7 +9,7 @@
     "total": 1392,
     "failed": 0,
     "keptOld": 0,
-    "missing": 10,
+    "missing": 8,
     "stale": 0
   },
   "device": {
@@ -20725,9 +20725,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.478Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.476Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "language_picker.default.dark.de",
@@ -20750,9 +20750,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.479Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.476Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "language_picker.no_selection.dark.de",
@@ -20776,9 +20776,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.479Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.476Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "language_picker.search.dark.de",
@@ -20802,9 +20802,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.479Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.476Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "language_picker.search_empty.dark.de",
@@ -20829,9 +20829,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.479Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.476Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "language_picker.scrolled_mid.dark.de",
@@ -20855,9 +20855,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.479Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.476Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "onboarding_film.default.dark.de",
@@ -20880,9 +20880,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.479Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.476Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "onboarding_name.empty.dark.de",
@@ -20906,9 +20906,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.479Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.476Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "onboarding_name.filled.dark.de",
@@ -20931,9 +20931,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.480Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.476Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "onboarding_quiz.default.dark.de",
@@ -20956,9 +20956,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.480Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.476Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "onboarding_start.default.dark.de",
@@ -20981,9 +20981,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.480Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.476Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "home.empty.dark.de",
@@ -21007,9 +21007,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.481Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.477Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "home.ready.dark.de",
@@ -21032,9 +21032,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.481Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.477Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "home.streak.dark.de",
@@ -21057,9 +21057,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.481Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.477Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "home.listening.dark.de",
@@ -21074,15 +21074,17 @@
       ],
       "group": "Home",
       "compareKey": "home|listening",
-      "imageUrl": "/screens/home.listening.dark.de.png",
+      "imageUrl": "/screens/thumbs/home.listening.dark.de.webp",
       "fullImageUrl": "/screens/home.listening.dark.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.477Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "home.shelf.dark.de",
@@ -21105,9 +21107,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.481Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.477Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "home.intro.dark.de",
@@ -21130,9 +21132,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.481Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.477Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "home.ready_scrolled_mid.dark.de",
@@ -21156,9 +21158,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.481Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.477Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "home.ready_scrolled_bottom.dark.de",
@@ -21182,9 +21184,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.481Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.477Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "home.empty_ready.dark.de",
@@ -21208,9 +21210,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.481Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.477Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "home.partial_progress.dark.de",
@@ -21233,9 +21235,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.481Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.477Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "home.analyzing.dark.de",
@@ -21258,9 +21260,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.481Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.477Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "home.queued.dark.de",
@@ -21283,9 +21285,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.481Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.478Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "home.mixed_statuses.dark.de",
@@ -21308,9 +21310,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.481Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.478Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "home.mixed_scrolled_mid.dark.de",
@@ -21334,9 +21336,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.481Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.478Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "home.search_no_results.dark.de",
@@ -21361,9 +21363,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.481Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.478Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "home.context_menu.dark.de",
@@ -21387,9 +21389,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.481Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.478Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "home.reorder.dark.de",
@@ -21413,9 +21415,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.481Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.478Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "home.rename.dark.de",
@@ -21438,9 +21440,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.481Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.478Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "home.delete_dialog.dark.de",
@@ -21464,9 +21466,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.481Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.478Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "create_topic.empty.dark.de",
@@ -21490,9 +21492,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.482Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.478Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "create_topic.title_only.dark.de",
@@ -21515,9 +21517,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.482Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.478Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "create_topic.with_pages.dark.de",
@@ -21540,9 +21542,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.482Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.478Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "create_topic.pages_one.dark.de",
@@ -21565,9 +21567,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.482Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.479Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "create_topic.ocr.dark.de",
@@ -21590,9 +21592,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.482Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.479Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "create_topic.ocr_start.dark.de",
@@ -21615,9 +21617,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.482Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.479Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "create_topic.creating.dark.de",
@@ -21640,9 +21642,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.482Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.479Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "create_topic.pages_many_scrolled_mid.dark.de",
@@ -21666,9 +21668,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.482Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.479Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "create_topic.permission_dialog.dark.de",
@@ -21692,9 +21694,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.482Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.479Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "create_topic.suggested_title_dialog.dark.de",
@@ -21718,9 +21720,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.482Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.479Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "create_topic.add_page_sheet.dark.de",
@@ -21744,9 +21746,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.482Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.479Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "pdf_page_selector.default.dark.de",
@@ -21770,9 +21772,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.482Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.479Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "pdf_page_selector.with_selection.dark.de",
@@ -21796,9 +21798,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.482Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.479Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "topic_path.empty.dark.de",
@@ -21822,9 +21824,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.482Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.479Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "topic_path.partial.dark.de",
@@ -21847,9 +21849,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.482Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.479Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "topic_path.ready.dark.de",
@@ -21872,9 +21874,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.482Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.479Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "topic_path.expanded.dark.de",
@@ -21897,9 +21899,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.482Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.480Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "topic_path.completed_nodes.dark.de",
@@ -21922,9 +21924,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.483Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.480Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "topic_path.completed_nodes_expanded.dark.de",
@@ -21947,9 +21949,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.483Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.480Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "topic_path.analyzing_with_path.dark.de",
@@ -21972,9 +21974,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.483Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.480Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "topic_path.scrolled.dark.de",
@@ -21998,9 +22000,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.483Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.480Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "topic_path.ready_scrolled_bottom.dark.de",
@@ -22024,9 +22026,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.483Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.480Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "topic_path.mode_quiz.dark.de",
@@ -22050,9 +22052,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.483Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.480Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "topic_path.mode_flashcards.dark.de",
@@ -22076,9 +22078,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.483Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.480Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "topic_path.mode_read.dark.de",
@@ -22102,9 +22104,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.483Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.480Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "topic_path.listening.dark.de",
@@ -22120,15 +22122,17 @@
       ],
       "group": "Learning",
       "compareKey": "topic_path|listening",
-      "imageUrl": "/screens/topic_path.listening.dark.de.png",
+      "imageUrl": "/screens/thumbs/topic_path.listening.dark.de.webp",
       "fullImageUrl": "/screens/topic_path.listening.dark.de.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.480Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "topic_path.empty_content_dialog.dark.de",
@@ -22152,9 +22156,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.483Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.480Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "topic_path.share_loading.dark.de",
@@ -22178,9 +22182,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.483Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.480Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "topic_path.share_shared.dark.de",
@@ -22204,9 +22208,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.483Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.480Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "topic_path.import_confirm.dark.de",
@@ -22231,9 +22235,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.483Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.480Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "read_text.quiz_disabled.dark.de",
@@ -22256,9 +22260,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.483Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.481Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "read_text.quiz_enabled.dark.de",
@@ -22281,9 +22285,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.483Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.481Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "read_text.empty_content.dark.de",
@@ -22307,9 +22311,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.483Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.481Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "read_text.reading_aloud.dark.de",
@@ -22332,9 +22336,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.483Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.481Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "read_text.scrolled.dark.de",
@@ -22358,9 +22362,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.483Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.481Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "read_text.scrolled_bottom.dark.de",
@@ -22384,9 +22388,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.483Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.481Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "quiz.unanswered.dark.de",
@@ -22409,9 +22413,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.484Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.481Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "quiz.correct.dark.de",
@@ -22434,9 +22438,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.484Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.481Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "quiz.wrong.dark.de",
@@ -22459,9 +22463,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.484Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.481Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "quiz.lesson_done.dark.de",
@@ -22484,9 +22488,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.484Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.481Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "quiz.completed.dark.de",
@@ -22509,9 +22513,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.484Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.481Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "quiz.mid_progress.dark.de",
@@ -22534,9 +22538,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.484Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.481Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "quiz.mid_progress_wrong.dark.de",
@@ -22559,9 +22563,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.484Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.481Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "quiz.revision.dark.de",
@@ -22584,9 +22588,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.484Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.481Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "quiz.revision_wrong.dark.de",
@@ -22609,9 +22613,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.484Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.482Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "quiz.no_questions.dark.de",
@@ -22635,9 +22639,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.484Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.482Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "quiz.long_options.dark.de",
@@ -22660,9 +22664,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.484Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.482Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "quiz.long_options_scrolled_mid.dark.de",
@@ -22686,9 +22690,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.484Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.482Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_path.new.dark.de",
@@ -22712,9 +22716,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.484Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.482Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_path.halfway.dark.de",
@@ -22738,9 +22742,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.484Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.482Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_path.done.dark.de",
@@ -22764,9 +22768,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.484Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.482Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_step.text.dark.de",
@@ -22789,9 +22793,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.484Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.482Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_step.image.dark.de",
@@ -22814,9 +22818,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.484Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.482Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_step.cards.dark.de",
@@ -22839,9 +22843,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.484Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.482Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_step.callout.dark.de",
@@ -22864,9 +22868,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.485Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.482Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_step.simulation.dark.de",
@@ -22889,9 +22893,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.485Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.482Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_step.choice.dark.de",
@@ -22914,9 +22918,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.485Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.483Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_step.chat.dark.de",
@@ -22939,9 +22943,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.485Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.483Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_step.true_false.dark.de",
@@ -22964,9 +22968,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.485Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.483Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_step.deck.dark.de",
@@ -22989,9 +22993,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.485Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.483Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_step.match.dark.de",
@@ -23014,9 +23018,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.485Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.483Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_step.pick.dark.de",
@@ -23039,9 +23043,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.485Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.483Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_step.gaps.dark.de",
@@ -23064,9 +23068,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.485Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.483Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_step.order.dark.de",
@@ -23089,9 +23093,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.485Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.483Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_step.sort.dark.de",
@@ -23114,9 +23118,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.485Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.483Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_step.hotspot.dark.de",
@@ -23139,9 +23143,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.485Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.483Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_step.type_answer.dark.de",
@@ -23164,9 +23168,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.485Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.483Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_step.estimate.dark.de",
@@ -23189,9 +23193,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.485Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.483Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_step.open.dark.de",
@@ -23214,9 +23218,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.485Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.483Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_step.picture.dark.de",
@@ -23239,9 +23243,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.485Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.484Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_step.boss.dark.de",
@@ -23264,9 +23268,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.485Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.484Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_speed.default.dark.de",
@@ -23289,9 +23293,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.485Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.484Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_summary.lesson.dark.de",
@@ -23314,9 +23318,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.486Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.484Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_summary.boss_won.dark.de",
@@ -23339,9 +23343,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.486Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.484Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "course_summary.boss_lost.dark.de",
@@ -23364,9 +23368,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.486Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.484Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "settings.default.dark.de",
@@ -23389,9 +23393,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.486Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.484Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "settings.sound_muted.dark.de",
@@ -23414,9 +23418,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.486Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.484Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "settings.voice_absent.dark.de",
@@ -23439,9 +23443,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.486Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.484Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "settings.voice_downloading.dark.de",
@@ -23464,9 +23468,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.486Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.484Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "settings.voice_failed.dark.de",
@@ -23489,9 +23493,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.486Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.484Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "settings.voice_ready.dark.de",
@@ -23514,9 +23518,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.486Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.484Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "settings.voice_offer.dark.de",
@@ -23540,9 +23544,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.486Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.484Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "settings.scrolled_mid.dark.de",
@@ -23566,9 +23570,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.486Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.485Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "settings.scrolled_bottom.dark.de",
@@ -23592,9 +23596,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.486Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.485Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "logs.empty.dark.de",
@@ -23619,9 +23623,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.486Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.485Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "logs.with_entries.dark.de",
@@ -23645,9 +23649,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:34:39.486Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "b81d99ffae5f",
+      "lastSuccessAt": "2026-12-27T20:52:28.485Z",
+      "attemptSha": "b81d99ffae5f"
     },
     {
       "id": "onboarding_language.default.light.fr",
