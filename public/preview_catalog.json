@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T13:18:51.167265Z",
+  "generatedAt": "2026-12-27T20:32:33.912722Z",
   "source": "studdly/lib/ui_preview/ui_preview_catalog.dart",
   "screens": [
     {
@@ -145,6 +145,16 @@
       "name": "Home — Streak",
       "route": "/home",
       "state": "streak",
+      "group": "Home",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "screenKey": "home",
+      "name": "Home — Listening",
+      "route": "/home",
+      "state": "listening",
       "group": "Home",
       "tags": [
         "home"
@@ -566,6 +576,17 @@
       "name": "Learning Path — Mode: Read",
       "route": "/topic",
       "state": "mode_read",
+      "group": "Learning",
+      "tags": [
+        "path",
+        "read"
+      ]
+    },
+    {
+      "screenKey": "topic_path",
+      "name": "Learning Path — Listening",
+      "route": "/topic",
+      "state": "listening",
       "group": "Learning",
       "tags": [
         "path",
