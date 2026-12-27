@@ -1,15 +1,15 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-27T21:18:00.128Z",
+  "generatedAt": "2026-12-27T21:19:44.693Z",
   "gitSha": "6a99518fe8a8",
   "appVersion": "preview-capture",
   "flutterPreviewBaseUrl": "/app/",
-  "captureInProgress": true,
+  "captureInProgress": false,
   "captureSummary": {
     "total": 1152,
     "failed": 0,
     "keptOld": 0,
-    "missing": 4,
+    "missing": 0,
     "stale": 0
   },
   "device": {
@@ -26944,9 +26944,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.045Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.656Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "language_picker.default.dark.uk",
@@ -26969,9 +26969,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.045Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.656Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "language_picker.no_selection.dark.uk",
@@ -26995,9 +26995,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.045Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.657Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "language_picker.search.dark.uk",
@@ -27021,9 +27021,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.045Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.657Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "language_picker.search_empty.dark.uk",
@@ -27048,9 +27048,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.045Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.657Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "language_picker.scrolled_mid.dark.uk",
@@ -27074,9 +27074,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.045Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.657Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "onboarding_film.default.dark.uk",
@@ -27099,9 +27099,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.045Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.657Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "onboarding_name.empty.dark.uk",
@@ -27125,9 +27125,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.045Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.657Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "onboarding_name.filled.dark.uk",
@@ -27150,9 +27150,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.045Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.657Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "onboarding_quiz.default.dark.uk",
@@ -27175,9 +27175,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.045Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.657Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "onboarding_start.default.dark.uk",
@@ -27200,9 +27200,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.045Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.657Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "home.empty.dark.uk",
@@ -27226,9 +27226,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.045Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.657Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "home.ready.dark.uk",
@@ -27251,9 +27251,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.046Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.658Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "home.streak.dark.uk",
@@ -27276,9 +27276,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.046Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.658Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "home.listening.dark.uk",
@@ -27293,15 +27293,17 @@
       ],
       "group": "Home",
       "compareKey": "home|listening",
-      "imageUrl": "/screens/home.listening.dark.uk.png",
+      "imageUrl": "/screens/thumbs/home.listening.dark.uk.webp",
       "fullImageUrl": "/screens/home.listening.dark.uk.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.658Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "home.shelf.dark.uk",
@@ -27324,9 +27326,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.046Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.658Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "home.intro.dark.uk",
@@ -27349,9 +27351,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.046Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.658Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "home.ready_scrolled_mid.dark.uk",
@@ -27375,9 +27377,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.046Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.658Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "home.ready_scrolled_bottom.dark.uk",
@@ -27401,9 +27403,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.046Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.658Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "home.empty_ready.dark.uk",
@@ -27427,9 +27429,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.046Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.658Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "home.partial_progress.dark.uk",
@@ -27452,9 +27454,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.046Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.658Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "home.analyzing.dark.uk",
@@ -27477,9 +27479,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.046Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.658Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "home.queued.dark.uk",
@@ -27502,9 +27504,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.046Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.658Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "home.mixed_statuses.dark.uk",
@@ -27527,9 +27529,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.046Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.658Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "home.mixed_scrolled_mid.dark.uk",
@@ -27553,9 +27555,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.046Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.658Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "home.search_no_results.dark.uk",
@@ -27580,9 +27582,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.046Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.658Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "home.context_menu.dark.uk",
@@ -27606,9 +27608,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.046Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.659Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "home.reorder.dark.uk",
@@ -27632,9 +27634,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.046Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.659Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "home.rename.dark.uk",
@@ -27657,9 +27659,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.046Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.659Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "home.delete_dialog.dark.uk",
@@ -27683,9 +27685,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.046Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.659Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "create_topic.empty.dark.uk",
@@ -27709,9 +27711,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.046Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.659Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "create_topic.title_only.dark.uk",
@@ -27734,9 +27736,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.047Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.659Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "create_topic.with_pages.dark.uk",
@@ -27759,9 +27761,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.047Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.659Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "create_topic.pages_one.dark.uk",
@@ -27784,9 +27786,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.047Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.659Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "create_topic.ocr.dark.uk",
@@ -27809,9 +27811,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.047Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.659Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "create_topic.ocr_start.dark.uk",
@@ -27834,9 +27836,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.047Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.659Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "create_topic.creating.dark.uk",
@@ -27859,9 +27861,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.047Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.659Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "create_topic.pages_many_scrolled_mid.dark.uk",
@@ -27885,9 +27887,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.047Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.659Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "create_topic.permission_dialog.dark.uk",
@@ -27911,9 +27913,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.047Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.659Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "create_topic.suggested_title_dialog.dark.uk",
@@ -27937,9 +27939,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.047Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.659Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "create_topic.add_page_sheet.dark.uk",
@@ -27963,9 +27965,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.047Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.659Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "pdf_page_selector.default.dark.uk",
@@ -27989,9 +27991,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.047Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.659Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "pdf_page_selector.with_selection.dark.uk",
@@ -28015,9 +28017,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.047Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.659Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "topic_path.empty.dark.uk",
@@ -28041,9 +28043,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.047Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.660Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "topic_path.partial.dark.uk",
@@ -28066,9 +28068,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.047Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.660Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "topic_path.ready.dark.uk",
@@ -28091,9 +28093,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.047Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.660Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "topic_path.completed_nodes.dark.uk",
@@ -28116,9 +28118,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.047Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.660Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "topic_path.analyzing_with_path.dark.uk",
@@ -28141,9 +28143,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.048Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.660Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "topic_path.mode_quiz.dark.uk",
@@ -28167,9 +28169,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.048Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.660Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "topic_path.mode_flashcards.dark.uk",
@@ -28193,9 +28195,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.048Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.660Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "topic_path.mode_read.dark.uk",
@@ -28219,9 +28221,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.048Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.660Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "topic_path.listening.dark.uk",
@@ -28237,15 +28239,17 @@
       ],
       "group": "Learning",
       "compareKey": "topic_path|listening",
-      "imageUrl": "/screens/topic_path.listening.dark.uk.png",
+      "imageUrl": "/screens/thumbs/topic_path.listening.dark.uk.webp",
       "fullImageUrl": "/screens/topic_path.listening.dark.uk.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.660Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "topic_path.empty_content_dialog.dark.uk",
@@ -28269,9 +28273,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.048Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.660Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "topic_path.share_loading.dark.uk",
@@ -28295,9 +28299,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.048Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.660Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "topic_path.share_shared.dark.uk",
@@ -28321,9 +28325,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.048Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.660Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "topic_path.import_confirm.dark.uk",
@@ -28348,9 +28352,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.048Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.660Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_path.new.dark.uk",
@@ -28374,9 +28378,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.049Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.660Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_path.halfway.dark.uk",
@@ -28400,9 +28404,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.049Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.660Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_path.done.dark.uk",
@@ -28426,9 +28430,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.049Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.661Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_step.text.dark.uk",
@@ -28451,9 +28455,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.049Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.661Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_step.ai_text.dark.uk",
@@ -28468,15 +28472,17 @@
       ],
       "group": "Course",
       "compareKey": "course_step|ai_text",
-      "imageUrl": "/screens/course_step.ai_text.dark.uk.png",
+      "imageUrl": "/screens/thumbs/course_step.ai_text.dark.uk.webp",
       "fullImageUrl": "/screens/course_step.ai_text.dark.uk.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.661Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_step.image.dark.uk",
@@ -28499,9 +28505,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.049Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.661Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_step.cards.dark.uk",
@@ -28524,9 +28530,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.049Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.661Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_step.callout.dark.uk",
@@ -28549,9 +28555,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.049Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.661Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_step.simulation.dark.uk",
@@ -28574,9 +28580,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.050Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.661Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_step.choice.dark.uk",
@@ -28599,9 +28605,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.050Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.661Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_step.chat.dark.uk",
@@ -28624,9 +28630,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.050Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.661Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_step.true_false.dark.uk",
@@ -28649,9 +28655,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.050Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.661Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_step.deck.dark.uk",
@@ -28674,9 +28680,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.050Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.661Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_step.match.dark.uk",
@@ -28699,9 +28705,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.050Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.661Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_step.pick.dark.uk",
@@ -28724,9 +28730,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.050Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.661Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_step.gaps.dark.uk",
@@ -28749,9 +28755,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.050Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.661Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_step.order.dark.uk",
@@ -28774,9 +28780,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.050Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.661Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_step.sort.dark.uk",
@@ -28799,9 +28805,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.050Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.661Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_step.hotspot.dark.uk",
@@ -28824,9 +28830,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.050Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.661Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_step.type_answer.dark.uk",
@@ -28849,9 +28855,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.050Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.662Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_step.estimate.dark.uk",
@@ -28874,9 +28880,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.050Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.662Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_step.open.dark.uk",
@@ -28899,9 +28905,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.050Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.662Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_step.picture.dark.uk",
@@ -28924,9 +28930,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.050Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.662Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_step.boss.dark.uk",
@@ -28949,9 +28955,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.050Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.662Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_speed.default.dark.uk",
@@ -28974,9 +28980,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.050Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.662Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_summary.topic_done.dark.uk",
@@ -28991,15 +28997,17 @@
       ],
       "group": "Course",
       "compareKey": "course_summary|topic_done",
-      "imageUrl": "/screens/course_summary.topic_done.dark.uk.png",
+      "imageUrl": "/screens/thumbs/course_summary.topic_done.dark.uk.webp",
       "fullImageUrl": "/screens/course_summary.topic_done.dark.uk.png",
       "size": {
         "width": 390,
         "height": 844
       },
       "stale": false,
-      "missing": true,
-      "captureError": "no screenshot yet"
+      "missing": false,
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.662Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_summary.lesson.dark.uk",
@@ -29022,9 +29030,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.050Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.662Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_summary.boss_won.dark.uk",
@@ -29047,9 +29055,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.051Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.662Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "course_summary.boss_lost.dark.uk",
@@ -29072,9 +29080,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.051Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.662Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "settings.default.dark.uk",
@@ -29097,9 +29105,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.051Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.662Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "settings.sound_muted.dark.uk",
@@ -29122,9 +29130,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.051Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.662Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "settings.voice_absent.dark.uk",
@@ -29147,9 +29155,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.051Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.662Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "settings.voice_downloading.dark.uk",
@@ -29172,9 +29180,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.051Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.662Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "settings.voice_failed.dark.uk",
@@ -29197,9 +29205,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.051Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.662Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "settings.voice_ready.dark.uk",
@@ -29222,9 +29230,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.051Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.662Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "settings.voice_offer.dark.uk",
@@ -29248,9 +29256,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.051Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.662Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "settings.scrolled_mid.dark.uk",
@@ -29274,9 +29282,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.051Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.663Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "settings.scrolled_bottom.dark.uk",
@@ -29300,9 +29308,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.051Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.663Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "logs.empty.dark.uk",
@@ -29327,9 +29335,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.051Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.663Z",
+      "attemptSha": "6a99518fe8a8"
     },
     {
       "id": "logs.with_entries.dark.uk",
@@ -29353,9 +29361,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "000a8f49037f",
-      "lastSuccessAt": "2026-12-27T13:42:21.051Z",
-      "attemptSha": "000a8f49037f"
+      "lastSuccessSha": "6a99518fe8a8",
+      "lastSuccessAt": "2026-12-27T21:19:44.663Z",
+      "attemptSha": "6a99518fe8a8"
     }
   ]
 }
