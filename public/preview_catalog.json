@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T20:58:24.022516Z",
+  "generatedAt": "2026-12-28T11:08:40.682483Z",
   "source": "studdly/lib/ui_preview/ui_preview_catalog.dart",
   "screens": [
     {
@@ -824,6 +824,156 @@
       "name": "Course Lesson — Questions About a Picture",
       "route": "/course-lesson",
       "state": "picture",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Type the Result",
+      "route": "/course-lesson",
+      "state": "number",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Type the Words",
+      "route": "/course-lesson",
+      "state": "words",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Dictation",
+      "route": "/course-lesson",
+      "state": "dictation",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Build a Sentence",
+      "route": "/course-lesson",
+      "state": "build",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Mark in the Text",
+      "route": "/course-lesson",
+      "state": "highlight",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Find the Mistake",
+      "route": "/course-lesson",
+      "state": "find_error",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Name the Things",
+      "route": "/course-lesson",
+      "state": "label",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Map of Poland",
+      "route": "/course-lesson",
+      "state": "map",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Map of Europe",
+      "route": "/course-lesson",
+      "state": "map_europe",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Timeline",
+      "route": "/course-lesson",
+      "state": "timeline",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Experiment: Circuit",
+      "route": "/course-lesson",
+      "state": "circuit",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Experiment: Car",
+      "route": "/course-lesson",
+      "state": "motion",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Experiment: Wave",
+      "route": "/course-lesson",
+      "state": "wave",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Experiment: Seesaw",
+      "route": "/course-lesson",
+      "state": "lever",
+      "group": "Course",
+      "tags": [
+        "course"
+      ]
+    },
+    {
+      "screenKey": "course_step",
+      "name": "Course Lesson — Experiment: Graph",
+      "route": "/course-lesson",
+      "state": "graph",
       "group": "Course",
       "tags": [
         "course"
