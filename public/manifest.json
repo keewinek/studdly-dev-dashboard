@@ -1,15 +1,15 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-27T21:19:44.693Z",
-  "gitSha": "6a99518fe8a8",
+  "generatedAt": "2026-12-28T11:11:23.848Z",
+  "gitSha": "7ded37a0e0e6",
   "appVersion": "preview-capture",
   "flutterPreviewBaseUrl": "/app/",
-  "captureInProgress": false,
+  "captureInProgress": true,
   "captureSummary": {
-    "total": 1152,
+    "total": 1332,
     "failed": 0,
     "keptOld": 0,
-    "missing": 0,
+    "missing": 165,
     "stale": 0
   },
   "device": {
@@ -82,9 +82,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.940Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.786Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "language_picker.default.light.en",
@@ -107,9 +107,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.940Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.787Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "language_picker.no_selection.light.en",
@@ -133,9 +133,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.941Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.787Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "language_picker.search.light.en",
@@ -159,9 +159,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.941Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.787Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "language_picker.search_empty.light.en",
@@ -186,9 +186,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.941Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.787Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "language_picker.scrolled_mid.light.en",
@@ -212,9 +212,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.941Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.787Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "onboarding_film.default.light.en",
@@ -237,9 +237,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.941Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.787Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "onboarding_name.empty.light.en",
@@ -263,9 +263,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.941Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.787Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "onboarding_name.filled.light.en",
@@ -288,9 +288,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.941Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.787Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "onboarding_quiz.default.light.en",
@@ -313,9 +313,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.941Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.787Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "onboarding_start.default.light.en",
@@ -338,9 +338,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.941Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.788Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "home.empty.light.en",
@@ -364,9 +364,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.941Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.788Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "home.ready.light.en",
@@ -389,9 +389,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.941Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.788Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "home.streak.light.en",
@@ -414,9 +414,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.941Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.788Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "home.listening.light.en",
@@ -439,9 +439,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.941Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.788Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "home.shelf.light.en",
@@ -464,9 +464,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.942Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.788Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "home.intro.light.en",
@@ -489,9 +489,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.942Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.788Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "home.ready_scrolled_mid.light.en",
@@ -515,9 +515,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.942Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.788Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "home.ready_scrolled_bottom.light.en",
@@ -541,9 +541,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.942Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.788Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "home.empty_ready.light.en",
@@ -567,9 +567,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.942Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.788Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "home.partial_progress.light.en",
@@ -592,9 +592,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.942Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.788Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "home.analyzing.light.en",
@@ -617,9 +617,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.942Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.788Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "home.queued.light.en",
@@ -642,9 +642,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.942Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.788Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "home.mixed_statuses.light.en",
@@ -667,9 +667,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.942Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.789Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "home.mixed_scrolled_mid.light.en",
@@ -693,9 +693,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.942Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.789Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "home.search_no_results.light.en",
@@ -720,9 +720,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.942Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.789Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "home.context_menu.light.en",
@@ -746,9 +746,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.942Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.789Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "home.reorder.light.en",
@@ -772,9 +772,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.942Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.789Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "home.rename.light.en",
@@ -797,9 +797,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.942Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.789Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "home.delete_dialog.light.en",
@@ -823,9 +823,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.942Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.789Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "create_topic.empty.light.en",
@@ -849,9 +849,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.943Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.789Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "create_topic.title_only.light.en",
@@ -874,9 +874,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.943Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.789Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "create_topic.with_pages.light.en",
@@ -899,9 +899,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.943Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.789Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "create_topic.pages_one.light.en",
@@ -924,9 +924,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.943Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.789Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "create_topic.ocr.light.en",
@@ -949,9 +949,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.943Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.789Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "create_topic.ocr_start.light.en",
@@ -974,9 +974,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.943Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.789Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "create_topic.creating.light.en",
@@ -999,9 +999,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.943Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.789Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "create_topic.pages_many_scrolled_mid.light.en",
@@ -1025,9 +1025,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.943Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.789Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "create_topic.permission_dialog.light.en",
@@ -1051,9 +1051,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.943Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.789Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "create_topic.suggested_title_dialog.light.en",
@@ -1077,9 +1077,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.943Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.789Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "create_topic.add_page_sheet.light.en",
@@ -1103,9 +1103,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.943Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.789Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "pdf_page_selector.default.light.en",
@@ -1129,9 +1129,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.943Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.790Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "pdf_page_selector.with_selection.light.en",
@@ -1155,9 +1155,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.943Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.790Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "topic_path.empty.light.en",
@@ -1181,9 +1181,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.943Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.790Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "topic_path.partial.light.en",
@@ -1206,9 +1206,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.943Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.790Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "topic_path.ready.light.en",
@@ -1231,9 +1231,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.944Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.790Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "topic_path.completed_nodes.light.en",
@@ -1256,9 +1256,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.944Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.790Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "topic_path.analyzing_with_path.light.en",
@@ -1281,9 +1281,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.944Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.790Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "topic_path.mode_quiz.light.en",
@@ -1307,9 +1307,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.944Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.790Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "topic_path.mode_flashcards.light.en",
@@ -1333,9 +1333,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.944Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.790Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "topic_path.mode_read.light.en",
@@ -1359,9 +1359,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.944Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.790Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "topic_path.listening.light.en",
@@ -1385,9 +1385,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.944Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.790Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "topic_path.empty_content_dialog.light.en",
@@ -1411,9 +1411,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.944Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.790Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "topic_path.share_loading.light.en",
@@ -1437,9 +1437,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.944Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.790Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "topic_path.share_shared.light.en",
@@ -1463,9 +1463,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.944Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.790Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "topic_path.import_confirm.light.en",
@@ -1490,9 +1490,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.944Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.790Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_path.new.light.en",
@@ -1516,9 +1516,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.944Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.790Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_path.halfway.light.en",
@@ -1542,9 +1542,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.944Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.790Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_path.done.light.en",
@@ -1568,9 +1568,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.944Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.790Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_step.text.light.en",
@@ -1593,9 +1593,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.944Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.791Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_step.ai_text.light.en",
@@ -1618,9 +1618,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.944Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.791Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_step.image.light.en",
@@ -1643,9 +1643,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.944Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.791Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_step.cards.light.en",
@@ -1668,9 +1668,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.944Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.791Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_step.callout.light.en",
@@ -1693,9 +1693,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.945Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.791Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_step.simulation.light.en",
@@ -1718,9 +1718,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.945Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.791Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_step.choice.light.en",
@@ -1743,9 +1743,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.945Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.791Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_step.chat.light.en",
@@ -1768,9 +1768,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.945Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.791Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_step.true_false.light.en",
@@ -1793,9 +1793,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.945Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.791Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_step.deck.light.en",
@@ -1818,9 +1818,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.945Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.791Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_step.match.light.en",
@@ -1843,9 +1843,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.945Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.791Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_step.pick.light.en",
@@ -1868,9 +1868,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.945Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.791Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_step.gaps.light.en",
@@ -1893,9 +1893,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.945Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.791Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_step.order.light.en",
@@ -1918,9 +1918,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.945Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.791Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_step.sort.light.en",
@@ -1943,9 +1943,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.945Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.791Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_step.hotspot.light.en",
@@ -1968,9 +1968,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.945Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.791Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_step.type_answer.light.en",
@@ -1993,9 +1993,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.945Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.791Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_step.estimate.light.en",
@@ -2018,9 +2018,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.945Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.791Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_step.open.light.en",
@@ -2043,9 +2043,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.945Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.792Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_step.picture.light.en",
@@ -2068,9 +2068,384 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.945Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.792Z",
+      "attemptSha": "7ded37a0e0e6"
+    },
+    {
+      "id": "course_step.number.light.en",
+      "name": "Course Lesson — Type the Result",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "en",
+      "state": "number",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|number",
+      "imageUrl": "/screens/thumbs/course_step.number.light.en.webp",
+      "fullImageUrl": "/screens/course_step.number.light.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": false,
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.792Z",
+      "attemptSha": "7ded37a0e0e6"
+    },
+    {
+      "id": "course_step.words.light.en",
+      "name": "Course Lesson — Type the Words",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "en",
+      "state": "words",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|words",
+      "imageUrl": "/screens/thumbs/course_step.words.light.en.webp",
+      "fullImageUrl": "/screens/course_step.words.light.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": false,
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.792Z",
+      "attemptSha": "7ded37a0e0e6"
+    },
+    {
+      "id": "course_step.dictation.light.en",
+      "name": "Course Lesson — Dictation",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "en",
+      "state": "dictation",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|dictation",
+      "imageUrl": "/screens/thumbs/course_step.dictation.light.en.webp",
+      "fullImageUrl": "/screens/course_step.dictation.light.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": false,
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.792Z",
+      "attemptSha": "7ded37a0e0e6"
+    },
+    {
+      "id": "course_step.build.light.en",
+      "name": "Course Lesson — Build a Sentence",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "en",
+      "state": "build",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|build",
+      "imageUrl": "/screens/thumbs/course_step.build.light.en.webp",
+      "fullImageUrl": "/screens/course_step.build.light.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": false,
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.792Z",
+      "attemptSha": "7ded37a0e0e6"
+    },
+    {
+      "id": "course_step.highlight.light.en",
+      "name": "Course Lesson — Mark in the Text",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "en",
+      "state": "highlight",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|highlight",
+      "imageUrl": "/screens/thumbs/course_step.highlight.light.en.webp",
+      "fullImageUrl": "/screens/course_step.highlight.light.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": false,
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.792Z",
+      "attemptSha": "7ded37a0e0e6"
+    },
+    {
+      "id": "course_step.find_error.light.en",
+      "name": "Course Lesson — Find the Mistake",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "en",
+      "state": "find_error",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|find_error",
+      "imageUrl": "/screens/thumbs/course_step.find_error.light.en.webp",
+      "fullImageUrl": "/screens/course_step.find_error.light.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": false,
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.792Z",
+      "attemptSha": "7ded37a0e0e6"
+    },
+    {
+      "id": "course_step.label.light.en",
+      "name": "Course Lesson — Name the Things",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "en",
+      "state": "label",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|label",
+      "imageUrl": "/screens/thumbs/course_step.label.light.en.webp",
+      "fullImageUrl": "/screens/course_step.label.light.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": false,
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.792Z",
+      "attemptSha": "7ded37a0e0e6"
+    },
+    {
+      "id": "course_step.map.light.en",
+      "name": "Course Lesson — Map of Poland",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "en",
+      "state": "map",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|map",
+      "imageUrl": "/screens/thumbs/course_step.map.light.en.webp",
+      "fullImageUrl": "/screens/course_step.map.light.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": false,
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.792Z",
+      "attemptSha": "7ded37a0e0e6"
+    },
+    {
+      "id": "course_step.map_europe.light.en",
+      "name": "Course Lesson — Map of Europe",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "en",
+      "state": "map_europe",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|map_europe",
+      "imageUrl": "/screens/thumbs/course_step.map_europe.light.en.webp",
+      "fullImageUrl": "/screens/course_step.map_europe.light.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": false,
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.792Z",
+      "attemptSha": "7ded37a0e0e6"
+    },
+    {
+      "id": "course_step.timeline.light.en",
+      "name": "Course Lesson — Timeline",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "en",
+      "state": "timeline",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|timeline",
+      "imageUrl": "/screens/thumbs/course_step.timeline.light.en.webp",
+      "fullImageUrl": "/screens/course_step.timeline.light.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": false,
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.792Z",
+      "attemptSha": "7ded37a0e0e6"
+    },
+    {
+      "id": "course_step.circuit.light.en",
+      "name": "Course Lesson — Experiment: Circuit",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "en",
+      "state": "circuit",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|circuit",
+      "imageUrl": "/screens/thumbs/course_step.circuit.light.en.webp",
+      "fullImageUrl": "/screens/course_step.circuit.light.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": false,
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.792Z",
+      "attemptSha": "7ded37a0e0e6"
+    },
+    {
+      "id": "course_step.motion.light.en",
+      "name": "Course Lesson — Experiment: Car",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "en",
+      "state": "motion",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|motion",
+      "imageUrl": "/screens/thumbs/course_step.motion.light.en.webp",
+      "fullImageUrl": "/screens/course_step.motion.light.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": false,
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.792Z",
+      "attemptSha": "7ded37a0e0e6"
+    },
+    {
+      "id": "course_step.wave.light.en",
+      "name": "Course Lesson — Experiment: Wave",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "en",
+      "state": "wave",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|wave",
+      "imageUrl": "/screens/thumbs/course_step.wave.light.en.webp",
+      "fullImageUrl": "/screens/course_step.wave.light.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": false,
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.792Z",
+      "attemptSha": "7ded37a0e0e6"
+    },
+    {
+      "id": "course_step.lever.light.en",
+      "name": "Course Lesson — Experiment: Seesaw",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "en",
+      "state": "lever",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|lever",
+      "imageUrl": "/screens/thumbs/course_step.lever.light.en.webp",
+      "fullImageUrl": "/screens/course_step.lever.light.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": false,
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.792Z",
+      "attemptSha": "7ded37a0e0e6"
+    },
+    {
+      "id": "course_step.graph.light.en",
+      "name": "Course Lesson — Experiment: Graph",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "en",
+      "state": "graph",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|graph",
+      "imageUrl": "/screens/thumbs/course_step.graph.light.en.webp",
+      "fullImageUrl": "/screens/course_step.graph.light.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": false,
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.792Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_step.boss.light.en",
@@ -2093,9 +2468,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.945Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.792Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_speed.default.light.en",
@@ -2118,9 +2493,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.945Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.793Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_summary.topic_done.light.en",
@@ -2143,9 +2518,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.946Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.793Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_summary.lesson.light.en",
@@ -2168,9 +2543,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.946Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.793Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_summary.boss_won.light.en",
@@ -2193,9 +2568,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.946Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.793Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "course_summary.boss_lost.light.en",
@@ -2218,9 +2593,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.946Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.793Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "settings.default.light.en",
@@ -2243,9 +2618,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.946Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.793Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "settings.sound_muted.light.en",
@@ -2268,9 +2643,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.946Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.793Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "settings.voice_absent.light.en",
@@ -2293,9 +2668,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.946Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.793Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "settings.voice_downloading.light.en",
@@ -2318,9 +2693,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.946Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.793Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "settings.voice_failed.light.en",
@@ -2343,9 +2718,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.946Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.793Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "settings.voice_ready.light.en",
@@ -2368,9 +2743,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.946Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.793Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "settings.voice_offer.light.en",
@@ -2394,9 +2769,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.946Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.793Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "settings.scrolled_mid.light.en",
@@ -2420,9 +2795,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.946Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.793Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "settings.scrolled_bottom.light.en",
@@ -2446,9 +2821,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.946Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.793Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "logs.empty.light.en",
@@ -2473,9 +2848,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.946Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.793Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "logs.with_entries.light.en",
@@ -2499,9 +2874,9 @@
       },
       "stale": false,
       "missing": false,
-      "lastSuccessSha": "6a99518fe8a8",
-      "lastSuccessAt": "2026-12-27T21:00:31.946Z",
-      "attemptSha": "6a99518fe8a8"
+      "lastSuccessSha": "7ded37a0e0e6",
+      "lastSuccessAt": "2026-12-28T11:11:23.793Z",
+      "attemptSha": "7ded37a0e0e6"
     },
     {
       "id": "onboarding_language.default.dark.en",
@@ -4513,6 +4888,351 @@
       "lastSuccessSha": "6a99518fe8a8",
       "lastSuccessAt": "2026-12-27T21:02:15.865Z",
       "attemptSha": "6a99518fe8a8"
+    },
+    {
+      "id": "course_step.number.dark.en",
+      "name": "Course Lesson — Type the Result",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "en",
+      "state": "number",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|number",
+      "imageUrl": "/screens/course_step.number.dark.en.png",
+      "fullImageUrl": "/screens/course_step.number.dark.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.words.dark.en",
+      "name": "Course Lesson — Type the Words",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "en",
+      "state": "words",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|words",
+      "imageUrl": "/screens/course_step.words.dark.en.png",
+      "fullImageUrl": "/screens/course_step.words.dark.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.dictation.dark.en",
+      "name": "Course Lesson — Dictation",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "en",
+      "state": "dictation",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|dictation",
+      "imageUrl": "/screens/course_step.dictation.dark.en.png",
+      "fullImageUrl": "/screens/course_step.dictation.dark.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.build.dark.en",
+      "name": "Course Lesson — Build a Sentence",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "en",
+      "state": "build",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|build",
+      "imageUrl": "/screens/course_step.build.dark.en.png",
+      "fullImageUrl": "/screens/course_step.build.dark.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.highlight.dark.en",
+      "name": "Course Lesson — Mark in the Text",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "en",
+      "state": "highlight",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|highlight",
+      "imageUrl": "/screens/course_step.highlight.dark.en.png",
+      "fullImageUrl": "/screens/course_step.highlight.dark.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.find_error.dark.en",
+      "name": "Course Lesson — Find the Mistake",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "en",
+      "state": "find_error",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|find_error",
+      "imageUrl": "/screens/course_step.find_error.dark.en.png",
+      "fullImageUrl": "/screens/course_step.find_error.dark.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.label.dark.en",
+      "name": "Course Lesson — Name the Things",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "en",
+      "state": "label",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|label",
+      "imageUrl": "/screens/course_step.label.dark.en.png",
+      "fullImageUrl": "/screens/course_step.label.dark.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.map.dark.en",
+      "name": "Course Lesson — Map of Poland",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "en",
+      "state": "map",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|map",
+      "imageUrl": "/screens/course_step.map.dark.en.png",
+      "fullImageUrl": "/screens/course_step.map.dark.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.map_europe.dark.en",
+      "name": "Course Lesson — Map of Europe",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "en",
+      "state": "map_europe",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|map_europe",
+      "imageUrl": "/screens/course_step.map_europe.dark.en.png",
+      "fullImageUrl": "/screens/course_step.map_europe.dark.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.timeline.dark.en",
+      "name": "Course Lesson — Timeline",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "en",
+      "state": "timeline",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|timeline",
+      "imageUrl": "/screens/course_step.timeline.dark.en.png",
+      "fullImageUrl": "/screens/course_step.timeline.dark.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.circuit.dark.en",
+      "name": "Course Lesson — Experiment: Circuit",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "en",
+      "state": "circuit",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|circuit",
+      "imageUrl": "/screens/course_step.circuit.dark.en.png",
+      "fullImageUrl": "/screens/course_step.circuit.dark.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.motion.dark.en",
+      "name": "Course Lesson — Experiment: Car",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "en",
+      "state": "motion",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|motion",
+      "imageUrl": "/screens/course_step.motion.dark.en.png",
+      "fullImageUrl": "/screens/course_step.motion.dark.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.wave.dark.en",
+      "name": "Course Lesson — Experiment: Wave",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "en",
+      "state": "wave",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|wave",
+      "imageUrl": "/screens/course_step.wave.dark.en.png",
+      "fullImageUrl": "/screens/course_step.wave.dark.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.lever.dark.en",
+      "name": "Course Lesson — Experiment: Seesaw",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "en",
+      "state": "lever",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|lever",
+      "imageUrl": "/screens/course_step.lever.dark.en.png",
+      "fullImageUrl": "/screens/course_step.lever.dark.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.graph.dark.en",
+      "name": "Course Lesson — Experiment: Graph",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "en",
+      "state": "graph",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|graph",
+      "imageUrl": "/screens/course_step.graph.dark.en.png",
+      "fullImageUrl": "/screens/course_step.graph.dark.en.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
       "id": "course_step.boss.dark.en",
@@ -6957,6 +7677,351 @@
       "attemptSha": "6a99518fe8a8"
     },
     {
+      "id": "course_step.number.light.pl",
+      "name": "Course Lesson — Type the Result",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "pl",
+      "state": "number",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|number",
+      "imageUrl": "/screens/course_step.number.light.pl.png",
+      "fullImageUrl": "/screens/course_step.number.light.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.words.light.pl",
+      "name": "Course Lesson — Type the Words",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "pl",
+      "state": "words",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|words",
+      "imageUrl": "/screens/course_step.words.light.pl.png",
+      "fullImageUrl": "/screens/course_step.words.light.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.dictation.light.pl",
+      "name": "Course Lesson — Dictation",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "pl",
+      "state": "dictation",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|dictation",
+      "imageUrl": "/screens/course_step.dictation.light.pl.png",
+      "fullImageUrl": "/screens/course_step.dictation.light.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.build.light.pl",
+      "name": "Course Lesson — Build a Sentence",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "pl",
+      "state": "build",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|build",
+      "imageUrl": "/screens/course_step.build.light.pl.png",
+      "fullImageUrl": "/screens/course_step.build.light.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.highlight.light.pl",
+      "name": "Course Lesson — Mark in the Text",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "pl",
+      "state": "highlight",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|highlight",
+      "imageUrl": "/screens/course_step.highlight.light.pl.png",
+      "fullImageUrl": "/screens/course_step.highlight.light.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.find_error.light.pl",
+      "name": "Course Lesson — Find the Mistake",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "pl",
+      "state": "find_error",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|find_error",
+      "imageUrl": "/screens/course_step.find_error.light.pl.png",
+      "fullImageUrl": "/screens/course_step.find_error.light.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.label.light.pl",
+      "name": "Course Lesson — Name the Things",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "pl",
+      "state": "label",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|label",
+      "imageUrl": "/screens/course_step.label.light.pl.png",
+      "fullImageUrl": "/screens/course_step.label.light.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.map.light.pl",
+      "name": "Course Lesson — Map of Poland",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "pl",
+      "state": "map",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|map",
+      "imageUrl": "/screens/course_step.map.light.pl.png",
+      "fullImageUrl": "/screens/course_step.map.light.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.map_europe.light.pl",
+      "name": "Course Lesson — Map of Europe",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "pl",
+      "state": "map_europe",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|map_europe",
+      "imageUrl": "/screens/course_step.map_europe.light.pl.png",
+      "fullImageUrl": "/screens/course_step.map_europe.light.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.timeline.light.pl",
+      "name": "Course Lesson — Timeline",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "pl",
+      "state": "timeline",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|timeline",
+      "imageUrl": "/screens/course_step.timeline.light.pl.png",
+      "fullImageUrl": "/screens/course_step.timeline.light.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.circuit.light.pl",
+      "name": "Course Lesson — Experiment: Circuit",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "pl",
+      "state": "circuit",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|circuit",
+      "imageUrl": "/screens/course_step.circuit.light.pl.png",
+      "fullImageUrl": "/screens/course_step.circuit.light.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.motion.light.pl",
+      "name": "Course Lesson — Experiment: Car",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "pl",
+      "state": "motion",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|motion",
+      "imageUrl": "/screens/course_step.motion.light.pl.png",
+      "fullImageUrl": "/screens/course_step.motion.light.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.wave.light.pl",
+      "name": "Course Lesson — Experiment: Wave",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "pl",
+      "state": "wave",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|wave",
+      "imageUrl": "/screens/course_step.wave.light.pl.png",
+      "fullImageUrl": "/screens/course_step.wave.light.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.lever.light.pl",
+      "name": "Course Lesson — Experiment: Seesaw",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "pl",
+      "state": "lever",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|lever",
+      "imageUrl": "/screens/course_step.lever.light.pl.png",
+      "fullImageUrl": "/screens/course_step.lever.light.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.graph.light.pl",
+      "name": "Course Lesson — Experiment: Graph",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "pl",
+      "state": "graph",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|graph",
+      "imageUrl": "/screens/course_step.graph.light.pl.png",
+      "fullImageUrl": "/screens/course_step.graph.light.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
       "id": "course_step.boss.light.pl",
       "name": "Course Lesson — Boss Fight",
       "screenKey": "course_step",
@@ -9397,6 +10462,351 @@
       "lastSuccessSha": "6a99518fe8a8",
       "lastSuccessAt": "2026-12-27T21:05:45.475Z",
       "attemptSha": "6a99518fe8a8"
+    },
+    {
+      "id": "course_step.number.dark.pl",
+      "name": "Course Lesson — Type the Result",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "pl",
+      "state": "number",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|number",
+      "imageUrl": "/screens/course_step.number.dark.pl.png",
+      "fullImageUrl": "/screens/course_step.number.dark.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.words.dark.pl",
+      "name": "Course Lesson — Type the Words",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "pl",
+      "state": "words",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|words",
+      "imageUrl": "/screens/course_step.words.dark.pl.png",
+      "fullImageUrl": "/screens/course_step.words.dark.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.dictation.dark.pl",
+      "name": "Course Lesson — Dictation",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "pl",
+      "state": "dictation",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|dictation",
+      "imageUrl": "/screens/course_step.dictation.dark.pl.png",
+      "fullImageUrl": "/screens/course_step.dictation.dark.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.build.dark.pl",
+      "name": "Course Lesson — Build a Sentence",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "pl",
+      "state": "build",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|build",
+      "imageUrl": "/screens/course_step.build.dark.pl.png",
+      "fullImageUrl": "/screens/course_step.build.dark.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.highlight.dark.pl",
+      "name": "Course Lesson — Mark in the Text",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "pl",
+      "state": "highlight",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|highlight",
+      "imageUrl": "/screens/course_step.highlight.dark.pl.png",
+      "fullImageUrl": "/screens/course_step.highlight.dark.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.find_error.dark.pl",
+      "name": "Course Lesson — Find the Mistake",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "pl",
+      "state": "find_error",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|find_error",
+      "imageUrl": "/screens/course_step.find_error.dark.pl.png",
+      "fullImageUrl": "/screens/course_step.find_error.dark.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.label.dark.pl",
+      "name": "Course Lesson — Name the Things",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "pl",
+      "state": "label",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|label",
+      "imageUrl": "/screens/course_step.label.dark.pl.png",
+      "fullImageUrl": "/screens/course_step.label.dark.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.map.dark.pl",
+      "name": "Course Lesson — Map of Poland",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "pl",
+      "state": "map",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|map",
+      "imageUrl": "/screens/course_step.map.dark.pl.png",
+      "fullImageUrl": "/screens/course_step.map.dark.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.map_europe.dark.pl",
+      "name": "Course Lesson — Map of Europe",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "pl",
+      "state": "map_europe",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|map_europe",
+      "imageUrl": "/screens/course_step.map_europe.dark.pl.png",
+      "fullImageUrl": "/screens/course_step.map_europe.dark.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.timeline.dark.pl",
+      "name": "Course Lesson — Timeline",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "pl",
+      "state": "timeline",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|timeline",
+      "imageUrl": "/screens/course_step.timeline.dark.pl.png",
+      "fullImageUrl": "/screens/course_step.timeline.dark.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.circuit.dark.pl",
+      "name": "Course Lesson — Experiment: Circuit",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "pl",
+      "state": "circuit",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|circuit",
+      "imageUrl": "/screens/course_step.circuit.dark.pl.png",
+      "fullImageUrl": "/screens/course_step.circuit.dark.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.motion.dark.pl",
+      "name": "Course Lesson — Experiment: Car",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "pl",
+      "state": "motion",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|motion",
+      "imageUrl": "/screens/course_step.motion.dark.pl.png",
+      "fullImageUrl": "/screens/course_step.motion.dark.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.wave.dark.pl",
+      "name": "Course Lesson — Experiment: Wave",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "pl",
+      "state": "wave",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|wave",
+      "imageUrl": "/screens/course_step.wave.dark.pl.png",
+      "fullImageUrl": "/screens/course_step.wave.dark.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.lever.dark.pl",
+      "name": "Course Lesson — Experiment: Seesaw",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "pl",
+      "state": "lever",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|lever",
+      "imageUrl": "/screens/course_step.lever.dark.pl.png",
+      "fullImageUrl": "/screens/course_step.lever.dark.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.graph.dark.pl",
+      "name": "Course Lesson — Experiment: Graph",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "pl",
+      "state": "graph",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|graph",
+      "imageUrl": "/screens/course_step.graph.dark.pl.png",
+      "fullImageUrl": "/screens/course_step.graph.dark.pl.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
       "id": "course_step.boss.dark.pl",
@@ -11841,6 +13251,351 @@
       "attemptSha": "6a99518fe8a8"
     },
     {
+      "id": "course_step.number.light.es",
+      "name": "Course Lesson — Type the Result",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "es",
+      "state": "number",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|number",
+      "imageUrl": "/screens/course_step.number.light.es.png",
+      "fullImageUrl": "/screens/course_step.number.light.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.words.light.es",
+      "name": "Course Lesson — Type the Words",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "es",
+      "state": "words",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|words",
+      "imageUrl": "/screens/course_step.words.light.es.png",
+      "fullImageUrl": "/screens/course_step.words.light.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.dictation.light.es",
+      "name": "Course Lesson — Dictation",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "es",
+      "state": "dictation",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|dictation",
+      "imageUrl": "/screens/course_step.dictation.light.es.png",
+      "fullImageUrl": "/screens/course_step.dictation.light.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.build.light.es",
+      "name": "Course Lesson — Build a Sentence",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "es",
+      "state": "build",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|build",
+      "imageUrl": "/screens/course_step.build.light.es.png",
+      "fullImageUrl": "/screens/course_step.build.light.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.highlight.light.es",
+      "name": "Course Lesson — Mark in the Text",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "es",
+      "state": "highlight",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|highlight",
+      "imageUrl": "/screens/course_step.highlight.light.es.png",
+      "fullImageUrl": "/screens/course_step.highlight.light.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.find_error.light.es",
+      "name": "Course Lesson — Find the Mistake",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "es",
+      "state": "find_error",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|find_error",
+      "imageUrl": "/screens/course_step.find_error.light.es.png",
+      "fullImageUrl": "/screens/course_step.find_error.light.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.label.light.es",
+      "name": "Course Lesson — Name the Things",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "es",
+      "state": "label",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|label",
+      "imageUrl": "/screens/course_step.label.light.es.png",
+      "fullImageUrl": "/screens/course_step.label.light.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.map.light.es",
+      "name": "Course Lesson — Map of Poland",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "es",
+      "state": "map",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|map",
+      "imageUrl": "/screens/course_step.map.light.es.png",
+      "fullImageUrl": "/screens/course_step.map.light.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.map_europe.light.es",
+      "name": "Course Lesson — Map of Europe",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "es",
+      "state": "map_europe",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|map_europe",
+      "imageUrl": "/screens/course_step.map_europe.light.es.png",
+      "fullImageUrl": "/screens/course_step.map_europe.light.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.timeline.light.es",
+      "name": "Course Lesson — Timeline",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "es",
+      "state": "timeline",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|timeline",
+      "imageUrl": "/screens/course_step.timeline.light.es.png",
+      "fullImageUrl": "/screens/course_step.timeline.light.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.circuit.light.es",
+      "name": "Course Lesson — Experiment: Circuit",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "es",
+      "state": "circuit",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|circuit",
+      "imageUrl": "/screens/course_step.circuit.light.es.png",
+      "fullImageUrl": "/screens/course_step.circuit.light.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.motion.light.es",
+      "name": "Course Lesson — Experiment: Car",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "es",
+      "state": "motion",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|motion",
+      "imageUrl": "/screens/course_step.motion.light.es.png",
+      "fullImageUrl": "/screens/course_step.motion.light.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.wave.light.es",
+      "name": "Course Lesson — Experiment: Wave",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "es",
+      "state": "wave",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|wave",
+      "imageUrl": "/screens/course_step.wave.light.es.png",
+      "fullImageUrl": "/screens/course_step.wave.light.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.lever.light.es",
+      "name": "Course Lesson — Experiment: Seesaw",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "es",
+      "state": "lever",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|lever",
+      "imageUrl": "/screens/course_step.lever.light.es.png",
+      "fullImageUrl": "/screens/course_step.lever.light.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.graph.light.es",
+      "name": "Course Lesson — Experiment: Graph",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "es",
+      "state": "graph",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|graph",
+      "imageUrl": "/screens/course_step.graph.light.es.png",
+      "fullImageUrl": "/screens/course_step.graph.light.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
       "id": "course_step.boss.light.es",
       "name": "Course Lesson — Boss Fight",
       "screenKey": "course_step",
@@ -14281,6 +16036,351 @@
       "lastSuccessSha": "6a99518fe8a8",
       "lastSuccessAt": "2026-12-27T21:09:15.233Z",
       "attemptSha": "6a99518fe8a8"
+    },
+    {
+      "id": "course_step.number.dark.es",
+      "name": "Course Lesson — Type the Result",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "es",
+      "state": "number",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|number",
+      "imageUrl": "/screens/course_step.number.dark.es.png",
+      "fullImageUrl": "/screens/course_step.number.dark.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.words.dark.es",
+      "name": "Course Lesson — Type the Words",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "es",
+      "state": "words",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|words",
+      "imageUrl": "/screens/course_step.words.dark.es.png",
+      "fullImageUrl": "/screens/course_step.words.dark.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.dictation.dark.es",
+      "name": "Course Lesson — Dictation",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "es",
+      "state": "dictation",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|dictation",
+      "imageUrl": "/screens/course_step.dictation.dark.es.png",
+      "fullImageUrl": "/screens/course_step.dictation.dark.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.build.dark.es",
+      "name": "Course Lesson — Build a Sentence",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "es",
+      "state": "build",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|build",
+      "imageUrl": "/screens/course_step.build.dark.es.png",
+      "fullImageUrl": "/screens/course_step.build.dark.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.highlight.dark.es",
+      "name": "Course Lesson — Mark in the Text",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "es",
+      "state": "highlight",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|highlight",
+      "imageUrl": "/screens/course_step.highlight.dark.es.png",
+      "fullImageUrl": "/screens/course_step.highlight.dark.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.find_error.dark.es",
+      "name": "Course Lesson — Find the Mistake",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "es",
+      "state": "find_error",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|find_error",
+      "imageUrl": "/screens/course_step.find_error.dark.es.png",
+      "fullImageUrl": "/screens/course_step.find_error.dark.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.label.dark.es",
+      "name": "Course Lesson — Name the Things",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "es",
+      "state": "label",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|label",
+      "imageUrl": "/screens/course_step.label.dark.es.png",
+      "fullImageUrl": "/screens/course_step.label.dark.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.map.dark.es",
+      "name": "Course Lesson — Map of Poland",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "es",
+      "state": "map",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|map",
+      "imageUrl": "/screens/course_step.map.dark.es.png",
+      "fullImageUrl": "/screens/course_step.map.dark.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.map_europe.dark.es",
+      "name": "Course Lesson — Map of Europe",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "es",
+      "state": "map_europe",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|map_europe",
+      "imageUrl": "/screens/course_step.map_europe.dark.es.png",
+      "fullImageUrl": "/screens/course_step.map_europe.dark.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.timeline.dark.es",
+      "name": "Course Lesson — Timeline",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "es",
+      "state": "timeline",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|timeline",
+      "imageUrl": "/screens/course_step.timeline.dark.es.png",
+      "fullImageUrl": "/screens/course_step.timeline.dark.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.circuit.dark.es",
+      "name": "Course Lesson — Experiment: Circuit",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "es",
+      "state": "circuit",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|circuit",
+      "imageUrl": "/screens/course_step.circuit.dark.es.png",
+      "fullImageUrl": "/screens/course_step.circuit.dark.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.motion.dark.es",
+      "name": "Course Lesson — Experiment: Car",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "es",
+      "state": "motion",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|motion",
+      "imageUrl": "/screens/course_step.motion.dark.es.png",
+      "fullImageUrl": "/screens/course_step.motion.dark.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.wave.dark.es",
+      "name": "Course Lesson — Experiment: Wave",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "es",
+      "state": "wave",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|wave",
+      "imageUrl": "/screens/course_step.wave.dark.es.png",
+      "fullImageUrl": "/screens/course_step.wave.dark.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.lever.dark.es",
+      "name": "Course Lesson — Experiment: Seesaw",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "es",
+      "state": "lever",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|lever",
+      "imageUrl": "/screens/course_step.lever.dark.es.png",
+      "fullImageUrl": "/screens/course_step.lever.dark.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.graph.dark.es",
+      "name": "Course Lesson — Experiment: Graph",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "es",
+      "state": "graph",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|graph",
+      "imageUrl": "/screens/course_step.graph.dark.es.png",
+      "fullImageUrl": "/screens/course_step.graph.dark.es.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
       "id": "course_step.boss.dark.es",
@@ -16725,6 +18825,351 @@
       "attemptSha": "6a99518fe8a8"
     },
     {
+      "id": "course_step.number.light.de",
+      "name": "Course Lesson — Type the Result",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "de",
+      "state": "number",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|number",
+      "imageUrl": "/screens/course_step.number.light.de.png",
+      "fullImageUrl": "/screens/course_step.number.light.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.words.light.de",
+      "name": "Course Lesson — Type the Words",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "de",
+      "state": "words",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|words",
+      "imageUrl": "/screens/course_step.words.light.de.png",
+      "fullImageUrl": "/screens/course_step.words.light.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.dictation.light.de",
+      "name": "Course Lesson — Dictation",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "de",
+      "state": "dictation",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|dictation",
+      "imageUrl": "/screens/course_step.dictation.light.de.png",
+      "fullImageUrl": "/screens/course_step.dictation.light.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.build.light.de",
+      "name": "Course Lesson — Build a Sentence",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "de",
+      "state": "build",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|build",
+      "imageUrl": "/screens/course_step.build.light.de.png",
+      "fullImageUrl": "/screens/course_step.build.light.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.highlight.light.de",
+      "name": "Course Lesson — Mark in the Text",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "de",
+      "state": "highlight",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|highlight",
+      "imageUrl": "/screens/course_step.highlight.light.de.png",
+      "fullImageUrl": "/screens/course_step.highlight.light.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.find_error.light.de",
+      "name": "Course Lesson — Find the Mistake",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "de",
+      "state": "find_error",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|find_error",
+      "imageUrl": "/screens/course_step.find_error.light.de.png",
+      "fullImageUrl": "/screens/course_step.find_error.light.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.label.light.de",
+      "name": "Course Lesson — Name the Things",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "de",
+      "state": "label",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|label",
+      "imageUrl": "/screens/course_step.label.light.de.png",
+      "fullImageUrl": "/screens/course_step.label.light.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.map.light.de",
+      "name": "Course Lesson — Map of Poland",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "de",
+      "state": "map",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|map",
+      "imageUrl": "/screens/course_step.map.light.de.png",
+      "fullImageUrl": "/screens/course_step.map.light.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.map_europe.light.de",
+      "name": "Course Lesson — Map of Europe",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "de",
+      "state": "map_europe",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|map_europe",
+      "imageUrl": "/screens/course_step.map_europe.light.de.png",
+      "fullImageUrl": "/screens/course_step.map_europe.light.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.timeline.light.de",
+      "name": "Course Lesson — Timeline",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "de",
+      "state": "timeline",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|timeline",
+      "imageUrl": "/screens/course_step.timeline.light.de.png",
+      "fullImageUrl": "/screens/course_step.timeline.light.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.circuit.light.de",
+      "name": "Course Lesson — Experiment: Circuit",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "de",
+      "state": "circuit",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|circuit",
+      "imageUrl": "/screens/course_step.circuit.light.de.png",
+      "fullImageUrl": "/screens/course_step.circuit.light.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.motion.light.de",
+      "name": "Course Lesson — Experiment: Car",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "de",
+      "state": "motion",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|motion",
+      "imageUrl": "/screens/course_step.motion.light.de.png",
+      "fullImageUrl": "/screens/course_step.motion.light.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.wave.light.de",
+      "name": "Course Lesson — Experiment: Wave",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "de",
+      "state": "wave",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|wave",
+      "imageUrl": "/screens/course_step.wave.light.de.png",
+      "fullImageUrl": "/screens/course_step.wave.light.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.lever.light.de",
+      "name": "Course Lesson — Experiment: Seesaw",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "de",
+      "state": "lever",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|lever",
+      "imageUrl": "/screens/course_step.lever.light.de.png",
+      "fullImageUrl": "/screens/course_step.lever.light.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.graph.light.de",
+      "name": "Course Lesson — Experiment: Graph",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "de",
+      "state": "graph",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|graph",
+      "imageUrl": "/screens/course_step.graph.light.de.png",
+      "fullImageUrl": "/screens/course_step.graph.light.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
       "id": "course_step.boss.light.de",
       "name": "Course Lesson — Boss Fight",
       "screenKey": "course_step",
@@ -19165,6 +21610,351 @@
       "lastSuccessSha": "6a99518fe8a8",
       "lastSuccessAt": "2026-12-27T21:12:44.302Z",
       "attemptSha": "6a99518fe8a8"
+    },
+    {
+      "id": "course_step.number.dark.de",
+      "name": "Course Lesson — Type the Result",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "de",
+      "state": "number",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|number",
+      "imageUrl": "/screens/course_step.number.dark.de.png",
+      "fullImageUrl": "/screens/course_step.number.dark.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.words.dark.de",
+      "name": "Course Lesson — Type the Words",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "de",
+      "state": "words",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|words",
+      "imageUrl": "/screens/course_step.words.dark.de.png",
+      "fullImageUrl": "/screens/course_step.words.dark.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.dictation.dark.de",
+      "name": "Course Lesson — Dictation",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "de",
+      "state": "dictation",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|dictation",
+      "imageUrl": "/screens/course_step.dictation.dark.de.png",
+      "fullImageUrl": "/screens/course_step.dictation.dark.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.build.dark.de",
+      "name": "Course Lesson — Build a Sentence",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "de",
+      "state": "build",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|build",
+      "imageUrl": "/screens/course_step.build.dark.de.png",
+      "fullImageUrl": "/screens/course_step.build.dark.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.highlight.dark.de",
+      "name": "Course Lesson — Mark in the Text",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "de",
+      "state": "highlight",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|highlight",
+      "imageUrl": "/screens/course_step.highlight.dark.de.png",
+      "fullImageUrl": "/screens/course_step.highlight.dark.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.find_error.dark.de",
+      "name": "Course Lesson — Find the Mistake",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "de",
+      "state": "find_error",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|find_error",
+      "imageUrl": "/screens/course_step.find_error.dark.de.png",
+      "fullImageUrl": "/screens/course_step.find_error.dark.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.label.dark.de",
+      "name": "Course Lesson — Name the Things",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "de",
+      "state": "label",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|label",
+      "imageUrl": "/screens/course_step.label.dark.de.png",
+      "fullImageUrl": "/screens/course_step.label.dark.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.map.dark.de",
+      "name": "Course Lesson — Map of Poland",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "de",
+      "state": "map",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|map",
+      "imageUrl": "/screens/course_step.map.dark.de.png",
+      "fullImageUrl": "/screens/course_step.map.dark.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.map_europe.dark.de",
+      "name": "Course Lesson — Map of Europe",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "de",
+      "state": "map_europe",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|map_europe",
+      "imageUrl": "/screens/course_step.map_europe.dark.de.png",
+      "fullImageUrl": "/screens/course_step.map_europe.dark.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.timeline.dark.de",
+      "name": "Course Lesson — Timeline",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "de",
+      "state": "timeline",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|timeline",
+      "imageUrl": "/screens/course_step.timeline.dark.de.png",
+      "fullImageUrl": "/screens/course_step.timeline.dark.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.circuit.dark.de",
+      "name": "Course Lesson — Experiment: Circuit",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "de",
+      "state": "circuit",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|circuit",
+      "imageUrl": "/screens/course_step.circuit.dark.de.png",
+      "fullImageUrl": "/screens/course_step.circuit.dark.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.motion.dark.de",
+      "name": "Course Lesson — Experiment: Car",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "de",
+      "state": "motion",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|motion",
+      "imageUrl": "/screens/course_step.motion.dark.de.png",
+      "fullImageUrl": "/screens/course_step.motion.dark.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.wave.dark.de",
+      "name": "Course Lesson — Experiment: Wave",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "de",
+      "state": "wave",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|wave",
+      "imageUrl": "/screens/course_step.wave.dark.de.png",
+      "fullImageUrl": "/screens/course_step.wave.dark.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.lever.dark.de",
+      "name": "Course Lesson — Experiment: Seesaw",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "de",
+      "state": "lever",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|lever",
+      "imageUrl": "/screens/course_step.lever.dark.de.png",
+      "fullImageUrl": "/screens/course_step.lever.dark.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.graph.dark.de",
+      "name": "Course Lesson — Experiment: Graph",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "de",
+      "state": "graph",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|graph",
+      "imageUrl": "/screens/course_step.graph.dark.de.png",
+      "fullImageUrl": "/screens/course_step.graph.dark.de.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
       "id": "course_step.boss.dark.de",
@@ -21609,6 +24399,351 @@
       "attemptSha": "6a99518fe8a8"
     },
     {
+      "id": "course_step.number.light.fr",
+      "name": "Course Lesson — Type the Result",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "fr",
+      "state": "number",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|number",
+      "imageUrl": "/screens/course_step.number.light.fr.png",
+      "fullImageUrl": "/screens/course_step.number.light.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.words.light.fr",
+      "name": "Course Lesson — Type the Words",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "fr",
+      "state": "words",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|words",
+      "imageUrl": "/screens/course_step.words.light.fr.png",
+      "fullImageUrl": "/screens/course_step.words.light.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.dictation.light.fr",
+      "name": "Course Lesson — Dictation",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "fr",
+      "state": "dictation",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|dictation",
+      "imageUrl": "/screens/course_step.dictation.light.fr.png",
+      "fullImageUrl": "/screens/course_step.dictation.light.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.build.light.fr",
+      "name": "Course Lesson — Build a Sentence",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "fr",
+      "state": "build",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|build",
+      "imageUrl": "/screens/course_step.build.light.fr.png",
+      "fullImageUrl": "/screens/course_step.build.light.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.highlight.light.fr",
+      "name": "Course Lesson — Mark in the Text",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "fr",
+      "state": "highlight",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|highlight",
+      "imageUrl": "/screens/course_step.highlight.light.fr.png",
+      "fullImageUrl": "/screens/course_step.highlight.light.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.find_error.light.fr",
+      "name": "Course Lesson — Find the Mistake",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "fr",
+      "state": "find_error",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|find_error",
+      "imageUrl": "/screens/course_step.find_error.light.fr.png",
+      "fullImageUrl": "/screens/course_step.find_error.light.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.label.light.fr",
+      "name": "Course Lesson — Name the Things",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "fr",
+      "state": "label",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|label",
+      "imageUrl": "/screens/course_step.label.light.fr.png",
+      "fullImageUrl": "/screens/course_step.label.light.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.map.light.fr",
+      "name": "Course Lesson — Map of Poland",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "fr",
+      "state": "map",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|map",
+      "imageUrl": "/screens/course_step.map.light.fr.png",
+      "fullImageUrl": "/screens/course_step.map.light.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.map_europe.light.fr",
+      "name": "Course Lesson — Map of Europe",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "fr",
+      "state": "map_europe",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|map_europe",
+      "imageUrl": "/screens/course_step.map_europe.light.fr.png",
+      "fullImageUrl": "/screens/course_step.map_europe.light.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.timeline.light.fr",
+      "name": "Course Lesson — Timeline",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "fr",
+      "state": "timeline",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|timeline",
+      "imageUrl": "/screens/course_step.timeline.light.fr.png",
+      "fullImageUrl": "/screens/course_step.timeline.light.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.circuit.light.fr",
+      "name": "Course Lesson — Experiment: Circuit",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "fr",
+      "state": "circuit",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|circuit",
+      "imageUrl": "/screens/course_step.circuit.light.fr.png",
+      "fullImageUrl": "/screens/course_step.circuit.light.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.motion.light.fr",
+      "name": "Course Lesson — Experiment: Car",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "fr",
+      "state": "motion",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|motion",
+      "imageUrl": "/screens/course_step.motion.light.fr.png",
+      "fullImageUrl": "/screens/course_step.motion.light.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.wave.light.fr",
+      "name": "Course Lesson — Experiment: Wave",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "fr",
+      "state": "wave",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|wave",
+      "imageUrl": "/screens/course_step.wave.light.fr.png",
+      "fullImageUrl": "/screens/course_step.wave.light.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.lever.light.fr",
+      "name": "Course Lesson — Experiment: Seesaw",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "fr",
+      "state": "lever",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|lever",
+      "imageUrl": "/screens/course_step.lever.light.fr.png",
+      "fullImageUrl": "/screens/course_step.lever.light.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.graph.light.fr",
+      "name": "Course Lesson — Experiment: Graph",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "fr",
+      "state": "graph",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|graph",
+      "imageUrl": "/screens/course_step.graph.light.fr.png",
+      "fullImageUrl": "/screens/course_step.graph.light.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
       "id": "course_step.boss.light.fr",
       "name": "Course Lesson — Boss Fight",
       "screenKey": "course_step",
@@ -24049,6 +27184,351 @@
       "lastSuccessSha": "6a99518fe8a8",
       "lastSuccessAt": "2026-12-27T21:16:14.429Z",
       "attemptSha": "6a99518fe8a8"
+    },
+    {
+      "id": "course_step.number.dark.fr",
+      "name": "Course Lesson — Type the Result",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "fr",
+      "state": "number",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|number",
+      "imageUrl": "/screens/course_step.number.dark.fr.png",
+      "fullImageUrl": "/screens/course_step.number.dark.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.words.dark.fr",
+      "name": "Course Lesson — Type the Words",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "fr",
+      "state": "words",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|words",
+      "imageUrl": "/screens/course_step.words.dark.fr.png",
+      "fullImageUrl": "/screens/course_step.words.dark.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.dictation.dark.fr",
+      "name": "Course Lesson — Dictation",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "fr",
+      "state": "dictation",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|dictation",
+      "imageUrl": "/screens/course_step.dictation.dark.fr.png",
+      "fullImageUrl": "/screens/course_step.dictation.dark.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.build.dark.fr",
+      "name": "Course Lesson — Build a Sentence",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "fr",
+      "state": "build",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|build",
+      "imageUrl": "/screens/course_step.build.dark.fr.png",
+      "fullImageUrl": "/screens/course_step.build.dark.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.highlight.dark.fr",
+      "name": "Course Lesson — Mark in the Text",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "fr",
+      "state": "highlight",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|highlight",
+      "imageUrl": "/screens/course_step.highlight.dark.fr.png",
+      "fullImageUrl": "/screens/course_step.highlight.dark.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.find_error.dark.fr",
+      "name": "Course Lesson — Find the Mistake",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "fr",
+      "state": "find_error",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|find_error",
+      "imageUrl": "/screens/course_step.find_error.dark.fr.png",
+      "fullImageUrl": "/screens/course_step.find_error.dark.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.label.dark.fr",
+      "name": "Course Lesson — Name the Things",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "fr",
+      "state": "label",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|label",
+      "imageUrl": "/screens/course_step.label.dark.fr.png",
+      "fullImageUrl": "/screens/course_step.label.dark.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.map.dark.fr",
+      "name": "Course Lesson — Map of Poland",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "fr",
+      "state": "map",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|map",
+      "imageUrl": "/screens/course_step.map.dark.fr.png",
+      "fullImageUrl": "/screens/course_step.map.dark.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.map_europe.dark.fr",
+      "name": "Course Lesson — Map of Europe",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "fr",
+      "state": "map_europe",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|map_europe",
+      "imageUrl": "/screens/course_step.map_europe.dark.fr.png",
+      "fullImageUrl": "/screens/course_step.map_europe.dark.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.timeline.dark.fr",
+      "name": "Course Lesson — Timeline",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "fr",
+      "state": "timeline",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|timeline",
+      "imageUrl": "/screens/course_step.timeline.dark.fr.png",
+      "fullImageUrl": "/screens/course_step.timeline.dark.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.circuit.dark.fr",
+      "name": "Course Lesson — Experiment: Circuit",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "fr",
+      "state": "circuit",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|circuit",
+      "imageUrl": "/screens/course_step.circuit.dark.fr.png",
+      "fullImageUrl": "/screens/course_step.circuit.dark.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.motion.dark.fr",
+      "name": "Course Lesson — Experiment: Car",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "fr",
+      "state": "motion",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|motion",
+      "imageUrl": "/screens/course_step.motion.dark.fr.png",
+      "fullImageUrl": "/screens/course_step.motion.dark.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.wave.dark.fr",
+      "name": "Course Lesson — Experiment: Wave",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "fr",
+      "state": "wave",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|wave",
+      "imageUrl": "/screens/course_step.wave.dark.fr.png",
+      "fullImageUrl": "/screens/course_step.wave.dark.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.lever.dark.fr",
+      "name": "Course Lesson — Experiment: Seesaw",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "fr",
+      "state": "lever",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|lever",
+      "imageUrl": "/screens/course_step.lever.dark.fr.png",
+      "fullImageUrl": "/screens/course_step.lever.dark.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.graph.dark.fr",
+      "name": "Course Lesson — Experiment: Graph",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "fr",
+      "state": "graph",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|graph",
+      "imageUrl": "/screens/course_step.graph.dark.fr.png",
+      "fullImageUrl": "/screens/course_step.graph.dark.fr.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
       "id": "course_step.boss.dark.fr",
@@ -26493,6 +29973,351 @@
       "attemptSha": "6a99518fe8a8"
     },
     {
+      "id": "course_step.number.light.uk",
+      "name": "Course Lesson — Type the Result",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "uk",
+      "state": "number",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|number",
+      "imageUrl": "/screens/course_step.number.light.uk.png",
+      "fullImageUrl": "/screens/course_step.number.light.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.words.light.uk",
+      "name": "Course Lesson — Type the Words",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "uk",
+      "state": "words",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|words",
+      "imageUrl": "/screens/course_step.words.light.uk.png",
+      "fullImageUrl": "/screens/course_step.words.light.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.dictation.light.uk",
+      "name": "Course Lesson — Dictation",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "uk",
+      "state": "dictation",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|dictation",
+      "imageUrl": "/screens/course_step.dictation.light.uk.png",
+      "fullImageUrl": "/screens/course_step.dictation.light.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.build.light.uk",
+      "name": "Course Lesson — Build a Sentence",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "uk",
+      "state": "build",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|build",
+      "imageUrl": "/screens/course_step.build.light.uk.png",
+      "fullImageUrl": "/screens/course_step.build.light.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.highlight.light.uk",
+      "name": "Course Lesson — Mark in the Text",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "uk",
+      "state": "highlight",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|highlight",
+      "imageUrl": "/screens/course_step.highlight.light.uk.png",
+      "fullImageUrl": "/screens/course_step.highlight.light.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.find_error.light.uk",
+      "name": "Course Lesson — Find the Mistake",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "uk",
+      "state": "find_error",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|find_error",
+      "imageUrl": "/screens/course_step.find_error.light.uk.png",
+      "fullImageUrl": "/screens/course_step.find_error.light.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.label.light.uk",
+      "name": "Course Lesson — Name the Things",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "uk",
+      "state": "label",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|label",
+      "imageUrl": "/screens/course_step.label.light.uk.png",
+      "fullImageUrl": "/screens/course_step.label.light.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.map.light.uk",
+      "name": "Course Lesson — Map of Poland",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "uk",
+      "state": "map",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|map",
+      "imageUrl": "/screens/course_step.map.light.uk.png",
+      "fullImageUrl": "/screens/course_step.map.light.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.map_europe.light.uk",
+      "name": "Course Lesson — Map of Europe",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "uk",
+      "state": "map_europe",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|map_europe",
+      "imageUrl": "/screens/course_step.map_europe.light.uk.png",
+      "fullImageUrl": "/screens/course_step.map_europe.light.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.timeline.light.uk",
+      "name": "Course Lesson — Timeline",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "uk",
+      "state": "timeline",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|timeline",
+      "imageUrl": "/screens/course_step.timeline.light.uk.png",
+      "fullImageUrl": "/screens/course_step.timeline.light.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.circuit.light.uk",
+      "name": "Course Lesson — Experiment: Circuit",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "uk",
+      "state": "circuit",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|circuit",
+      "imageUrl": "/screens/course_step.circuit.light.uk.png",
+      "fullImageUrl": "/screens/course_step.circuit.light.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.motion.light.uk",
+      "name": "Course Lesson — Experiment: Car",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "uk",
+      "state": "motion",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|motion",
+      "imageUrl": "/screens/course_step.motion.light.uk.png",
+      "fullImageUrl": "/screens/course_step.motion.light.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.wave.light.uk",
+      "name": "Course Lesson — Experiment: Wave",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "uk",
+      "state": "wave",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|wave",
+      "imageUrl": "/screens/course_step.wave.light.uk.png",
+      "fullImageUrl": "/screens/course_step.wave.light.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.lever.light.uk",
+      "name": "Course Lesson — Experiment: Seesaw",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "uk",
+      "state": "lever",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|lever",
+      "imageUrl": "/screens/course_step.lever.light.uk.png",
+      "fullImageUrl": "/screens/course_step.lever.light.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.graph.light.uk",
+      "name": "Course Lesson — Experiment: Graph",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "light",
+      "locale": "uk",
+      "state": "graph",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|graph",
+      "imageUrl": "/screens/course_step.graph.light.uk.png",
+      "fullImageUrl": "/screens/course_step.graph.light.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
       "id": "course_step.boss.light.uk",
       "name": "Course Lesson — Boss Fight",
       "screenKey": "course_step",
@@ -28933,6 +32758,351 @@
       "lastSuccessSha": "6a99518fe8a8",
       "lastSuccessAt": "2026-12-27T21:19:44.662Z",
       "attemptSha": "6a99518fe8a8"
+    },
+    {
+      "id": "course_step.number.dark.uk",
+      "name": "Course Lesson — Type the Result",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "uk",
+      "state": "number",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|number",
+      "imageUrl": "/screens/course_step.number.dark.uk.png",
+      "fullImageUrl": "/screens/course_step.number.dark.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.words.dark.uk",
+      "name": "Course Lesson — Type the Words",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "uk",
+      "state": "words",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|words",
+      "imageUrl": "/screens/course_step.words.dark.uk.png",
+      "fullImageUrl": "/screens/course_step.words.dark.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.dictation.dark.uk",
+      "name": "Course Lesson — Dictation",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "uk",
+      "state": "dictation",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|dictation",
+      "imageUrl": "/screens/course_step.dictation.dark.uk.png",
+      "fullImageUrl": "/screens/course_step.dictation.dark.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.build.dark.uk",
+      "name": "Course Lesson — Build a Sentence",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "uk",
+      "state": "build",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|build",
+      "imageUrl": "/screens/course_step.build.dark.uk.png",
+      "fullImageUrl": "/screens/course_step.build.dark.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.highlight.dark.uk",
+      "name": "Course Lesson — Mark in the Text",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "uk",
+      "state": "highlight",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|highlight",
+      "imageUrl": "/screens/course_step.highlight.dark.uk.png",
+      "fullImageUrl": "/screens/course_step.highlight.dark.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.find_error.dark.uk",
+      "name": "Course Lesson — Find the Mistake",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "uk",
+      "state": "find_error",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|find_error",
+      "imageUrl": "/screens/course_step.find_error.dark.uk.png",
+      "fullImageUrl": "/screens/course_step.find_error.dark.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.label.dark.uk",
+      "name": "Course Lesson — Name the Things",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "uk",
+      "state": "label",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|label",
+      "imageUrl": "/screens/course_step.label.dark.uk.png",
+      "fullImageUrl": "/screens/course_step.label.dark.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.map.dark.uk",
+      "name": "Course Lesson — Map of Poland",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "uk",
+      "state": "map",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|map",
+      "imageUrl": "/screens/course_step.map.dark.uk.png",
+      "fullImageUrl": "/screens/course_step.map.dark.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.map_europe.dark.uk",
+      "name": "Course Lesson — Map of Europe",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "uk",
+      "state": "map_europe",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|map_europe",
+      "imageUrl": "/screens/course_step.map_europe.dark.uk.png",
+      "fullImageUrl": "/screens/course_step.map_europe.dark.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.timeline.dark.uk",
+      "name": "Course Lesson — Timeline",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "uk",
+      "state": "timeline",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|timeline",
+      "imageUrl": "/screens/course_step.timeline.dark.uk.png",
+      "fullImageUrl": "/screens/course_step.timeline.dark.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.circuit.dark.uk",
+      "name": "Course Lesson — Experiment: Circuit",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "uk",
+      "state": "circuit",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|circuit",
+      "imageUrl": "/screens/course_step.circuit.dark.uk.png",
+      "fullImageUrl": "/screens/course_step.circuit.dark.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.motion.dark.uk",
+      "name": "Course Lesson — Experiment: Car",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "uk",
+      "state": "motion",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|motion",
+      "imageUrl": "/screens/course_step.motion.dark.uk.png",
+      "fullImageUrl": "/screens/course_step.motion.dark.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.wave.dark.uk",
+      "name": "Course Lesson — Experiment: Wave",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "uk",
+      "state": "wave",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|wave",
+      "imageUrl": "/screens/course_step.wave.dark.uk.png",
+      "fullImageUrl": "/screens/course_step.wave.dark.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.lever.dark.uk",
+      "name": "Course Lesson — Experiment: Seesaw",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "uk",
+      "state": "lever",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|lever",
+      "imageUrl": "/screens/course_step.lever.dark.uk.png",
+      "fullImageUrl": "/screens/course_step.lever.dark.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
+    },
+    {
+      "id": "course_step.graph.dark.uk",
+      "name": "Course Lesson — Experiment: Graph",
+      "screenKey": "course_step",
+      "route": "/course-lesson",
+      "theme": "dark",
+      "locale": "uk",
+      "state": "graph",
+      "tags": [
+        "course"
+      ],
+      "group": "Course",
+      "compareKey": "course_step|graph",
+      "imageUrl": "/screens/course_step.graph.dark.uk.png",
+      "fullImageUrl": "/screens/course_step.graph.dark.uk.png",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "stale": false,
+      "missing": true,
+      "captureError": "no screenshot yet"
     },
     {
       "id": "course_step.boss.dark.uk",
